@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحميل برنامج ملفات القنوات — نسخة 1.91</title>
+<meta name="description" content="برنامج أندرويد عربي لتعديل ملفات قنوات الريسيفر: يفتح bin صن بلص db15 و sdx، تعدّل الأسماء والترتيب، وتحفظ ملف جديد من غير ما تلمس الأصلي. يشتغل من غير إنترنت.">
+<meta name="theme-color" content="#0f3d2e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="تحميل برنامج ملفات القنوات — نسخة 1.91">
+<meta property="og:description" content="عدّل ملف قنواتك من على تليفونك: أسماء، ترتيب، حذف، فلترة، وحفظ في ملف جديد. تحميل مباشر مجانًا.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0f3d2e; --green-2:#175844; --green-3:#1d7a52;
+    --gold:#c69a3f;
+    --ink:#12211c; --muted:#5c6b64; --line:#e3eae6; --bg:#f5f8f6;
+    --radius:22px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:'Tajawal','Segoe UI',Tahoma,Arial,sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  header{
+    position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+    background:rgba(15,61,46,.94);border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .bar{display:flex;align-items:center;gap:18px;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:20px}
+  .logo{
+    width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+    background:linear-gradient(160deg,#e0b862,#b98a2c);
+    display:grid;place-items:center;color:#0f3d2e;font-weight:800;font-size:18px;
+    box-shadow:inset 0 -2px 0 rgba(0,0,0,.12);
+  }
+  nav{display:flex;gap:22px;margin-inline-start:auto;color:#cfe0d8;font-size:15px}
+  nav a:hover{color:#fff}
+  .bar .btn-sm{
+    background:#fff;color:var(--green);font-weight:800;padding:10px 20px;border-radius:12px;font-size:15px;
+    box-shadow:0 6px 16px rgba(0,0,0,.18)
+  }
+  @media(max-width:820px){ nav{display:none} .bar{justify-content:space-between} }
+  .hero{
+    background:
+      radial-gradient(1100px 420px at 85% -10%,rgba(198,154,63,.28),transparent 60%),
+      linear-gradient(170deg,#0f3d2e 0%,#124a38 55%,#0d3628 100%);
+    color:#fff;padding:56px 0 64px;overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.16);color:#f4e6c8;font-size:14px;font-weight:700;
+    padding:7px 14px;border-radius:999px;margin-bottom:18px
+  }
+  h1{font-size:44px;line-height:1.3;margin:0 0 16px;font-weight:800;letter-spacing:-.3px}
+  h1 span{color:#e7c277}
+  .lead{font-size:19px;color:#d6e4dd;margin:0 0 26px;max-width:42ch}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none;font-size:14px}
+  .meta li{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);
+    padding:6px 13px;border-radius:999px;color:#e6f0eb
+  }
+  .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+  .btn{
+    display:inline-flex;align-items:center;gap:12px;
+    background:linear-gradient(180deg,#25a06a,#16784e);
+    color:#fff;font-weight:800;font-size:20px;padding:17px 34px;border-radius:16px;
+    box-shadow:0 14px 30px rgba(0,0,0,.28),inset 0 -3px 0 rgba(0,0,0,.18);
+    border:1px solid rgba(255,255,255,.18);transition:transform .15s ease,box-shadow .15s ease
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(0,0,0,.32)}
+  .btn svg{width:24px;height:24px}
+  .btn-note{font-size:14px;color:#bcd2c8;max-width:24ch}
+  .hero-art{position:relative;display:flex;justify-content:center;align-items:center}
+  .hero-art::before{
+    content:"";position:absolute;inset:-30px -10px;border-radius:50%;
+    background:radial-gradient(closest-side,rgba(231,194,119,.28),transparent 70%);filter:blur(10px)
+  }
+  .phone{
+    position:relative;width:290px;background:#081c15;border-radius:42px;padding:11px;
+    box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08);
+  }
+  .phone img{display:block;width:100%;height:auto;border-radius:32px}
+  .hero-art .phone{width:330px}
+  .hero-art .phone img{height:470px;object-fit:cover;object-position:top}
+  .phone::after{
+    content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);
+    width:86px;height:7px;border-radius:99px;background:rgba(255,255,255,.18)
+  }
+  section{padding:78px 0}
+  .sec-head{text-align:center;max-width:660px;margin:0 auto 44px}
+  h2{font-size:33px;margin:0 0 12px;font-weight:800;letter-spacing:-.3px}
+  .sec-head p{margin:0;color:var(--muted);font-size:17px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px;box-shadow:0 6px 18px rgba(15,61,46,.05)
+  }
+  .ico{
+    width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;
+    background:linear-gradient(160deg,#eaf5ee,#d9ebdf);color:var(--green-2)
+  }
+  .ico svg{width:24px;height:24px}
+  .card h3{font-size:19px;margin:0 0 8px;font-weight:800}
+  .card p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.7}
+  .shots{background:linear-gradient(180deg,#0f3d2e,#123f30);color:#fff}
+  .shots .sec-head p{color:#bcd2c8}
+  .shots .sec-head h2{color:#fff}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;justify-items:center}
+  .gallery figure{margin:0;display:flex;flex-direction:column;align-items:center}
+  .gallery .phone{width:100%;max-width:250px}
+  .gallery figcaption{
+    margin-top:16px;text-align:center;font-size:14.5px;color:#c3d6cc;
+    white-space:nowrap;line-height:1.5
+  }
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative}
+  .step::before{
+    counter-increment:s;content:counter(s);
+    width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+    background:var(--green);color:#f3e2bd;font-weight:800;font-size:18px;margin-bottom:14px
+  }
+  .step h3{font-size:17px;margin:0 0 6px;font-weight:800}
+  .step p{margin:0;color:var(--muted);font-size:15px}
+  .tip{
+    margin-top:22px;background:#fff8e8;border:1px solid #efdfb8;border-radius:16px;
+    padding:16px 20px;color:#6b5320;font-size:15.5px
+  }
+  .tip a{color:#8a5a00;font-weight:800;text-decoration:underline}
+  .tip + .tip{margin-top:12px}
+  .info{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+  .facts{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .facts div{display:flex;justify-content:space-between;gap:16px;padding:15px 22px;border-bottom:1px solid var(--line);font-size:15.5px}
+  .facts div:last-child{border-bottom:0}
+  .facts span:first-child{color:var(--muted)}
+  .facts span:last-child{font-weight:700}
+  .final{
+    background:linear-gradient(160deg,#123f30,#0e3327);color:#fff;border-radius:26px;
+    padding:40px;display:flex;flex-direction:column;justify-content:center;gap:18px;height:100%
+  }
+  .final h3{margin:0;font-size:24px;font-weight:800}
+  .final p{margin:0;color:#c3d6cc;font-size:16px}
+  .final .btn{align-self:flex-start;font-size:19px;padding:15px 30px}
+  .wa{
+    display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:15px;
+    color:#eaf6ef;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);
+    padding:11px 18px;border-radius:12px
+  }
+  footer{background:#0b2a20;color:#9fb8ad;padding:30px 0;font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+  footer a{color:#d9e7df}
+  @media(max-width:960px){
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .hero{padding:44px 0 60px}
+    h1{font-size:34px}
+    .cards{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:repeat(3,1fr);gap:14px}
+    .gallery figcaption{font-size:12.5px}
+    .steps{grid-template-columns:1fr 1fr}
+    .info{grid-template-columns:1fr}
+    section{padding:56px 0}
+    h2{font-size:27px}
+  }
+  @media(max-width:560px){
+    .cards,.steps{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr;gap:26px}
+    .gallery .phone{max-width:250px}
+    .gallery figcaption{font-size:14.5px}
+    .btn{font-size:18px;padding:16px 26px;width:100%;justify-content:center}
+    .cta-row{flex-direction:column;align-items:stretch}
+    .btn-note{max-width:none;text-align:center}
+    .final{padding:30px 24px}
+    .final .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand"><span class="logo">م</span> ملفات القنوات</div>
+    <nav>
+      <a href="#features">المميزات</a>
+      <a href="#shots">صور البرنامج</a>
+      <a href="#install">طريقة التركيب</a>
+      <a href="#info">معلومات الإصدار</a>
+    </nav>
+    <a class="btn-sm" href="https://github.com/mohamed217218/malafat-alqanawat-app/releases/latest/download/malafat-alqanawat.apk" download>تحميل البرنامج</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">برنامج أندرويد · عربي بالكامل · يشتغل من غير إنترنت</div>
+      <h1>عدّل ملف قنواتك<br><span>من على تليفونك</span></h1>
+      <p class="lead">
+        افتح ملف القنوات، غيّر الأسماء والترتيب، احذف وافلتر زي ما تحب،
+        وطلّع ملف جديد تحطه على الرسيفر — من غير كمبيوتر، والملف الأصلي بيفضل زي ما هو.
+      </p>
+      <ul class="meta">
+        <li>الإصدار 1.91</li>
+        <li>حوالي 16 ميجا</li>
+        <li>صن بلص db15 و sdx</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn" href="https://github.com/mohamed217218/malafat-alqanawat-app/releases/latest/download/malafat-alqanawat.apk" download type="application/vnd.android.package-archive">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
+          تحميل البرنامج
+        </a>
+        <div class="btn-note">تحميل مباشر — من غير تسجيل ولا انتظار</div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="phone"><img src="shot-1.png" alt="شاشة برنامج ملفات القنوات بعد الحفظ" width="412" height="915"></div>
+    </div>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>كل اللي محتاجه في ملف القنوات</h2>
+      <p>برنامج واحد بدل الكمبيوتر والبرامج القديمة على الويندوز.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h5l2 2h5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 13h8"/></svg></div>
+        <h3>يفتح bin و sdx</h3>
+        <p>ملفات قنوات صن بلص db15 بامتداد bin، وملفات sdx — بيقرا الملف ويعرض اللي جواه على طول.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="19" r="2.2"/><path d="M12 7.2v2.6M12 14.2v2.6"/></svg></div>
+        <h3>الأقمار والترددات والقنوات</h3>
+        <p>شجرة واضحة: القمر، وبعده الترددات اللي عليه، وتحت كل تردد القنوات بتاعته بالأسماء.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M4 12h16M4 17h7"/><circle cx="18" cy="7" r="1.6"/><circle cx="14" cy="17" r="1.6"/></svg></div>
+        <h3>تعديل كامل للقايمة</h3>
+        <p>غيّر اسم قناة، رتّب اللي انت عايزه، احذف اللي مش محتاجه، وفلتر: تلفزيون / راديو / مخفية / مقفولة.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 13l2 2 3-3"/></svg></div>
+        <h3>الحفظ في ملف جديد</h3>
+        <p>لما تحفظ، بيطلعلك ملف جديد باسم جديد على تليفونك — والملف الأصلي بيفضل زي ما هو.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5a15 15 0 0 1 18 0"/><path d="M6.5 12.5a10 10 0 0 1 11 0"/><path d="M10 16.5a5 5 0 0 1 4 0"/><circle cx="12" cy="20" r="1"/></svg></div>
+        <h3>عربي ومن غير إنترنت</h3>
+        <p>الواجهة عربية من أول شاشة، والبرنامج شغال من غير نت — مش محتاج خط ولا اشتراك.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6.1.8-4.5 4.2 1.2 6L12 16.8 6.6 19.6l1.2-6L3.3 9.4l6.1-.8z"/></svg></div>
+        <h3>تجرّبه قبل ما تشترك</h3>
+        <p>حفظتين مجانًا تجرّب فيهم على ملفك. بعدهم البرنامج بيطلب كود تفعيل بيتعمل لجهازك انت.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="shots" id="shots">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>شكل البرنامج من جوه</h2>
+      <p>شاشات بسيطة، خط كبير، وكل حاجة في مكانها.</p>
+    </div>
+    <div class="gallery">
+      <figure>
+        <div class="phone"><img src="shot-1.png" alt="رسالة نجاح الحفظ بعد أول حفظة" width="412" height="915"></div>
+        <figcaption>أول حفظة نجحت — وفاضل لك حفظة تجربة</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="shot-2.png" alt="قايمة القنوات والفلترة" width="412" height="915"></div>
+        <figcaption>قايمة القنوات والفلترة</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="shot-3.png" alt="شاشة كود التفعيل" width="412" height="915"></div>
+        <figcaption>بعد حفظتين — شاشة كود التفعيل</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>طريقة التركيب في دقيقة</h2>
+      <p>البرنامج مش على جوجل بلاي، فبينزل ملف وتثبّته من التليفون مباشرة.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>نزّل الملف</h3>
+        <p>دوس زرار «تحميل البرنامج» فوق. الملف حجمه حوالي 16 ميجا وبينزل على طول.</p>
+      </div>
+      <div class="step">
+        <h3>افتح الملف</h3>
+        <p>من الإشعار اللي هيظهر، أو من مجلد «التنزيلات» في تليفونك.</p>
+      </div>
+      <div class="step">
+        <h3>اسمح بالتثبيت</h3>
+        <p>لو ظهرت رسالة «مصادر غير معروفة»، دوس «الإعدادات» وفعّل «السماح من هذا المصدر»، وبعدين «تثبيت».</p>
+      </div>
+      <div class="step">
+        <h3>اختار ملف القنوات</h3>
+        <p>افتح البرنامج، دوس «قائمة»، واختار ملف القنوات من على تليفونك وابدأ التعديل.</p>
+      </div>
+    </div>
+    <div class="tip">
+      <strong>التجربة:</strong> أول حفظة والتانية بيعدّوا مجانًا، وبعدهم البرنامج بيطلب كود تفعيل بيتعمل لجهازك انت. لو ظهرت شاشة التفعيل، ابعت رقم الجهاز اللي مكتوب فيها على واتساب
+      <a href="https://wa.me/201121721805">01121721805</a> والكود بيوصلك على طول.
+    </div>
+    <div class="tip">
+      <strong>قبل ما تحمّل:</strong> خد نسخة احتياطية من ملف القنوات الأصلي اللي على الرسيفر (على فلاشة أو على تليفونك). البرنامج بيحفظ في ملف جديد وبيلمسش الأصلي، بس النسخة الاحتياطية بتخليك ترجع لأي وقت.
+    </div>
+  </div>
+</section>
+
+<section id="info">
+  <div class="wrap">
+    <div class="info">
+      <div class="facts">
+        <div><span>اسم البرنامج</span><span>ملفات القنوات</span></div>
+        <div><span>الإصدار</span><span>1.91</span></div>
+        <div><span>حجم الملف</span><span>حوالي 16 ميجا</span></div>
+        <div><span>اللغة</span><span>عربي</span></div>
+        <div><span>إنترنت</span><span>مش مطلوب للتشغيل</span></div>
+        <div><span>التفعيل</span><span>حفظتين تجربة + كود للجهاز</span></div>
+        <div><span>آخر تحديث</span><span>ديسمبر 2026</span></div>
+      </div>
+      <div class="final">
+        <h3>جاهز تجرّبه؟</h3>
+        <p>نزّل النسخة الأخيرة، جرّب على ملفك، ولو عايز كود تفعيل كلمنا على واتساب.</p>
+        <a class="btn" href="https://github.com/mohamed217218/malafat-alqanawat-app/releases/latest/download/malafat-alqanawat.apk" download type="application/vnd.android.package-archive">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
+          تحميل البرنامج
+        </a>
+        <a class="wa" href="https://wa.me/201121721805">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.8c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2s.8 2 .9 2.1c.1.2 1.6 2.6 4 3.5 1.9.7 2.3.6 2.7.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>
+          واتساب 01121721805
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>ملفات القنوات — برنامج تعديل ملفات قنوات الريسيفر.</div>
+    <div>واتساب <a href="https://wa.me/201121721805">01121721805</a> · الإصدار 1.91</div>
+  </div>
+</footer>
+
+</body>
+</html>
