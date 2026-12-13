@@ -352,6 +352,110 @@ def split_channel_group(manifest: dict) -> None:
     manifest['groups'][i:i + 1] = [g for _, g in sorted(buckets.items()) if g['count'] > 0]
     manifest['total_files'] = sum(g['count'] for g in manifest['groups'])
 
+
+MAX_GROUP_BYTES = 220_000
+
+
+def group_size(group: dict) -> int:
+    return len(json.dumps(group, ensure_ascii=False, separators=(',', ':')).encode())
+
+
+def merge_duplicate_groups(manifest: dict) -> None:
+    """Fold groups that share an id (e.g. newly classified items landing in a split group) into one."""
+    merged: dict[str, dict] = {}
+    order: list[str] = []
+    for group in manifest['groups']:
+        if group['id'] in merged:
+            merged[group['id']]['files'].extend(group['files'])
+        else:
+            merged[group['id']] = group
+            order.append(group['id'])
+    manifest['groups'] = [merged[gid] for gid in order]
+    for g in manifest['groups']:
+        seen = set()
+        unique = []
+        for item in g['files']:
+            sid = item.get('source_id') or item.get('url')
+            if sid in seen:
+                continue
+            seen.add(sid)
+            unique.append(item)
+        g['files'] = unique
+        g['count'] = len(unique)
+    manifest['total_files'] = sum(g['count'] for g in manifest['groups'])
+
+
+def _split_group(group: dict, level: int, base_id: str = None) -> list[dict]:
+    base_id = base_id or group['id']
+    if group_size(group) <= MAX_GROUP_BYTES:
+        return [group]
+    if level == 0:
+        keyf = lambda it: ((it.get('date') or '')[:4] or 'undated')
+        namef = lambda k: f"{group['name']} — {k}"
+    elif level == 1:
+        keyf = lambda it: ((it.get('date') or '')[:7] or 'undated')
+        namef = lambda k: f"{group['name']} — {k}"
+    else:
+        chunk = 100
+        out = []
+        for i in range(0, len(group['files']), chunk):
+            part = dict(group)
+            part['id'] = f"{base_id}-p{i // chunk + 1}"
+            part['name'] = f"{group['name']} — جزء {i // chunk + 1}"
+            part['files'] = group['files'][i:i + chunk]
+            part['count'] = len(part['files'])
+            out.append(part)
+        return out
+    buckets: dict[str, dict] = {}
+    for item in group['files']:
+        key = keyf(item)
+        bucket = buckets.setdefault(key, {'id': f"{base_id}-{key}",
+                                          'name': namef(key), 'count': 0, 'files': []})
+        bucket['files'].append(item)
+    out = []
+    for key in sorted(buckets):
+        bucket = buckets[key]
+        bucket['count'] = len(bucket['files'])
+        out.extend(_split_group(bucket, level + 1, base_id))
+    return out
+
+
+def rebalance(manifest: dict) -> None:
+    """Merge duplicate ids, then split any group too large for one upload by year, month, then part."""
+    merge_duplicate_groups(manifest)
+    new_groups = []
+    for group in manifest['groups']:
+        new_groups.extend(_split_group(group, 0))
+    manifest['groups'] = new_groups
+    manifest['total_files'] = sum(g['count'] for g in manifest['groups'])
+
+
+def check_links(manifest: dict, limit: int, delay: float = 1.2) -> tuple[int, int]:
+    """Mark thread items whose page is gone. Oldest unchecked first. Returns (checked, gone)."""
+    items = [f for g in manifest['groups'] for f in g['files'] if f.get('type') == 'thread']
+    items.sort(key=lambda f: f.get('date') or '9999')
+    checked = gone = 0
+    for item in items:
+        if checked >= limit:
+            break
+        if item.get('status'):
+            continue
+        url = item.get('url') or ''
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                item['status'] = 'ok' if resp.status == 200 else f'http{resp.status}'
+        except urllib.error.HTTPError as exc:
+            item['status'] = 'gone' if exc.code == 404 else f'http{exc.code}'
+        except Exception:  # noqa: BLE001
+            item['status'] = 'unchecked'
+        checked += 1
+        if item['status'] == 'gone':
+            gone += 1
+        time.sleep(delay)
+    return checked, gone
+
+
 BASE_CDN = 'https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/'
 
 
@@ -366,6 +470,7 @@ def write_split(manifest: dict, root: pathlib.Path) -> tuple[int, int]:
         'total_files': manifest['total_files'],
         'total_bytes': manifest['total_bytes'],
         'note': 'فهرس مجموعات السوفتات. كل مجموعة في ملفها: groups/<id>.json',
+        'pages_covered': manifest.get('pages_covered'),
         'groups': [],
     }
     for group in manifest['groups']:
@@ -406,6 +511,7 @@ def load_split(root: pathlib.Path) -> dict:
         'total_files': sum(g['count'] for g in groups),
         'total_bytes': sum(int(f.get('size') or 0) for g in groups for f in g['files']),
         'groups': groups,
+        'pages_covered': index.get('pages_covered'),
     }
 
 def main() -> int:
@@ -415,6 +521,8 @@ def main() -> int:
     ap.add_argument('--manifest', type=pathlib.Path)
     ap.add_argument('--catalog', type=pathlib.Path, default=pathlib.Path('/tmp/masrawy_catalog.json'))
     ap.add_argument('--merge', action='store_true', help='merge threads into --manifest and write it')
+    ap.add_argument('--pages-covered', type=int, help='number of listing pages covered so far (stored in index.json)')
+    ap.add_argument('--check-links', type=int, default=0, help='check this many thread links for dead pages')
     ap.add_argument('--from-split', type=pathlib.Path, help='repo root holding softs/index.json: use the published split state as the merge base')
     ap.add_argument('--split-root', type=pathlib.Path, help='repo root: also write softs/index.json + softs/groups/<id>.json')
     ap.add_argument('--no-manifest-write', action='store_true', help='with --split-root, leave softs/manifest.json untouched')
@@ -434,6 +542,12 @@ def main() -> int:
         else:
             manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
         added = merge_into_manifest(manifest, threads)
+        if args.pages_covered:
+            manifest['pages_covered'] = max(int(manifest.get('pages_covered') or 0), args.pages_covered)
+        if args.check_links:
+            checked, gone = check_links(manifest, args.check_links)
+            print(f'link check: {checked} checked, {gone} gone')
+        rebalance(manifest)
         if args.split_root:
             ngroups, ibytes = write_split(manifest, args.split_root)
             print(f'split: wrote {ngroups} group files + index.json ({ibytes} bytes) under {args.split_root}/softs')
