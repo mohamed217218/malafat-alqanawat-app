@@ -233,6 +233,41 @@ def merge_into_manifest(manifest: dict, threads: list[dict]) -> int:
     return added
 
 
+
+BASE_CDN = 'https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/'
+
+
+def write_split(manifest: dict, root: pathlib.Path) -> tuple[int, int]:
+    """Write softs/index.json + softs/groups/<id>.json under root. Returns (group files, index bytes)."""
+    softs = root / 'softs'
+    groups_dir = softs / 'groups'
+    groups_dir.mkdir(parents=True, exist_ok=True)
+    index = {
+        'version': manifest.get('version', 1),
+        'updated_at': manifest.get('updated_at'),
+        'total_files': manifest['total_files'],
+        'total_bytes': manifest['total_bytes'],
+        'note': 'فهرس مجموعات السوفتات. كل مجموعة في ملفها: groups/<id>.json',
+        'groups': [],
+    }
+    for group in manifest['groups']:
+        rel = f"groups/{group['id']}.json"
+        payload = {'id': group['id'], 'name': group['name'], 'count': group['count'], 'files': group['files']}
+        path = softs / rel
+        path.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        index['groups'].append({
+            'id': group['id'],
+            'name': group['name'],
+            'count': group['count'],
+            'file': rel,
+            'url': BASE_CDN + rel,
+            'size_bytes': path.stat().st_size,
+        })
+    index_path = softs / 'index.json'
+    index_path.write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    return len(index['groups']), index_path.stat().st_size
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('--pages', type=int, default=30)
@@ -240,6 +275,8 @@ def main() -> int:
     ap.add_argument('--manifest', type=pathlib.Path)
     ap.add_argument('--catalog', type=pathlib.Path, default=pathlib.Path('/tmp/masrawy_catalog.json'))
     ap.add_argument('--merge', action='store_true', help='merge threads into --manifest and write it')
+    ap.add_argument('--split-root', type=pathlib.Path, help='repo root: also write softs/index.json + softs/groups/<id>.json')
+    ap.add_argument('--no-manifest-write', action='store_true', help='with --split-root, leave softs/manifest.json untouched')
     ap.add_argument('--out', type=pathlib.Path, help='where to write the merged manifest')
     args = ap.parse_args()
 
@@ -253,9 +290,15 @@ def main() -> int:
     if args.merge and args.manifest:
         manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
         added = merge_into_manifest(manifest, threads)
-        out = args.out or args.manifest
-        out.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-        print(f'merged {added} new items -> {out} (total_files={manifest["total_files"]}, groups={len(manifest["groups"])})')
+        if args.split_root:
+            ngroups, ibytes = write_split(manifest, args.split_root)
+            print(f'split: wrote {ngroups} group files + index.json ({ibytes} bytes) under {args.split_root}/softs')
+        if not args.no_manifest_write:
+            out = args.out or args.manifest
+            out.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            print(f'merged {added} new items -> {out} (total_files={manifest["total_files"]}, groups={len(manifest["groups"])})')
+        else:
+            print(f'merged {added} new items; manifest.json left untouched (total_files={manifest["total_files"]}, groups={len(manifest["groups"])})')
     if errors:
         print('ERRORS:')
         for e in errors:
