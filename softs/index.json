@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generated": "2026-12-13T13:35:00+00:00",
- "total": 1483,
+ "generated": "2026-12-13T13:37:00+00:00",
+ "total": 1491,
  "groups": [
   {
    "id": "channel-files-today",
    "title": "ملفات قنوات — محدّثة اليوم",
    "type": "channel",
-   "count": 18,
+   "count": 26,
    "file": "groups/channel-files-today.json"
   },
   {
