@@ -228,11 +228,129 @@ def merge_into_manifest(manifest: dict, threads: list[dict]) -> int:
         g['count'] = len(g.get('files') or [])
     manifest['total_files'] = sum(g['count'] for g in manifest['groups'])
     manifest['total_bytes'] = sum(int(item.get('size') or 0) for g in manifest['groups'] for item in g['files'])
+    split_channel_group(manifest)
+    for g in manifest['groups']:
+        for item in g['files']:
+            enrich(item, g['id'])
     if added:
         manifest['updated_at'] = dt.date.today().isoformat()
     return added
 
 
+
+TATWEEL='\u0640'
+DIAC=''.join(chr(c) for c in range(0x064B,0x0653))
+
+def norm(t):
+    t=t.replace(TATWEEL,'')
+    for ch in DIAC: t=t.replace(ch,'')
+    t=re.sub('[\u0623\u0625\u0622]','\u0627',t)
+    t=t.replace('\u0649','\u064a').replace('\u0629','\u0647')
+    return re.sub(r'\s+',' ',t).strip()
+
+MODELS=[('1506tv','1506TV'),('1506hv','1506HV'),('1506c','1506C'),('1506','1506'),('1512','1512'),
+        ('1507','1507'),('2507','2507'),('2517','2517'),('gxr','GXR'),('gx6605','GX6605'),('gx','GX'),
+        ('sunplus','SunPlus'),('صن بلص','SunPlus'),('صن بلاص','SunPlus'),('twin','Twin'),('lg','LG'),
+        ('samsung','Samsung'),('hsp','HSP'),('كومبو','Combo'),('combo','Combo')]
+SIZES=[('8 ميجا','8M'),('8m','8M'),('4 ميجا','4M'),('4m','4M'),('16 ميجا','16M'),('16m','16M'),('1g','1G'),('512','512')]
+
+def detect_type(t):
+    if 'قنوات' in t or 'قناه' in t: return ('ملف قنوات', ['ملف قنوات','ملفات قنوات','قنوات','channel file','channel list'])
+    if 'فلاش' in t or 'دامب' in t or 'dump' in t: return ('فلاشة', ['فلاشة','فلاش','دامب','dump','flash'])
+    if 'سوفت' in t or 'تحويل' in t or 'تحديث' in t: return ('سوفت', ['سوفت','سوفت وير','تحديث','تحويل','software','firmware'])
+    if any(w in t for w in ['برنامج','ادوات','شرح','طريقه','ريموت','loader','tool']): return ('أداة', ['أداة','ادوات','برنامج','شرح','tool','loader'])
+    return ('', [])
+
+GROUP_TYPE={
+ 'masrawy-channel-files':('ملف قنوات',['ملف قنوات','ملفات قنوات','قنوات','channel file','channel list']),
+ 'masrawy-softs':('سوفت',['سوفت','سوفت وير','تحديث','تحويل','software','firmware']),
+ 'masrawy-flash':('فلاشة',['فلاشة','فلاش','دامب','dump','flash']),
+ 'masrawy-tools':('أداة',['أداة','ادوات','برنامج','شرح','tool','loader']),
+ 'senator':('سوفت',['سوفت','سوفت وير','software','firmware']),
+ 'lku':('سوفت',['سوفت','سوفت وير','software','firmware']),
+ '1506tv-hv':('سوفت',['سوفت','سوفت وير','software','firmware']),
+ 'nova-premier':('سوفت',['سوفت','سوفت وير','software','firmware']),
+ 'smartcard-4m-wifi-external':('سوفت',['سوفت','سوفت وير','software','firmware']),
+ 'smartcard-wifi-internal':('سوفت',['سوفت','سوفت وير','software','firmware']),
+ 'smartcard-8m-wifi-internal':('سوفت',['سوفت','سوفت وير','software','firmware']),
+}
+
+TYPE_TOKENS={'ملف قنوات':['قنوات','قناه'],'سوفت':['سوفت','تحويل','تحديث'],'فلاشة':['فلاش','دامب','dump'],'أداة':['اداه','ادوات','برنامج','شرح','ريموت','tool']}
+
+def enrich(item, gid=None):
+    if item.get('keywords'):
+        return item  # already enriched: keep it stable across runs
+    title=item.get('name','')
+    n=norm(title)
+    nl=n.lower()
+    kws=set([n])
+    typ, tsyn = detect_type(n)
+    if not typ and gid in GROUP_TYPE:
+        typ, tsyn = GROUP_TYPE[gid]
+    if typ:
+        kws.update(tsyn)
+    models=[]
+    for key,label in MODELS:
+        if key in nl and label not in models:
+            models.append(label)
+    for m in models: kws.add(m.lower())
+    sizes=[]
+    for key,label in SIZES:
+        if key in nl and label not in sizes:
+            sizes.append(label)
+    for z in sizes: kws.update([z.lower(), z.replace('M',' ميجا').replace('G',' جيجا')])
+    if any(w in nl for w in ['بطاقه ذكيه','بطاقة ذكية','سوفت بطاق','acas','smart card','البطاقه الذكيه','البطاقة الذكية']):
+        kws.update(['بطاقة ذكية','بطاقه ذكيه','سوفت بطاقة','سوفت البطاقة الذكية','smart card','acas'])
+    if gid and gid.startswith('smartcard'):
+        kws.update(['بطاقة ذكية','بطاقه ذكيه','سوفت بطاقة','سوفت البطاقة الذكية','smart card','acas'])
+    if item.get('type')=='direct':
+        kws.add('bin'); kws.add('سوفت')
+    tag=[]
+    if typ and not any(tok in nl for tok in TYPE_TOKENS.get(typ,[])):
+        tag.append(typ)
+    if models and not any(m.lower() in nl for m in models):
+        tag.append(' / '.join(models))
+    if sizes and not any(z.lower() in nl for z in sizes):
+        tag.append(' / '.join(sizes))
+    if tag and item.get('type')!='direct':
+        item['name']=title+' — '+' · '.join(tag)
+    short={k for k in kws if k and len(k)<=45}
+    if not short:
+        short={n[:45]}
+    if len(short)>8:
+        short=set(sorted(short, key=lambda x:(0 if any(ch.isascii() for ch in x) else 1, len(x)))[:8])
+    item['keywords']=sorted(short)
+    return item
+
+
+
+CHANNEL_SPLIT = [
+    ('masrawy-channel-files-1506c', 'ملفات قنوات 1506C و1512 — مصراوي سات'),
+    ('masrawy-channel-files-1506', 'ملفات قنوات 1506TV و1506HV — مصراوي سات'),
+    ('masrawy-channel-files-other', 'ملفات قنوات موديلات تانية — مصراوي سات'),
+]
+
+
+def split_channel_group(manifest: dict) -> None:
+    """Split the big channel-files group by model so no single file grows past the upload limit."""
+    src = next((g for g in manifest['groups'] if g['id'] == 'masrawy-channel-files'), None)
+    if not src:
+        return
+    buckets = {gid: {'id': gid, 'name': name, 'count': 0, 'files': []} for gid, name in CHANNEL_SPLIT}
+    for item in src['files']:
+        n = norm(item.get('name', ''))
+        if '1506c' in n or '1512' in n:
+            gid = 'masrawy-channel-files-1506c'
+        elif '1506' in n:
+            gid = 'masrawy-channel-files-1506'
+        else:
+            gid = 'masrawy-channel-files-other'
+        buckets[gid]['files'].append(item)
+    for g in buckets.values():
+        g['count'] = len(g['files'])
+    i = manifest['groups'].index(src)
+    manifest['groups'][i:i + 1] = [g for _, g in sorted(buckets.items()) if g['count'] > 0]
+    manifest['total_files'] = sum(g['count'] for g in manifest['groups'])
 
 BASE_CDN = 'https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/'
 
@@ -254,7 +372,7 @@ def write_split(manifest: dict, root: pathlib.Path) -> tuple[int, int]:
         rel = f"groups/{group['id']}.json"
         payload = {'id': group['id'], 'name': group['name'], 'count': group['count'], 'files': group['files']}
         path = softs / rel
-        path.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        path.write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
         index['groups'].append({
             'id': group['id'],
             'name': group['name'],
@@ -268,6 +386,28 @@ def write_split(manifest: dict, root: pathlib.Path) -> tuple[int, int]:
     return len(index['groups']), index_path.stat().st_size
 
 
+
+
+def load_split(root: pathlib.Path) -> dict:
+    """Rebuild the manifest dict from softs/index.json + softs/groups/*.json (current published state)."""
+    softs = root / 'softs'
+    index = json.loads((softs / 'index.json').read_text(encoding='utf-8'))
+    groups = []
+    for entry in index['groups']:
+        path = softs / entry['file']
+        if not path.exists():
+            continue
+        payload = json.loads(path.read_text(encoding='utf-8'))
+        groups.append({'id': payload['id'], 'name': payload['name'], 'count': payload['count'], 'files': payload['files']})
+    return {
+        'version': index.get('version', 1),
+        'updated_at': index.get('updated_at'),
+        'base_url': index.get('base_url', BASE_CDN),
+        'total_files': sum(g['count'] for g in groups),
+        'total_bytes': sum(int(f.get('size') or 0) for g in groups for f in g['files']),
+        'groups': groups,
+    }
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('--pages', type=int, default=30)
@@ -275,6 +415,7 @@ def main() -> int:
     ap.add_argument('--manifest', type=pathlib.Path)
     ap.add_argument('--catalog', type=pathlib.Path, default=pathlib.Path('/tmp/masrawy_catalog.json'))
     ap.add_argument('--merge', action='store_true', help='merge threads into --manifest and write it')
+    ap.add_argument('--from-split', type=pathlib.Path, help='repo root holding softs/index.json: use the published split state as the merge base')
     ap.add_argument('--split-root', type=pathlib.Path, help='repo root: also write softs/index.json + softs/groups/<id>.json')
     ap.add_argument('--no-manifest-write', action='store_true', help='with --split-root, leave softs/manifest.json untouched')
     ap.add_argument('--out', type=pathlib.Path, help='where to write the merged manifest')
@@ -287,8 +428,11 @@ def main() -> int:
                                         'count': len(threads), 'errors': errors,
                                         'threads': threads}, ensure_ascii=False, indent=1), encoding='utf-8')
     print(f'crawled {len(threads)} threads, {len(errors)} page errors')
-    if args.merge and args.manifest:
-        manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
+    if args.merge:
+        if args.from_split:
+            manifest = load_split(args.from_split)
+        else:
+            manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
         added = merge_into_manifest(manifest, threads)
         if args.split_root:
             ngroups, ibytes = write_split(manifest, args.split_root)
