@@ -1,0 +1,61 @@
+{
+ "id": "smartcard-8m-wifi-internal",
+ "name": "سوفتات 8 ميجا — واي فاي داخلي",
+ "count": 6,
+ "files": [
+  {
+   "name": "سوفت 1506HV — تمهيدي أول",
+   "slug": "sc-8m-int-1.bin",
+   "size": 0,
+   "size_label": "ميديافاير",
+   "url": "https://www.mediafire.com/file/zff2gnzhpt8cwha/1.bin/file",
+   "open_external": true,
+   "type": "direct"
+  },
+  {
+   "name": "سوفت 1506HV — تمهيدي ثاني",
+   "slug": "sc-8m-int-2.bin",
+   "size": 0,
+   "size_label": "ميديافاير",
+   "url": "https://www.mediafire.com/file/yt65km23rqch6l7/2%255.bin/file",
+   "open_external": true,
+   "type": "direct"
+  },
+  {
+   "name": "سوفت 1506HV — ملف التحويل",
+   "slug": "sc-8m-int-3.bin",
+   "size": 0,
+   "size_label": "ميديافاير",
+   "url": "https://www.mediafire.com/file/k89pw9tx8min7q2/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file",
+   "open_external": true,
+   "type": "direct"
+  },
+  {
+   "name": "سوفت 1506TV — تمهيدي أول",
+   "slug": "sc-8m-int-4.bin",
+   "size": 0,
+   "size_label": "ميديافاير",
+   "url": "https://www.mediafire.com/file/oz5li9o8tb2atn8/1.bin/file",
+   "open_external": true,
+   "type": "direct"
+  },
+  {
+   "name": "سوفت 1506TV — تمهيدي ثاني",
+   "slug": "sc-8m-int-5.bin",
+   "size": 0,
+   "size_label": "ميديافاير",
+   "url": "https://www.mediafire.com/file/i7q00lu67vtmdks/2%255.bin/file",
+   "open_external": true,
+   "type": "direct"
+  },
+  {
+   "name": "سوفت 1506TV — ملف التحويل",
+   "slug": "sc-8m-int-6.bin",
+   "size": 0,
+   "size_label": "ميديافاير",
+   "url": "https://www.mediafire.com/file/f72au297aulhpmt/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file",
+   "open_external": true,
+   "type": "direct"
+  }
+ ]
+}
