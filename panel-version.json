@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7",
+  "versionCode": 11,
+  "versionName": "1.8",
   "url": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/panel-latest.apk",
-  "sha256": "0d066294cf2a6d0e10c91ca5394148885ee2218149abedb0794e020ba716d58a",
-  "notes": "نسخ الكود ورقم الجهاز، والتحديث من جوه البرنامج"
+  "sha256": "f2503fb6f8d2c9452305fddaa9149fab2ab2e0d1f47cf622e63e0a1a943fb7b7",
+  "notes": "زرار نسخ كود التفعيل على كل مشترك"
 }
