@@ -1,0 +1,151 @@
+{
+ "id": "chfiles-other",
+ "title": "ملفات قنوات — أجهزة تانية",
+ "type": "channels",
+ "items": [
+  {
+   "title": "فانيلا HSP V1 — motor — عربي غير محدد",
+   "model": "معالج فانيلا HSP",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90041.bin",
+   "host": "github-raw",
+   "date": "2026/12/02",
+   "status": "ok",
+   "size": 456536,
+   "chip": "معالج فانيلا HSP",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـفانيلا HSP V1 (معالج فانيلا HSP). الأسماء عربي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/12/02. الحجم 446 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "فانيلا HSP V1 — motor — إنجليزي غير محدد",
+   "model": "معالج فانيلا HSP",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90042.bin",
+   "host": "github-raw",
+   "date": "2026/12/02",
+   "status": "ok",
+   "size": 477284,
+   "chip": "معالج فانيلا HSP",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـفانيلا HSP V1 (معالج فانيلا HSP). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/12/02. الحجم 466 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "فانيلا HSP V1 — نايل سات — عربي غير محدد",
+   "model": "معالج فانيلا HSP",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90043.bin",
+   "host": "github-raw",
+   "date": "2026/12/02",
+   "status": "ok",
+   "size": 80204,
+   "chip": "معالج فانيلا HSP",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـفانيلا HSP V1 (معالج فانيلا HSP). الأسماء عربي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/12/02. الحجم 78 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "فانيلا HSP V1 — نايل سات — إنجليزي غير محدد",
+   "model": "معالج فانيلا HSP",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90044.bin",
+   "host": "github-raw",
+   "date": "2026/12/02",
+   "status": "ok",
+   "size": 83900,
+   "chip": "معالج فانيلا HSP",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـفانيلا HSP V1 (معالج فانيلا HSP). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/12/02. الحجم 82 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "فانيلا HSP V2 — motor — عربي غير محدد",
+   "model": "معالج فانيلا HSP",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90045.bin",
+   "host": "github-raw",
+   "date": "2026/12/02",
+   "status": "ok",
+   "size": 475952,
+   "chip": "معالج فانيلا HSP",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـفانيلا HSP V2 (معالج فانيلا HSP). الأسماء عربي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/12/02. الحجم 465 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "فانيلا HSP V2 — motor — إنجليزي غير محدد",
+   "model": "معالج فانيلا HSP",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90046.bin",
+   "host": "github-raw",
+   "date": "2026/12/02",
+   "status": "ok",
+   "size": 497592,
+   "chip": "معالج فانيلا HSP",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـفانيلا HSP V2 (معالج فانيلا HSP). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/12/02. الحجم 486 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "فانيلا HSP V2 — نايل سات — عربي غير محدد",
+   "model": "معالج فانيلا HSP",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90047.bin",
+   "host": "github-raw",
+   "date": "2026/12/02",
+   "status": "ok",
+   "size": 83636,
+   "chip": "معالج فانيلا HSP",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـفانيلا HSP V2 (معالج فانيلا HSP). الأسماء عربي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/12/02. الحجم 82 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "فانيلا HSP V2 — نايل سات — إنجليزي غير محدد",
+   "model": "معالج فانيلا HSP",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90048.bin",
+   "host": "github-raw",
+   "date": "2026/12/02",
+   "status": "ok",
+   "size": 87500,
+   "chip": "معالج فانيلا HSP",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـفانيلا HSP V2 (معالج فانيلا HSP). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/12/02. الحجم 85 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "قواعد قنوات BOUTQ (Twin DB) — motor — عربي غير محدد",
+   "model": "قاعدة قنوات Twin DB",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/313.bin",
+   "host": "github-raw",
+   "date": "2026/11/21",
+   "status": "ok",
+   "size": 684032,
+   "chip": "قاعدة قنوات Twin DB",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـقواعد قنوات BOUTQ (Twin DB) (قاعدة قنوات Twin DB). الأسماء عربي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/11/21. الحجم 668 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "قواعد قنوات BOUTQ (Twin DB) — نايل سات — عربي غير محدد",
+   "model": "قاعدة قنوات Twin DB",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/314.bin",
+   "host": "github-raw",
+   "date": "2026/11/21",
+   "status": "ok",
+   "size": 212992,
+   "chip": "قاعدة قنوات Twin DB",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـقواعد قنوات BOUTQ (Twin DB) (قاعدة قنوات Twin DB). الأسماء عربي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/11/21. الحجم 208 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "قواعد قنوات BOUTQ (Twin DB) — نايل سات — إنجليزي غير محدد",
+   "model": "قاعدة قنوات Twin DB",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/315.bin",
+   "host": "github-raw",
+   "date": "2026/11/21",
+   "status": "ok",
+   "size": 180224,
+   "chip": "قاعدة قنوات Twin DB",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـقواعد قنوات BOUTQ (Twin DB) (قاعدة قنوات Twin DB). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/11/21. الحجم 176 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  },
+  {
+   "title": "ترومان 1000 SBD03 (فلاشة كاملة) — other — عربي غير محدد",
+   "model": "فلاشة كاملة 16 ميجا",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/327.bin",
+   "host": "github-raw",
+   "date": "2026/11/21",
+   "status": "ok",
+   "size": 16777216,
+   "chip": "فلاشة كاملة 16 ميجا",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files",
+   "description": "ملف قنوات لـترومان 1000 SBD03 (فلاشة كاملة) (فلاشة كاملة 16 ميجا). الأسماء عربي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/11/21. الحجم 16384 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+  }
+ ]
+}

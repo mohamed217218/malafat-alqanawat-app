@@ -1,1 +1,17 @@
-{"id":"nova-premier","title":"نوفا بريمير","type":"soft","items":[{"title":"نوفا بريمير 2517D 5G — سوفت SDN1 (2G/16M) بيج بوكس","model":"2517 / 16M","link":"https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/nova-premier-2517d-5g-sdn1-2g-16m-bigbox-67053-rls6-20261020-105212.bin","host":"direct","date":null,"status":"ok"}]}
+{
+ "id": "nova-premier",
+ "title": "نوفا بريمير",
+ "type": "soft",
+ "items": [
+  {
+   "title": "نوفا بريمير 2517D 5G — سوفت SDN1 (2G/16M) بيج بوكس",
+   "model": "2517 / 16M",
+   "link": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/nova-premier-2517d-5g-sdn1-2g-16m-bigbox-67053-rls6-20261020-105212.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 2517 / 16M. نوفا بريمير 2517D 5G — سوفت SDN1 (2G/16M) بيج بوكس. يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  }
+ ],
+ "count": 1
+}

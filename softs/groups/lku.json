@@ -1,1 +1,62 @@
-{"id":"lku","title":"سيناتور صن بلص 2507 و2517","type":"soft","items":[{"title":"سيناتور 999 بلوتوث داخلي 2507L بلوجو سيناتور — 1G/8M SLS21 67648","model":"2507 / 8M","link":"https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/lku-senator-999-blutooth-internal-2507l-senatorlogo-1g-8m-sls21-67648-rls6-20261120-112819.bin","host":"direct","date":null,"status":"ok"},{"title":"سيناتور 999 بلوتوث 2507L — 1G/8M SLA3 67644","model":"2507 / 8M","link":"https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/lku-senator-999-blutooth-2507l-1g-8m-sla3-67644-rls6-20261120-105232.bin","host":"direct","date":null,"status":"ok"},{"title":"سيناتور 9900 كومبو 2507L داخلي — 1G/8M SLA3 67644","model":"2507 / 8M","link":"https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/gsp-senator-9900-combo-2507l-1g-8m-sla3-internal-67644-rls6-20261120-105526.bin","host":"direct","date":null,"status":"ok"},{"title":"سيناتور 9000 بلس داخلي 2507 كومبو — 1G/8M SLA1 SLS11 67642","model":"2507 / 8M","link":"https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/gsp-senator-9000-plus-internal-2507-combo-1g-8m-sla1-sls11-67642-rls6-20261120-113146.bin","host":"direct","date":null,"status":"ok"},{"title":"سيناتور 9000 واي فاي 2507L كومبو — 1G/8M SLA1 67642","model":"2507 / 8M","link":"https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/gsp-senator-9000-wifi-2507l-combo-1g-8m-sla1-67642-rls6-20261120-114456.bin","host":"direct","date":null,"status":"ok"},{"title":"سيناتور 9900 ماجيك 2517L LCD 5G — 1G/16M SLS16 67648","model":"2517 / 16M","link":"https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/lku-senator-9900-magic-2517l-1g-16m-sls16-lcd-5g-67648-rls6-20261120-114840.bin","host":"direct","date":null,"status":"ok"}]}
+{
+ "id": "lku",
+ "title": "سيناتور صن بلص 2507 و2517",
+ "type": "soft",
+ "items": [
+  {
+   "title": "سيناتور 999 بلوتوث داخلي 2507L بلوجو سيناتور — 1G/8M SLS21 67648",
+   "model": "2507 / 8M",
+   "link": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/lku-senator-999-blutooth-internal-2507l-senatorlogo-1g-8m-sls21-67648-rls6-20261120-112819.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 2507 / 8M. سيناتور 999 بلوتوث داخلي 2507L بلوجو سيناتور — 1G/8M SLS21 67648. يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "سيناتور 999 بلوتوث 2507L — 1G/8M SLA3 67644",
+   "model": "2507 / 8M",
+   "link": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/lku-senator-999-blutooth-2507l-1g-8m-sla3-67644-rls6-20261120-105232.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 2507 / 8M. سيناتور 999 بلوتوث 2507L — 1G/8M SLA3 67644. يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "سيناتور 9900 كومبو 2507L داخلي — 1G/8M SLA3 67644",
+   "model": "2507 / 8M",
+   "link": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/gsp-senator-9900-combo-2507l-1g-8m-sla3-internal-67644-rls6-20261120-105526.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 2507 / 8M. سيناتور 9900 كومبو 2507L داخلي — 1G/8M SLA3 67644. يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "سيناتور 9000 بلس داخلي 2507 كومبو — 1G/8M SLA1 SLS11 67642",
+   "model": "2507 / 8M",
+   "link": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/gsp-senator-9000-plus-internal-2507-combo-1g-8m-sla1-sls11-67642-rls6-20261120-113146.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 2507 / 8M. سيناتور 9000 بلس داخلي 2507 كومبو — 1G/8M SLA1 SLS11 67642. يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "سيناتور 9000 واي فاي 2507L كومبو — 1G/8M SLA1 67642",
+   "model": "2507 / 8M",
+   "link": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/gsp-senator-9000-wifi-2507l-combo-1g-8m-sla1-67642-rls6-20261120-114456.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 2507 / 8M. سيناتور 9000 واي فاي 2507L كومبو — 1G/8M SLA1 67642. يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "سيناتور 9900 ماجيك 2517L LCD 5G — 1G/16M SLS16 67648",
+   "model": "2517 / 16M",
+   "link": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/lku-senator-9900-magic-2517l-1g-16m-sls16-lcd-5g-67648-rls6-20261120-114840.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 2517 / 16M. سيناتور 9900 ماجيك 2517L LCD 5G — 1G/16M SLS16 67648. يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  }
+ ],
+ "count": 6
+}

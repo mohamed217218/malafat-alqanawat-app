@@ -1,1 +1,35 @@
-{"id":"smartcard-wifi-internal","title":"سوفتات واي فاي داخلي","type":"smartcard","items":[{"title":"سوفت 1506TV — واي فاي داخلي","model":"1506TV / 1506","link":"https://www.mediafire.com/file/5jaqatmurqg40dz/1506TV_4M_WIFI_7STARS_888_PRO.bin/file","host":"mediafire","date":null,"status":"ok"},{"title":"ملف إضافي — HYPER X6 PRO (1506TV 512/4M)","model":"1506TV / 1506 / 4M","link":"https://www.mediafire.com/file/3tedabwvp3gyab0/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file","host":"mediafire","date":null,"status":"ok"},{"title":"سوفت 1506HV — HYPER X6 PRO (واي فاي داخلي)","model":"1506HV / 1506","link":"https://www.mediafire.com/file/zw8ebxg1f2zk5se/HYPER_X6_PRO_Internal_1506HV_512_4M.bin/file","host":"mediafire","date":null,"status":"ok"}]}
+{
+ "id": "smartcard-wifi-internal",
+ "title": "سوفتات واي فاي داخلي",
+ "type": "smartcard",
+ "items": [
+  {
+   "title": "سوفت 1506TV — واي فاي داخلي",
+   "model": "1506TV / 1506",
+   "link": "https://www.mediafire.com/file/5jaqatmurqg40dz/1506TV_4M_WIFI_7STARS_888_PRO.bin/file",
+   "host": "mediafire",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 1506TV / 1506. سوفت 1506TV — واي فاي داخلي. يتحمّل من ميديا فاير ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "ملف إضافي — HYPER X6 PRO (1506TV 512/4M)",
+   "model": "1506TV / 1506 / 4M",
+   "link": "https://www.mediafire.com/file/3tedabwvp3gyab0/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file",
+   "host": "mediafire",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 1506TV / 1506 / 4M. ملف إضافي — HYPER X6 PRO (1506TV 512/4M). يتحمّل من ميديا فاير ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "سوفت 1506HV — HYPER X6 PRO (واي فاي داخلي)",
+   "model": "1506HV / 1506",
+   "link": "https://www.mediafire.com/file/zw8ebxg1f2zk5se/HYPER_X6_PRO_Internal_1506HV_512_4M.bin/file",
+   "host": "mediafire",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 1506HV / 1506. سوفت 1506HV — HYPER X6 PRO (واي فاي داخلي). يتحمّل من ميديا فاير ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  }
+ ],
+ "count": 3
+}
