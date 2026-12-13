@@ -1,6 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "2.0",
-  "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/channels-2.0.apk",
-  "notes": "النسخة النهائية: الكتالوج كله جوّه البرنامج وبيشتغل من غير نت، بحث واحد في كل حاجة، والتحميل جوّه التطبيق من غير أي رابط أو متصفح."
+  "versionCode": 206,
+  "versionName": "2.06",
+  "url": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/channels-2.06.apk",
+  "sha256": "fcb7dc5e9c101d34ca511bfb98bdf78c29afaae16c63838fc4abb60832c50787",
+  "notes": "البحث بقى يعرض الملفات نفسها مش أسماء مجموعات، وبحث أذكى بالحروف العربية."
 }
