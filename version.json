@@ -1,7 +1,7 @@
 {
-  "versionCode": 207,
-  "versionName": "2.07",
-  "url": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/channels-2.07.apk",
-  "sha256": "497f4d4883a33ee7c33711de3f4b5b99432b2a117265b93c7bc0b9c79cf172b9",
-  "notes": "زرار طلب كود التفعيل على واتساب في شاشة القفل"
+  "versionCode": 208,
+  "versionName": "2.08",
+  "url": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/channels-2.08.apk",
+  "sha256": "bc17d25a3493b3c5adce888004ea619808b17f7caa3bba3dba0fc95cbe752c02",
+  "notes": "القايمة بتفتح لوحدها وأسرع، والتفاصيل تتحمل عند الفتح"
 }
