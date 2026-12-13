@@ -1,196 +1,203 @@
 {
-  "version": 2,
-  "generated": "2026-12-13T11:15:20+00:00",
-  "total": 1465,
-  "groups": [
-    {
-      "id": "smartcard-4m-wifi-external",
-      "title": "سوفتات 4 ميجا — واي فاي خارجي",
-      "type": "smartcard",
-      "count": 5,
-      "file": "groups/smartcard-4m-wifi-external.json"
-    },
-    {
-      "id": "smartcard-wifi-internal",
-      "title": "سوفتات واي فاي داخلي",
-      "type": "smartcard",
-      "count": 3,
-      "file": "groups/smartcard-wifi-internal.json"
-    },
-    {
-      "id": "smartcard-8m-wifi-internal",
-      "title": "سوفتات 8 ميجا — واي فاي داخلي",
-      "type": "smartcard",
-      "count": 6,
-      "file": "groups/smartcard-8m-wifi-internal.json"
-    },
-    {
-      "id": "nova-premier",
-      "title": "نوفا بريمير",
-      "type": "soft",
-      "count": 1,
-      "file": "groups/nova-premier.json"
-    },
-    {
-      "id": "1506tv-hv",
-      "title": "سوفتات 1506TV و1506HV",
-      "type": "soft",
-      "count": 6,
-      "file": "groups/1506tv-hv.json"
-    },
-    {
-      "id": "lku",
-      "title": "سيناتور صن بلص 2507 و2517",
-      "type": "soft",
-      "count": 6,
-      "file": "groups/lku.json"
-    },
-    {
-      "id": "senator",
-      "title": "سيناتور",
-      "type": "soft",
-      "count": 9,
-      "file": "groups/senator.json"
-    },
-    {
-      "id": "masrawy-other",
-      "title": "مواضيع متنوعة",
-      "type": "mixed",
-      "count": 361,
-      "file": "groups/masrawy-other.json"
-    },
-    {
-      "id": "masrawy-channel-files-1506c",
-      "title": "ملفات قنوات — 1506C و1512",
-      "type": "channels",
-      "count": 76,
-      "file": "groups/masrawy-channel-files-1506c.json"
-    },
-    {
-      "id": "masrawy-channel-files-1506",
-      "title": "ملفات قنوات — 1506TV و1506HV",
-      "type": "channels",
-      "count": 186,
-      "file": "groups/masrawy-channel-files-1506.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2021",
-      "title": "ملفات قنوات — موديلات تانية — ٢٠٢١",
-      "type": "channels",
-      "count": 1,
-      "file": "groups/masrawy-channel-files-other-2021.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-01",
-      "title": "ملفات قنوات — موديلات تانية — يناير ٢٠٢٦",
-      "type": "channels",
-      "count": 56,
-      "file": "groups/masrawy-channel-files-other-2026-01.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-02",
-      "title": "ملفات قنوات — موديلات تانية — فبراير ٢٠٢٦",
-      "type": "channels",
-      "count": 72,
-      "file": "groups/masrawy-channel-files-other-2026-02.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-03",
-      "title": "ملفات قنوات — موديلات تانية — مارس ٢٠٢٦",
-      "type": "channels",
-      "count": 50,
-      "file": "groups/masrawy-channel-files-other-2026-03.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-04",
-      "title": "ملفات قنوات — موديلات تانية — أبريل ٢٠٢٦",
-      "type": "channels",
-      "count": 57,
-      "file": "groups/masrawy-channel-files-other-2026-04.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-05",
-      "title": "ملفات قنوات — موديلات تانية — مايو ٢٠٢٦",
-      "type": "channels",
-      "count": 97,
-      "file": "groups/masrawy-channel-files-other-2026-05.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-06",
-      "title": "ملفات قنوات — موديلات تانية — يونيو ٢٠٢٦",
-      "type": "channels",
-      "count": 80,
-      "file": "groups/masrawy-channel-files-other-2026-06.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-07",
-      "title": "ملفات قنوات — موديلات تانية — يوليو ٢٠٢٦",
-      "type": "channels",
-      "count": 60,
-      "file": "groups/masrawy-channel-files-other-2026-07.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-08",
-      "title": "ملفات قنوات — موديلات تانية — أغسطس ٢٠٢٦",
-      "type": "channels",
-      "count": 54,
-      "file": "groups/masrawy-channel-files-other-2026-08.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-09",
-      "title": "ملفات قنوات — موديلات تانية — سبتمبر ٢٠٢٦",
-      "type": "channels",
-      "count": 44,
-      "file": "groups/masrawy-channel-files-other-2026-09.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-10",
-      "title": "ملفات قنوات — موديلات تانية — أكتوبر ٢٠٢٦",
-      "type": "channels",
-      "count": 66,
-      "file": "groups/masrawy-channel-files-other-2026-10.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-11",
-      "title": "ملفات قنوات — موديلات تانية — نوفمبر ٢٠٢٦",
-      "type": "channels",
-      "count": 36,
-      "file": "groups/masrawy-channel-files-other-2026-11.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-2026-12",
-      "title": "ملفات قنوات — موديلات تانية — ديسمبر ٢٠٢٦",
-      "type": "channels",
-      "count": 30,
-      "file": "groups/masrawy-channel-files-other-2026-12.json"
-    },
-    {
-      "id": "masrawy-channel-files-other-undated",
-      "title": "ملفات قنوات — موديلات تانية — بدون تاريخ",
-      "type": "channels",
-      "count": 9,
-      "file": "groups/masrawy-channel-files-other-undated.json"
-    },
-    {
-      "id": "masrawy-tools",
-      "title": "أدوات وبرامج",
-      "type": "tools",
-      "count": 29,
-      "file": "groups/masrawy-tools.json"
-    },
-    {
-      "id": "masrawy-softs",
-      "title": "سوفتات صن بلص",
-      "type": "soft",
-      "count": 58,
-      "file": "groups/masrawy-softs.json"
-    },
-    {
-      "id": "masrawy-flash",
-      "title": "فلاشات ودامبات صن بلص",
-      "type": "flash",
-      "count": 7,
-      "file": "groups/masrawy-flash.json"
-    }
-  ]
+ "version": 2,
+ "generated": "2026-12-13T13:20:00+00:00",
+ "total": 1469,
+ "groups": [
+  {
+   "id": "channel-files-today",
+   "title": "ملفات قنوات — محدّثة اليوم",
+   "type": "channel",
+   "count": 4,
+   "file": "groups/channel-files-today.json"
+  },
+  {
+   "id": "smartcard-4m-wifi-external",
+   "title": "سوفتات 4 ميجا — واي فاي خارجي",
+   "type": "smartcard",
+   "count": 5,
+   "file": "groups/smartcard-4m-wifi-external.json"
+  },
+  {
+   "id": "smartcard-wifi-internal",
+   "title": "سوفتات واي فاي داخلي",
+   "type": "smartcard",
+   "count": 3,
+   "file": "groups/smartcard-wifi-internal.json"
+  },
+  {
+   "id": "smartcard-8m-wifi-internal",
+   "title": "سوفتات 8 ميجا — واي فاي داخلي",
+   "type": "smartcard",
+   "count": 6,
+   "file": "groups/smartcard-8m-wifi-internal.json"
+  },
+  {
+   "id": "nova-premier",
+   "title": "نوفا بريمير",
+   "type": "soft",
+   "count": 1,
+   "file": "groups/nova-premier.json"
+  },
+  {
+   "id": "1506tv-hv",
+   "title": "سوفتات 1506TV و1506HV",
+   "type": "soft",
+   "count": 6,
+   "file": "groups/1506tv-hv.json"
+  },
+  {
+   "id": "lku",
+   "title": "سيناتور صن بلص 2507 و2517",
+   "type": "soft",
+   "count": 6,
+   "file": "groups/lku.json"
+  },
+  {
+   "id": "senator",
+   "title": "سيناتور",
+   "type": "soft",
+   "count": 9,
+   "file": "groups/senator.json"
+  },
+  {
+   "id": "masrawy-other",
+   "title": "مواضيع متنوعة",
+   "type": "mixed",
+   "count": 361,
+   "file": "groups/masrawy-other.json"
+  },
+  {
+   "id": "masrawy-channel-files-1506c",
+   "title": "ملفات قنوات — 1506C و1512",
+   "type": "channels",
+   "count": 76,
+   "file": "groups/masrawy-channel-files-1506c.json"
+  },
+  {
+   "id": "masrawy-channel-files-1506",
+   "title": "ملفات قنوات — 1506TV و1506HV",
+   "type": "channels",
+   "count": 186,
+   "file": "groups/masrawy-channel-files-1506.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2021",
+   "title": "ملفات قنوات — موديلات تانية — ٢٠٢١",
+   "type": "channels",
+   "count": 1,
+   "file": "groups/masrawy-channel-files-other-2021.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-01",
+   "title": "ملفات قنوات — موديلات تانية — يناير ٢٠٢٦",
+   "type": "channels",
+   "count": 56,
+   "file": "groups/masrawy-channel-files-other-2026-01.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-02",
+   "title": "ملفات قنوات — موديلات تانية — فبراير ٢٠٢٦",
+   "type": "channels",
+   "count": 72,
+   "file": "groups/masrawy-channel-files-other-2026-02.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-03",
+   "title": "ملفات قنوات — موديلات تانية — مارس ٢٠٢٦",
+   "type": "channels",
+   "count": 50,
+   "file": "groups/masrawy-channel-files-other-2026-03.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-04",
+   "title": "ملفات قنوات — موديلات تانية — أبريل ٢٠٢٦",
+   "type": "channels",
+   "count": 57,
+   "file": "groups/masrawy-channel-files-other-2026-04.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-05",
+   "title": "ملفات قنوات — موديلات تانية — مايو ٢٠٢٦",
+   "type": "channels",
+   "count": 97,
+   "file": "groups/masrawy-channel-files-other-2026-05.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-06",
+   "title": "ملفات قنوات — موديلات تانية — يونيو ٢٠٢٦",
+   "type": "channels",
+   "count": 80,
+   "file": "groups/masrawy-channel-files-other-2026-06.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-07",
+   "title": "ملفات قنوات — موديلات تانية — يوليو ٢٠٢٦",
+   "type": "channels",
+   "count": 60,
+   "file": "groups/masrawy-channel-files-other-2026-07.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-08",
+   "title": "ملفات قنوات — موديلات تانية — أغسطس ٢٠٢٦",
+   "type": "channels",
+   "count": 54,
+   "file": "groups/masrawy-channel-files-other-2026-08.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-09",
+   "title": "ملفات قنوات — موديلات تانية — سبتمبر ٢٠٢٦",
+   "type": "channels",
+   "count": 44,
+   "file": "groups/masrawy-channel-files-other-2026-09.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-10",
+   "title": "ملفات قنوات — موديلات تانية — أكتوبر ٢٠٢٦",
+   "type": "channels",
+   "count": 66,
+   "file": "groups/masrawy-channel-files-other-2026-10.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-11",
+   "title": "ملفات قنوات — موديلات تانية — نوفمبر ٢٠٢٦",
+   "type": "channels",
+   "count": 36,
+   "file": "groups/masrawy-channel-files-other-2026-11.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-2026-12",
+   "title": "ملفات قنوات — موديلات تانية — ديسمبر ٢٠٢٦",
+   "type": "channels",
+   "count": 30,
+   "file": "groups/masrawy-channel-files-other-2026-12.json"
+  },
+  {
+   "id": "masrawy-channel-files-other-undated",
+   "title": "ملفات قنوات — موديلات تانية — بدون تاريخ",
+   "type": "channels",
+   "count": 9,
+   "file": "groups/masrawy-channel-files-other-undated.json"
+  },
+  {
+   "id": "masrawy-tools",
+   "title": "أدوات وبرامج",
+   "type": "tools",
+   "count": 29,
+   "file": "groups/masrawy-tools.json"
+  },
+  {
+   "id": "masrawy-softs",
+   "title": "سوفتات صن بلص",
+   "type": "soft",
+   "count": 58,
+   "file": "groups/masrawy-softs.json"
+  },
+  {
+   "id": "masrawy-flash",
+   "title": "فلاشات ودامبات صن بلص",
+   "type": "flash",
+   "count": 7,
+   "file": "groups/masrawy-flash.json"
+  }
+ ]
 }

@@ -1,0 +1,55 @@
+{
+ "id": "channel-files-today",
+ "title": "ملفات قنوات — محدّثة اليوم",
+ "type": "channel",
+ "items": [
+  {
+   "title": "صن بلص داكي — نايل سات مرتب ومعرب (ملف اليوم)",
+   "model": "Sunplus / db15",
+   "link": "https://masrawysat.com/chs/%D9%85%D9%84%D9%81-%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%B5%D9%86-%D8%A8%D9%84%D8%B5-%D8%AF%D8%A7%D9%83%D9%8A",
+   "host": "ours",
+   "date": "2026-12-13",
+   "status": "ok",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-daky-db15.bin",
+   "file": "files/2026-12-13/sunplus-daky-db15.bin",
+   "size": 114532,
+   "chip": "sunplus-hd"
+  },
+  {
+   "title": "H1mini — سالك وكيوماكس من 211 فما فوق (ملف اليوم)",
+   "model": "GX / H1mini (sdx)",
+   "link": "https://masrawysat.com/chs/",
+   "host": "ours",
+   "date": "2026-12-13",
+   "status": "ok",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/gx-h1mini.sdx",
+   "file": "files/2026-12-13/gx-h1mini.sdx",
+   "size": 40763,
+   "chip": "gx-hd"
+  },
+  {
+   "title": "ستارنت جولد Q1 مونتاج — نايل سات مرتب ومعرب (ملف اليوم)",
+   "model": "Montage / StarNet Q1",
+   "link": "https://masrawysat.com/chs/",
+   "host": "ours",
+   "date": "2026-12-13",
+   "status": "ok",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/montage-starnet-q1.bin",
+   "file": "files/2026-12-13/montage-starnet-q1.bin",
+   "size": 311268,
+   "chip": "montage-hd"
+  },
+  {
+   "title": "NEWMAX NM-774 MINI HD الأسود — نايل سات مرتب ومعرب (ملف اليوم)",
+   "model": "NEWMAX NM-774 (DBM)",
+   "link": "https://masrawysat.com/chs/%D9%85%D9%84%D9%81-%D9%82%D9%86%D9%88%D8%A7%D8%AA-NEWMAX-NM-774-MINI-HD-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+   "host": "ours",
+   "date": "2026-12-13",
+   "status": "ok",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/newmax-nm774.dbm",
+   "file": "files/2026-12-13/newmax-nm774.dbm",
+   "size": 785260,
+   "chip": "other-hd"
+  }
+ ]
+}
