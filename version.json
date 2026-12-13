@@ -1,7 +1,7 @@
 {
-  "versionCode": 209,
-  "versionName": "2.09",
-  "url": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/channels-2.09.apk",
-  "sha256": "5c548b7bb396622e3fbaa3dbf58104790fb8e1824bba02599e4a27d2f2267c46",
-  "notes": "كل سوفت بقى بيشرح نفسه: وصف عربي على كل عنصر، ومفيش أي حاجة بتطلب تسجيل دخول"
+  "versionCode": 210,
+  "versionName": "2.10",
+  "url": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/channels-2.10.apk",
+  "sha256": "acc2531d6a21c3448af5f1ace86d54264bd57ff0630aca9414b726632c029b3e",
+  "notes": "كل سوفت بيشرح نفسه + خانة «شبكات هوائية» + التحديث بيوصل بسرعة"
 }
