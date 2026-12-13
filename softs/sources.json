@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "type": "mediafire_folder",
+      "key": "yqj1raivkhues",
+      "name": "1506HV — واي فاي خارجي 4 ميجا",
+      "category": "smartcard-4m-wifi-external"
+    },
+    {
+      "type": "mediafire_folder",
+      "key": "wl3h9da8020qz",
+      "name": "1506T — واي فاي خارجي 4 ميجا",
+      "category": "smartcard-4m-wifi-external"
+    },
+    {
+      "type": "mediafire_folder",
+      "key": "5agyzibdtsaua",
+      "name": "1506TV — واي فاي خارجي 4 ميجا",
+      "category": "smartcard-4m-wifi-external"
+    },
+    {
+      "type": "mediafire_folder",
+      "key": "0kwc2eokgv7qd",
+      "name": "1506HV — واي فاي خارجي 8 ميجا (تعذر الوصول للمصدر)",
+      "category": "smartcard-8m-wifi-external"
+    }
+  ]
+}
