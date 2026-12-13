@@ -1,6 +1,6 @@
 {
-  "versionCode": 197,
-  "versionName": "1.97",
-  "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/channels-1.97.apk",
-  "notes": "التطبيق بيفتح للتصفح من غير بوابة تفعيل، والتفعيل بيطلب عند الحفظ بعد حفظتين تجربة. قسم سوفتات الريسيفر فيه بحث فوري ومجموعات بتتفتح وتتقفل، وبيستحمل كتالوج كبير."
+  "versionCode": 198,
+  "versionName": "1.98",
+  "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/channels-1.98.apk",
+  "notes": "قسم السوفتات بقى بكتالوج مقسّم: مجموعات بتتفتح وتتقفل، بحث فوري وبحث في كل السوفتات، وإعادة محاولة لو التحميل فشل. التطبيق بيفتح للتصفح والتفعيل عند الحفظ بعد حفظتين تجربة."
 }
