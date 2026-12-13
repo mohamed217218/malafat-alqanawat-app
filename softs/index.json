@@ -11,7 +11,7 @@
       "count": 5,
       "file": "groups/smartcard-4m-wifi-external.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/smartcard-4m-wifi-external.json",
-      "size_bytes": 1870
+      "size_bytes": 2620
     },
     {
       "id": "smartcard-wifi-internal",
@@ -19,7 +19,7 @@
       "count": 3,
       "file": "groups/smartcard-wifi-internal.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/smartcard-wifi-internal.json",
-      "size_bytes": 1027
+      "size_bytes": 1491
     },
     {
       "id": "smartcard-8m-wifi-internal",
@@ -27,7 +27,7 @@
       "count": 6,
       "file": "groups/smartcard-8m-wifi-internal.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/smartcard-8m-wifi-internal.json",
-      "size_bytes": 1795
+      "size_bytes": 2737
     },
     {
       "id": "nova-premier",
@@ -35,7 +35,7 @@
       "count": 1,
       "file": "groups/nova-premier.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/nova-premier.json",
-      "size_bytes": 550
+      "size_bytes": 702
     },
     {
       "id": "1506tv-hv",
@@ -43,7 +43,7 @@
       "count": 6,
       "file": "groups/1506tv-hv.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/1506tv-hv.json",
-      "size_bytes": 2483
+      "size_bytes": 3223
     },
     {
       "id": "lku",
@@ -51,7 +51,7 @@
       "count": 6,
       "file": "groups/lku.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/lku.json",
-      "size_bytes": 2997
+      "size_bytes": 3798
     },
     {
       "id": "senator",
@@ -59,7 +59,7 @@
       "count": 9,
       "file": "groups/senator.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/senator.json",
-      "size_bytes": 3252
+      "size_bytes": 4931
     },
     {
       "id": "masrawy-other",
@@ -67,15 +67,31 @@
       "count": 153,
       "file": "groups/masrawy-other.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-other.json",
-      "size_bytes": 56577
+      "size_bytes": 67570
     },
     {
-      "id": "masrawy-channel-files",
-      "name": "ملفات قنوات صن بلص — مصراوي سات",
-      "count": 435,
-      "file": "groups/masrawy-channel-files.json",
-      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-channel-files.json",
-      "size_bytes": 170984
+      "id": "masrawy-channel-files-1506c",
+      "name": "ملفات قنوات 1506C و1512 — مصراوي سات",
+      "count": 41,
+      "file": "groups/masrawy-channel-files-1506c.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-channel-files-1506c.json",
+      "size_bytes": 25105
+    },
+    {
+      "id": "masrawy-channel-files-1506",
+      "name": "ملفات قنوات 1506TV و1506HV — مصراوي سات",
+      "count": 88,
+      "file": "groups/masrawy-channel-files-1506.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-channel-files-1506.json",
+      "size_bytes": 53027
+    },
+    {
+      "id": "masrawy-channel-files-other",
+      "name": "ملفات قنوات موديلات تانية — مصراوي سات",
+      "count": 306,
+      "file": "groups/masrawy-channel-files-other.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-channel-files-other.json",
+      "size_bytes": 166977
     },
     {
       "id": "masrawy-tools",
@@ -83,7 +99,7 @@
       "count": 15,
       "file": "groups/masrawy-tools.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-tools.json",
-      "size_bytes": 6600
+      "size_bytes": 8681
     },
     {
       "id": "masrawy-softs",
@@ -91,7 +107,7 @@
       "count": 23,
       "file": "groups/masrawy-softs.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-softs.json",
-      "size_bytes": 8509
+      "size_bytes": 12172
     },
     {
       "id": "masrawy-flash",
@@ -99,7 +115,7 @@
       "count": 3,
       "file": "groups/masrawy-flash.json",
       "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-flash.json",
-      "size_bytes": 1223
+      "size_bytes": 1622
     }
   ]
 }
