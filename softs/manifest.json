@@ -1,10 +1,127 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "base_url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/",
-  "total_files": 22,
+  "total_files": 34,
   "total_bytes": 122191872,
   "groups": [
+    {
+      "id": "smartcard-4m-wifi-external",
+      "name": "سوفتات 4 ميجا — واي فاي خارجي",
+      "count": 3,
+      "files": [
+        {
+          "name": "سوفت 1506HV — واي فاي خارجي (4 ميجا)",
+          "slug": "sc-4m-ext-1.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/folder/yqj1raivkhues/1506HV",
+          "open_external": true
+        },
+        {
+          "name": "سوفت 1506T — واي فاي خارجي (4 ميجا)",
+          "slug": "sc-4m-ext-2.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/folder/wl3h9da8020qz/1506T",
+          "open_external": true
+        },
+        {
+          "name": "سوفت 1506TV — واي فاي خارجي (4 ميجا)",
+          "slug": "sc-4m-ext-3.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/folder/5agyzibdtsaua/1506TV",
+          "open_external": true
+        }
+      ]
+    },
+    {
+      "id": "smartcard-wifi-internal",
+      "name": "سوفتات واي فاي داخلي",
+      "count": 3,
+      "files": [
+        {
+          "name": "سوفت 1506TV — واي فاي داخلي",
+          "slug": "sc-int-1.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/file/5jaqatmurqg40dz/1506TV_4M_WIFI_7STARS_888_PRO.bin/file",
+          "open_external": true
+        },
+        {
+          "name": "ملف إضافي — HYPER X6 PRO (1506TV 512/4M)",
+          "slug": "sc-int-2.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/file/3tedabwvp3gyab0/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file",
+          "open_external": true
+        },
+        {
+          "name": "سوفت 1506HV — HYPER X6 PRO (واي فاي داخلي)",
+          "slug": "sc-int-3.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/file/zw8ebxg1f2zk5se/HYPER_X6_PRO_Internal_1506HV_512_4M.bin/file",
+          "open_external": true
+        }
+      ]
+    },
+    {
+      "id": "smartcard-8m-wifi-internal",
+      "name": "سوفتات 8 ميجا — واي فاي داخلي",
+      "count": 6,
+      "files": [
+        {
+          "name": "سوفت 1506HV — تمهيدي أول",
+          "slug": "sc-8m-int-1.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/file/zff2gnzhpt8cwha/1.bin/file",
+          "open_external": true
+        },
+        {
+          "name": "سوفت 1506HV — تمهيدي ثاني",
+          "slug": "sc-8m-int-2.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/file/yt65km23rqch6l7/2%255.bin/file",
+          "open_external": true
+        },
+        {
+          "name": "سوفت 1506HV — ملف التحويل",
+          "slug": "sc-8m-int-3.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/file/k89pw9tx8min7q2/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file",
+          "open_external": true
+        },
+        {
+          "name": "سوفت 1506TV — تمهيدي أول",
+          "slug": "sc-8m-int-4.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/file/oz5li9o8tb2atn8/1.bin/file",
+          "open_external": true
+        },
+        {
+          "name": "سوفت 1506TV — تمهيدي ثاني",
+          "slug": "sc-8m-int-5.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/file/i7q00lu67vtmdks/2%255.bin/file",
+          "open_external": true
+        },
+        {
+          "name": "سوفت 1506TV — ملف التحويل",
+          "slug": "sc-8m-int-6.bin",
+          "size": 0,
+          "size_label": "ميديافاير",
+          "url": "https://www.mediafire.com/file/f72au297aulhpmt/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file",
+          "open_external": true
+        }
+      ]
+    },
     {
       "id": "nova-premier",
       "name": "نوفا بريمير",
