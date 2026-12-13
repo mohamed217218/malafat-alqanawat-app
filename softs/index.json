@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-13",
+  "total_files": 665,
+  "total_bytes": 141066240,
+  "note": "فهرس مجموعات السوفتات. كل مجموعة في ملفها: groups/<id>.json",
+  "groups": [
+    {
+      "id": "smartcard-4m-wifi-external",
+      "name": "سوفتات 4 ميجا — واي فاي خارجي",
+      "count": 5,
+      "file": "groups/smartcard-4m-wifi-external.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/smartcard-4m-wifi-external.json",
+      "size_bytes": 1870
+    },
+    {
+      "id": "smartcard-wifi-internal",
+      "name": "سوفتات واي فاي داخلي",
+      "count": 3,
+      "file": "groups/smartcard-wifi-internal.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/smartcard-wifi-internal.json",
+      "size_bytes": 1027
+    },
+    {
+      "id": "smartcard-8m-wifi-internal",
+      "name": "سوفتات 8 ميجا — واي فاي داخلي",
+      "count": 6,
+      "file": "groups/smartcard-8m-wifi-internal.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/smartcard-8m-wifi-internal.json",
+      "size_bytes": 1795
+    },
+    {
+      "id": "nova-premier",
+      "name": "نوفا بريمير",
+      "count": 1,
+      "file": "groups/nova-premier.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/nova-premier.json",
+      "size_bytes": 550
+    },
+    {
+      "id": "1506tv-hv",
+      "name": "1506TV-HV",
+      "count": 6,
+      "file": "groups/1506tv-hv.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/1506tv-hv.json",
+      "size_bytes": 2483
+    },
+    {
+      "id": "lku",
+      "name": "سيناتور صن بلص 2507 و2517 LKU",
+      "count": 6,
+      "file": "groups/lku.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/lku.json",
+      "size_bytes": 2997
+    },
+    {
+      "id": "senator",
+      "name": "سيناتور",
+      "count": 9,
+      "file": "groups/senator.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/senator.json",
+      "size_bytes": 3252
+    },
+    {
+      "id": "masrawy-other",
+      "name": "مواضيع أخرى — مصراوي سات",
+      "count": 153,
+      "file": "groups/masrawy-other.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-other.json",
+      "size_bytes": 56577
+    },
+    {
+      "id": "masrawy-channel-files",
+      "name": "ملفات قنوات صن بلص — مصراوي سات",
+      "count": 435,
+      "file": "groups/masrawy-channel-files.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-channel-files.json",
+      "size_bytes": 170984
+    },
+    {
+      "id": "masrawy-tools",
+      "name": "أدوات وبرامج وشرح — مصراوي سات",
+      "count": 15,
+      "file": "groups/masrawy-tools.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-tools.json",
+      "size_bytes": 6600
+    },
+    {
+      "id": "masrawy-softs",
+      "name": "سوفتات صن بلص — مصراوي سات",
+      "count": 23,
+      "file": "groups/masrawy-softs.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-softs.json",
+      "size_bytes": 8509
+    },
+    {
+      "id": "masrawy-flash",
+      "name": "فلاشات ودامب صن بلص — مصراوي سات",
+      "count": 3,
+      "file": "groups/masrawy-flash.json",
+      "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/groups/masrawy-flash.json",
+      "size_bytes": 1223
+    }
+  ]
+}
