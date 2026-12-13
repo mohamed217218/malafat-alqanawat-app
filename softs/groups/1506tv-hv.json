@@ -1,0 +1,61 @@
+{
+ "id": "1506tv-hv",
+ "name": "1506TV-HV",
+ "count": 6,
+ "files": [
+  {
+   "name": "1506TV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000)",
+   "slug": "1mahmoudali1506tv-512m-4m-d352ff000000.bin",
+   "size": 3821568,
+   "size_label": "3.6 ميجا",
+   "md5": "2f6844e660e51a9ec74a2cdfb83a3b28",
+   "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/1mahmoudali1506tv-512m-4m-d352ff000000.bin",
+   "type": "direct"
+  },
+  {
+   "name": "1506TV — أونلاين وأوفلاين خارجي (1352FF000000)",
+   "slug": "3mahmoudali1506tv-1352ff000000.bin",
+   "size": 3821568,
+   "size_label": "3.6 ميجا",
+   "md5": "2c28cb783d84385b82c82ed027636edd",
+   "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/3mahmoudali1506tv-1352ff000000.bin",
+   "type": "direct"
+  },
+  {
+   "name": "1506HV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000)",
+   "slug": "4mahmoudali1506hv-512m-4m-d352ff000000.bin",
+   "size": 3821568,
+   "size_label": "3.6 ميجا",
+   "md5": "2f6844e660e51a9ec74a2cdfb83a3b28",
+   "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/4mahmoudali1506hv-512m-4m-d352ff000000.bin",
+   "type": "direct"
+  },
+  {
+   "name": "1506HV — أونلاين وأوفلاين خارجي (512M/4M — 1352FF000000)",
+   "slug": "6mahmoudali1506hv-512m-4m-1352ff000000.bin",
+   "size": 3821568,
+   "size_label": "3.6 ميجا",
+   "md5": "2c28cb783d84385b82c82ed027636edd",
+   "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/6mahmoudali1506hv-512m-4m-1352ff000000.bin",
+   "type": "direct"
+  },
+  {
+   "name": "1506TV — أونلاين وأوفلاين خارجي (F452FF000000)",
+   "slug": "2mahmiudali1506tv-f452ff000000.bin",
+   "size": 3821568,
+   "size_label": "3.6 ميجا",
+   "md5": "23211d18d464d1bb3aa77f3d62fe08ce",
+   "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/2mahmiudali1506tv-f452ff000000.bin",
+   "type": "direct"
+  },
+  {
+   "name": "1506HV — أونلاين وأوفلاين خارجي (512M/4M — F452FF000000)",
+   "slug": "5mahmoudali1506hv-512m-4m-f452ff000000.bin",
+   "size": 3821568,
+   "size_label": "3.6 ميجا",
+   "md5": "23211d18d464d1bb3aa77f3d62fe08ce",
+   "url": "https://cdn.jsdelivr.net/gh/mohamed217218/malafat-alqanawat-app@main/softs/5mahmoudali1506hv-512m-4m-f452ff000000.bin",
+   "type": "direct"
+  }
+ ]
+}
