@@ -1,7 +1,7 @@
 {
  "id": "smartcard-wifi-internal",
- "title": "سوفتات واي فاي داخلي",
- "type": "smartcard",
+ "title": "سوفتات الشبكة — واي فاي داخلي",
+ "type": "soft",
  "items": [
   {
    "title": "سوفت 1506TV — واي فاي داخلي",

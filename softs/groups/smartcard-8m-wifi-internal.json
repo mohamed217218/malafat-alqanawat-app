@@ -1,7 +1,7 @@
 {
  "id": "smartcard-8m-wifi-internal",
- "title": "سوفتات 8 ميجا — واي فاي داخلي",
- "type": "smartcard",
+ "title": "سوفتات الشبكة — 8 ميجا واي فاي داخلي",
+ "type": "soft",
  "items": [
   {
    "title": "سوفت 1506HV — تمهيدي أول",

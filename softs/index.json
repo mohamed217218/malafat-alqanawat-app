@@ -12,22 +12,22 @@
   },
   {
    "id": "smartcard-4m-wifi-external",
-   "title": "سوفتات 4 ميجا — واي فاي خارجي",
-   "type": "smartcard",
+   "title": "سوفتات الشبكة — 4 ميجا واي فاي خارجي",
+   "type": "soft",
    "count": 5,
    "file": "groups/smartcard-4m-wifi-external.json"
   },
   {
    "id": "smartcard-wifi-internal",
-   "title": "سوفتات واي فاي داخلي",
-   "type": "smartcard",
+   "title": "سوفتات الشبكة — واي فاي داخلي",
+   "type": "soft",
    "count": 3,
    "file": "groups/smartcard-wifi-internal.json"
   },
   {
    "id": "smartcard-8m-wifi-internal",
-   "title": "سوفتات 8 ميجا — واي فاي داخلي",
-   "type": "smartcard",
+   "title": "سوفتات الشبكة — 8 ميجا واي فاي داخلي",
+   "type": "soft",
    "count": 6,
    "file": "groups/smartcard-8m-wifi-internal.json"
   },

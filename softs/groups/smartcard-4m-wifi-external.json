@@ -1,7 +1,7 @@
 {
  "id": "smartcard-4m-wifi-external",
- "title": "سوفتات 4 ميجا — واي فاي خارجي",
- "type": "smartcard",
+ "title": "سوفتات الشبكة — 4 ميجا واي فاي خارجي",
+ "type": "soft",
  "items": [
   {
    "title": "HYPER_X6_PRO_1506HV_512_4M7.bin",
