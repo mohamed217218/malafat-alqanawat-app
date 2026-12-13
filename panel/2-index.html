@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>لوحة مشتركين ملفات القنوات</title>
+<style>
+:root{--bg:#0b1016;--card:#121a23;--line:#22303f;--txt:#e8eef6;--dim:#93a4b8;--gold:#e9c46a;--ok:#2fbf71;--bad:#e2574c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:15px}
+.wrap{max-width:760px;margin:0 auto;padding:14px 12px 40px}
+h1{font-size:19px;margin:6px 0 4px;line-height:1.35}
+.sub{color:var(--dim);font-size:12.5px;margin-bottom:12px;line-height:1.6}
+.bar{display:flex;gap:8px;margin-bottom:10px}
+.bar input{flex:1 1 auto;min-width:0}
+.bar button{flex:0 0 auto}
+input,select{background:#0e1620;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:15px;width:100%;font-family:inherit}
+button{background:#1b2836;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:15px;cursor:pointer;font-family:inherit}
+button.p{background:var(--gold);color:#1a1206;border-color:var(--gold);font-weight:700}
+button.ok{background:#17341f;border-color:#2fbf71;color:#bdf3d1}
+button.bad{background:#33191a;border-color:#e2574c;color:#ffd9d6}
+.msg{min-height:20px;font-size:13px;margin:8px 0;color:var(--gold);line-height:1.6}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+.row1{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.nm{font-weight:700;font-size:15px}
+.chip{font-size:11px;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap}
+.chip.a{color:#bdf3d1;border-color:#2fbf71;background:#12301c}
+.chip.b{color:#ffd9d6;border-color:#e2574c;background:#33191a}
+.meta{color:var(--dim);font-size:12px;margin-top:6px;line-height:1.7}
+.meta div{margin-top:2px}
+.meta b{color:var(--txt);font-weight:700;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.acts>*{flex:1 1 40%;min-width:0}
+.addbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:18px;display:grid;gap:8px}
+.addbox h2{font-size:15px;margin:0 0 4px}
+.hint{color:var(--dim);font-size:12px;line-height:1.7}
+.gate{max-width:380px;margin:40px auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 16px;text-align:center}
+.gate .ico{font-size:34px;margin-bottom:6px}
+.gate h2{font-size:18px;margin:0 0 8px}
+.gate p{color:var(--dim);font-size:13px;line-height:1.75;margin:0 0 14px}
+#pin{text-align:center;letter-spacing:10px;font-size:22px;font-weight:700;direction:ltr;padding:12px 6px}
+.gate button{width:100%;margin-top:10px}
+.lockrow{text-align:center;margin-top:18px}
+.lockrow button{background:none;border:none;color:var(--dim);font-size:12px;text-decoration:underline;padding:6px}
+@media (max-width:420px){
+  .wrap{padding:12px 10px 34px}
+  h1{font-size:17px}
+  .acts>*{flex:1 1 100%}
+  .bar button{padding:11px 14px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div id="gate" class="gate" style="display:none">
+    <div class="ico">&#128274;</div>
+    <h2>لوحة مشتركين ملفات القنوات</h2>
+    <p>اكتب الرقم السري (٦ أرقام) عشان تفتح اللوحة. هيتحفظ في المتصفح ده، ومش هيتطلب تاني.</p>
+    <input id="pin" type="tel" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="••••••">
+    <button class="p" id="pinBtn">دخول</button>
+    <div class="msg" id="pinMsg"></div>
+  </div>
+
+  <div id="app" style="display:none">
+    <h1>لوحة مشتركين ملفات القنوات</h1>
+    <div class="sub" id="who">جارٍ التحميل…</div>
+    <div class="bar"><input id="q" placeholder="ابحث بالاسم أو رقم الجهاز"><button id="refresh">تحديث</button></div>
+    <div class="msg" id="msg"></div>
+    <div id="list"></div>
+    <div class="addbox">
+      <h2>إضافة مشترك</h2>
+      <input id="nId" placeholder="رقم الجهاز (زي B4373DB881)" maxlength="16">
+      <input id="nName" placeholder="الاسم">
+      <input id="nPhone" placeholder="التليفون">
+      <select id="nDur">
+        <option value="7">أسبوع</option>
+        <option value="30" selected>شهر</option>
+        <option value="60">شهرين</option>
+        <option value="90">٣ شهور</option>
+        <option value="365">سنة</option>
+        <option value="0">مفتوح</option>
+      </select>
+      <button class="p" id="addBtn">إضافة وتفعيل</button>
+      <div class="hint">الإيقاف من هنا بيقفل التطبيق عند المشترك في أقل من دقيقة.</div>
+    </div>
+    <div class="lockrow"><button id="lock">تغيير الرقم السري (يمسحه من المتصفح)</button></div>
+  </div>
+
+</div>
+<script>
+var API = 'https://script.google.com/macros/s/AKfycbyIQ6ndvAkVT_UTqOzRtiiGG6hqIA2aYsD95ZYEK4hPT3alpIA95kUk4blxU7nnIzqR/exec';
+var PIN = '';
+var SUBS = [];
+var SEQ = 0;
+var BUSY = false;
+
+function el(id){return document.getElementById(id)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function msg(t,bad){var m=el('msg');m.textContent=t||'';m.style.color=bad?'#ff9c94':'#e9c46a'}
+function pinMsg(t,bad){var m=el('pinMsg');m.textContent=t||'';m.style.color=bad?'#ff9c94':'#93a4b8'}
+function clean(t){return String(t==null?'':t).replace(/^Error:\s*/,'')}
+function fmt(exp){if(!exp)return '—';var d=new Date(exp);if(isNaN(d.getTime()))return '—';return d.toISOString().slice(0,10)}
+function daysLeft(exp){if(!exp)return -1;var d=new Date(exp);if(isNaN(d.getTime()))return -1;return Math.ceil((d.getTime()-Date.now())/86400000)}
+function isAuthErr(t){return /الرقم السري|محاولات/.test(String(t||''))}
+
+function api(action, params){
+  return new Promise(function(resolve, reject){
+    var cb = '__panelcb' + (++SEQ);
+    var o = {api:'1', action:action, pin:PIN, callback:cb, t:String(Date.now())};
+    if (params) for (var k in params) o[k] = params[k];
+    var qs = Object.keys(o).map(function(k){return encodeURIComponent(k)+'='+encodeURIComponent(o[k]==null?'':o[k])}).join('&');
+    var s = document.createElement('script');
+    var done = false;
+    function cleanup(){ if(done) return; done = true; try{delete window[cb]}catch(e){window[cb]=undefined} if(s.parentNode) s.parentNode.removeChild(s); }
+    window[cb] = function(res){
+      cleanup();
+      if (res && res.ok) resolve(res.data);
+      else reject(new Error((res && res.error) ? res.error : 'خطأ من السيرفر'));
+    };
+    s.onerror = function(){ cleanup(); reject(new Error('تعذر الاتصال بالسيرفر — اتأكد من النت وجرب تاني.')); };
+    s.src = API + '?' + qs;
+    document.head.appendChild(s);
+    setTimeout(function(){ if(!done){ cleanup(); reject(new Error('السيرفر اتأخر في الرد — جرب تاني.')); } }, 25000);
+  });
+}
+
+function readPin(){try{return localStorage.getItem('panel_pin')||''}catch(e){return ''}}
+function storePin(p){try{localStorage.setItem('panel_pin',p)}catch(e){}}
+function dropPin(){PIN='';try{localStorage.removeItem('panel_pin')}catch(e){}}
+function showGate(t,bad){el('app').style.display='none';el('gate').style.display='block';pinMsg(t||'',!!bad);try{el('pin').focus()}catch(e){}}
+function showApp(){el('gate').style.display='none';el('app').style.display='block'}
+
+function load(silent){
+  if(BUSY) return Promise.resolve();
+  BUSY = true;
+  if(!silent) msg('جارٍ التحميل…');
+  return api('list').then(function(rows){
+    SUBS = rows || [];
+    showApp();
+    render();
+    if(!silent) msg('');
+  }).catch(function(e){
+    var t = clean(e && e.message ? e.message : 'تعذر تحميل القائمة');
+    if(isAuthErr(t)){dropPin();showGate(t,true);return}
+    msg(t,true);
+  }).then(function(){BUSY=false});
+}
+
+function render(){
+  var q=(el('q').value||'').trim().toLowerCase();
+  var host=el('list');host.innerHTML='';
+  var arr=SUBS.filter(function(s){return !q||(s.name||'').toLowerCase().indexOf(q)>=0||String(s.deviceId||'').toLowerCase().indexOf(q)>=0||String(s.phone||'').indexOf(q)>=0});
+  el('who').textContent='عدد المشتركين: '+SUBS.length+' — الظاهر: '+arr.length;
+  if(!arr.length){host.innerHTML='<div class="hint">مفيش مشتركين مطابقين.</div>';return}
+  arr.forEach(function(s){
+    var d=document.createElement('div');d.className='card';
+    var dl=daysLeft(s.expiry);
+    d.innerHTML='<div class="row1"><div class="nm">'+esc(s.name||'بدون اسم')+'</div>'+
+      '<div class="chip '+(s.active?'a':'b')+'">'+(s.active?'مفعّل':'موقوف')+'</div></div>'+
+      '<div class="meta">'+
+      '<div>الجهاز <b>'+esc(s.deviceId)+'</b></div>'+
+      (s.phone?'<div>التليفون <b>'+esc(s.phone)+'</b></div>':'')+
+      '<div>ينتهي <b>'+fmt(s.expiry)+'</b>'+(s.expiry&&dl>=0?' (فاضل '+dl+' يوم)':(s.expiry?' (خلص)':''))+'</div>'+
+      '</div>'+
+      '<div class="acts">'+
+        '<button class="'+(s.status==='active'?'bad':'ok')+'" data-act="toggle" data-id="'+esc(s.deviceId)+'">'+(s.status==='active'?'إيقاف':'تشغيل')+'</button>'+
+        '<select data-dur="'+esc(s.deviceId)+'"><option value="7">أسبوع</option><option value="30" selected>شهر</option><option value="60">شهرين</option><option value="90">٣ شهور</option><option value="365">سنة</option><option value="0">مفتوح</option></select>'+
+        '<button data-act="extend" data-id="'+esc(s.deviceId)+'">تمديد</button>'+
+      '</div>';
+    host.appendChild(d);
+  });
+  Array.prototype.forEach.call(host.querySelectorAll('button[data-act]'),function(b){
+    b.onclick=function(){
+      var id=b.getAttribute('data-id');
+      if(b.getAttribute('data-act')==='toggle'){
+        var cur=null;SUBS.forEach(function(s){if(s.deviceId===id)cur=s});
+        var next=cur&&cur.status==='active'?'blocked':'active';
+        act('status',{deviceId:id,status:next},next==='blocked'?'تم الإيقاف — التطبيق هيقفل خلال دقيقة':'تم التشغيل');
+      } else {
+        var sel=host.querySelector('select[data-dur="'+id+'"]');
+        var days=sel?sel.value:'30';
+        act('extend',{deviceId:id,days:days},'تم التمديد');
+      }
+    };
+  });
+}
+
+function act(action,params,okMsg){
+  if(BUSY) return;
+  BUSY=true;msg('جارٍ التنفيذ…');
+  api(action,params).then(function(){
+    msg(okMsg||'تم');
+    BUSY=false;
+    return load(true);
+  }).catch(function(e){
+    BUSY=false;
+    var t=clean(e&&e.message?e.message:'فشل');
+    if(isAuthErr(t)){dropPin();showGate(t,true);return}
+    msg(t,true);
+  });
+}
+
+function enter(){
+  var p=(el('pin').value||'').replace(/[^0-9]/g,'');
+  if(p.length!==6){pinMsg('الرقم السري ٦ أرقام.',true);return}
+  PIN=p;pinMsg('جارٍ التحقق…');
+  api('list').then(function(rows){
+    storePin(p);showApp();SUBS=rows||[];render();pinMsg('');
+  }).catch(function(e){
+    PIN='';pinMsg(clean(e&&e.message?e.message:'الرقم السري غلط.'),true);
+  });
+}
+
+el('pinBtn').onclick=enter;
+el('pin').addEventListener('keydown',function(ev){if(ev.key==='Enter')enter()});
+el('refresh').onclick=function(){load(false)};
+el('q').addEventListener('input',function(){if(SUBS.length)render()});
+el('lock').onclick=function(){dropPin();el('pin').value='';showGate('اتمسح من المتصفح. اكتبه تاني في أي وقت.',false)};
+el('addBtn').onclick=function(){
+  var id=(el('nId').value||'').trim().toUpperCase();
+  if(!/^[A-Z0-9]{6,16}$/.test(id)){msg('رقم الجهاز لازم حروف/أرقام إنجليزي (زي B4373DB881).',true);return}
+  act('add',{deviceId:id,name:el('nName').value||'',phone:el('nPhone').value||'',days:el('nDur').value||'30'},'تمت الإضافة والتفعيل');
+  el('nId').value='';el('nName').value='';el('nPhone').value='';
+};
+
+(function boot(){
+  var saved=readPin();
+  if(saved&&saved.length===6){PIN=saved;load(true).catch(function(){})}
+  else showGate('',false);
+})();
+</script>
+</body>
+</html>
