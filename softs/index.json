@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:15:00+00:00",
- "total": 188,
+ "generated": "2026-12-14T02:31:00+00:00",
+ "total": 195,
  "groups": [
   {
    "id": "channel-files-today",
@@ -77,7 +77,7 @@
    "id": "chfiles-gx",
    "title": "ملفات قنوات — جي إكس GX",
    "type": "channels",
-   "count": 20,
+   "count": 27,
    "file": "groups/chfiles-gx.json"
   },
   {
