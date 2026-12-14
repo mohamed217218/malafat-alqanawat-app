@@ -1,0 +1,52 @@
+{
+ "id": "smartcard-wifi-internal",
+ "title": "شبكات هوائية — داخلي",
+ "type": "soft",
+ "items": [
+  {
+   "title": "سوفت 1506TV — واي فاي داخلي",
+   "model": "1506TV / 1506",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/network/net-06-file",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/network/net-06-file",
+   "host": "ours",
+   "date": null,
+   "status": "ok",
+   "description": "سوفت شبكة هوائية داخلية لجهاز 1506TV / 1506. الحجم 3656 كيلوبايت. يُركَّب على الرسيفر عبر الفلاشة أو اللودر — ملف مباشر محفوظ عندنا، بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
+   "size": 3743744,
+   "ext": "bin",
+   "sha256": "5eb11fac631607a89dd141f98925ca97b22580acb03d1349e3605d74d4730d76",
+   "file": "files/network/net-06-file",
+   "src": "https://www.mediafire.com/file/5jaqatmurqg40dz/1506TV_4M_WIFI_7STARS_888_PRO.bin/file"
+  },
+  {
+   "title": "ملف إضافي — HYPER X6 PRO (1506TV 512/4M)",
+   "model": "1506TV / 1506 / 4M",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/network/net-07-file",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/network/net-07-file",
+   "host": "ours",
+   "date": null,
+   "status": "ok",
+   "description": "سوفت شبكة هوائية داخلية لجهاز 1506TV / 1506 / 4M. الحجم 3732 كيلوبايت. يُركَّب على الرسيفر عبر الفلاشة أو اللودر — ملف مباشر محفوظ عندنا، بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
+   "size": 3821568,
+   "ext": "bin",
+   "sha256": "bf87910d93eb655f46dc1ca35db4d7e2b11917395fead9be5429959b6f230b79",
+   "file": "files/network/net-07-file",
+   "src": "https://www.mediafire.com/file/3tedabwvp3gyab0/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file"
+  },
+  {
+   "title": "سوفت 1506HV — HYPER X6 PRO (واي فاي داخلي)",
+   "model": "1506HV / 1506",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/network/net-08-file",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/network/net-08-file",
+   "host": "ours",
+   "date": null,
+   "status": "ok",
+   "description": "سوفت شبكة هوائية داخلية لجهاز 1506HV / 1506. الحجم 3732 كيلوبايت. يُركَّب على الرسيفر عبر الفلاشة أو اللودر — ملف مباشر محفوظ عندنا، بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
+   "size": 3821568,
+   "ext": "bin",
+   "sha256": "c6cdfdae248921ef5b526c919f73b7d7ff01bdb9caadd0617564d481eef1834a",
+   "file": "files/network/net-08-file",
+   "src": "https://www.mediafire.com/file/zw8ebxg1f2zk5se/HYPER_X6_PRO_Internal_1506HV_512_4M.bin/file"
+  }
+ ]
+}
