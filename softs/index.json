@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2026-12-14T02:31:00+00:00",
- "total": 195,
+ "generated": "2026-12-14T05:46:00+00:00",
+ "total": 181,
  "groups": [
   {
    "id": "channel-files-today",
@@ -9,27 +9,6 @@
    "type": "channel",
    "count": 26,
    "file": "groups/channel-files-today.json"
-  },
-  {
-   "id": "smartcard-4m-wifi-external",
-   "title": "شبكات هوائية — 4 ميجا",
-   "type": "soft",
-   "count": 5,
-   "file": "groups/smartcard-4m-wifi-external.json"
-  },
-  {
-   "id": "smartcard-wifi-internal",
-   "title": "شبكات هوائية — داخلي",
-   "type": "soft",
-   "count": 3,
-   "file": "groups/smartcard-wifi-internal.json"
-  },
-  {
-   "id": "smartcard-8m-wifi-internal",
-   "title": "شبكات هوائية — 8 ميجا",
-   "type": "soft",
-   "count": 6,
-   "file": "groups/smartcard-8m-wifi-internal.json"
   },
   {
    "id": "nova-premier",
