@@ -1,12 +1,13 @@
 {
   "name": "ملفات القنوات",
   "description": "تحميل APK مجاني. استخدام البرنامج يتطلب اشتراك تفعيل.",
-  "versionName": "2.11",
-  "versionCode": 211,
-  "apk": "channels-2.11.apk",
-  "url": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/channels-2.11.apk",
+  "versionName": "2.12",
+  "versionCode": 212,
+  "apk": "channels-2.12.apk",
+  "url": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/v2.12/channels-2.12.apk",
   "size": 16802529,
-  "sha256": "99296a20c46674d2f1e15721135ad4a419b68441d6d03a1b6f98a5696a879fcd",
-  "updatedAt": "2026-12-14",
+  "sha256": "aa5ed32c71f4a7c706e0355e115014d07372b98eb5657427a7425cff50ab6908",
+  "updatedAt": "2026-12-15",
+  "notes": "لوجوهات القنوات الأوتوماتيك (١٠٤٣٩ قناة)",
   "supportStatus": "التفعيل باشتراك؛ الترددات التلقائية مدعومة فقط لصيغة db15."
 }
