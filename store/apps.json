@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "channels",
+      "version": "versions/channels/version.json"
+    },
+    {
+      "id": "remote",
+      "version": "versions/remote/version.json"
+    },
+    {
+      "id": "cashier",
+      "version": "versions/cashier/version.json"
+    },
+    {
+      "id": "netwatch",
+      "version": "versions/netwatch/version.json"
+    },
+    {
+      "id": "matches",
+      "version": "versions/matches/version.json"
+    }
+  ]
+}
