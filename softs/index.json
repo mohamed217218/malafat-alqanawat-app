@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2026-12-14T05:49:00+00:00",
- "total": 195,
+ "generated": "2026-12-15T02:30:00+00:00",
+ "total": 204,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -77,14 +77,14 @@
    "id": "chfiles-gx",
    "title": "ملفات قنوات — جي إكس GX",
    "type": "channels",
-   "count": 27,
+   "count": 28,
    "file": "groups/chfiles-gx.json"
   },
   {
    "id": "chfiles-montage",
    "title": "ملفات قنوات — مونتاج Montage",
    "type": "channels",
-   "count": 43,
+   "count": 51,
    "file": "groups/chfiles-montage.json"
   },
   {

@@ -347,6 +347,21 @@
    "src": "github.com/Abdelrahman1144/receiver-channel-files/files/212.bin",
    "sha256": "8578d004616a1e44a2584225a0ebb97c78f50a9a7a00131a0812d45abe7f2579",
    "file": "files/2026-12-14/gx-hd-senator-s4040-v2-212.sdx"
+  },
+  {
+   "title": "ريسيفر سيناتور S4040 V2 — نايل سات — إنجليزي مسيحي",
+   "model": "معالج GX 6605H",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-15/gx-208.sdx",
+   "host": "ours",
+   "date": "2026/11/02",
+   "status": "ok",
+   "description": "ملف قنوات لـريسيفر سيناتور S4040 V2 (معالج GX 6605H، بورد بوردة SN101XC). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/11/02. الحجم 26 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر.",
+   "size": 26906,
+   "ext": "sdx",
+   "chip": "معالج GX 6605H",
+   "src": "github.com/Abdelrahman1144/receiver-channel-files/files/208.bin",
+   "sha256": "275ab583525ade9d356a11030aec228b2b6add12266ee5ee90bc6ed5ac9193a6",
+   "file": "files/2026-12-15/gx-208.sdx"
   }
  ]
 }
