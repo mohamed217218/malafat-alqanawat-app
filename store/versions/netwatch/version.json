@@ -1,0 +1,12 @@
+{
+  "name": "مراقب الاتصال",
+  "description": "مراقبة اتصال وسرعة واستهلاك الشبكة.",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "apk": "NetWatch-1.0.apk",
+  "url": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/2-NetWatch-1.0.apk",
+  "size": 25066,
+  "sha256": "0cd69e61c48d974237609ec92d632a6ffe7f75fa9db2f3559efb93df68932568",
+  "updatedAt": "2026-12-14",
+  "supportStatus": "Android يمنع التطبيق من إجبار إعادة الاتصال أو تجاوز تخفيض سرعة الباقة؛ فحصه الفعلي على جهاز أندرويد لم يكتمل."
+}
