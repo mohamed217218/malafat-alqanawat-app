@@ -1,1 +1,133 @@
-{"version":2,"generated":"2026-12-15T05:54:28+00:00","total":204,"groups":[{"id":"smartcard-8m-wifi-internal","title":"شبكات هوائية — 8 ميجا","type":"soft","count":6,"file":"groups/smartcard-8m-wifi-internal.json"},{"id":"smartcard-wifi-internal","title":"شبكات هوائية — داخلي","type":"soft","count":3,"file":"groups/smartcard-wifi-internal.json"},{"id":"smartcard-4m-wifi-external","title":"شبكات هوائية — 4 ميجا","type":"soft","count":5,"file":"groups/smartcard-4m-wifi-external.json"},{"id":"channel-files-today","title":"ملفات قنوات مختارة — نايل سات","type":"channel","count":26,"file":"groups/channel-files-today.json"},{"id":"nova-premier","title":"نوفا بريمير","type":"soft","count":1,"file":"groups/nova-premier.json"},{"id":"1506tv-hv","title":"سوفتات 1506TV و1506HV","type":"soft","count":6,"file":"groups/1506tv-hv.json"},{"id":"lku","title":"سيناتور صن بلص 2507 و2517","type":"soft","count":6,"file":"groups/lku.json"},{"id":"senator","title":"سيناتور","type":"soft","count":9,"file":"groups/senator.json"},{"id":"chfiles-ali","title":"ملفات قنوات — علي Ali","type":"channels","count":11,"file":"groups/chfiles-ali.json"},{"id":"chfiles-sunplus","title":"ملفات قنوات — صن بلص","type":"channels","count":40,"file":"groups/chfiles-sunplus.json"},{"id":"chfiles-gx","title":"ملفات قنوات — جي إكس GX","type":"channels","count":28,"file":"groups/chfiles-gx.json"},{"id":"chfiles-montage","title":"ملفات قنوات — مونتاج Montage","type":"channels","count":51,"file":"groups/chfiles-montage.json"},{"id":"chfiles-other","title":"ملفات قنوات — أجهزة تانية","type":"channels","count":12,"file":"groups/chfiles-other.json"}]}
+{
+ "version": 2,
+ "generated": "2026-12-16T02:31:00+00:00",
+ "total": 352,
+ "groups": [
+  {
+   "id": "smartcard-8m-wifi-internal",
+   "title": "شبكات هوائية — 8 ميجا",
+   "type": "soft",
+   "count": 6,
+   "file": "groups/smartcard-8m-wifi-internal.json"
+  },
+  {
+   "id": "smartcard-wifi-internal",
+   "title": "شبكات هوائية — داخلي",
+   "type": "soft",
+   "count": 3,
+   "file": "groups/smartcard-wifi-internal.json"
+  },
+  {
+   "id": "smartcard-4m-wifi-external",
+   "title": "شبكات هوائية — 4 ميجا",
+   "type": "soft",
+   "count": 5,
+   "file": "groups/smartcard-4m-wifi-external.json"
+  },
+  {
+   "id": "channel-files-today",
+   "title": "ملفات قنوات مختارة — نايل سات",
+   "type": "channel",
+   "count": 26,
+   "file": "groups/channel-files-today.json"
+  },
+  {
+   "id": "nova-premier",
+   "title": "نوفا بريمير",
+   "type": "soft",
+   "count": 1,
+   "file": "groups/nova-premier.json"
+  },
+  {
+   "id": "1506tv-hv",
+   "title": "سوفتات 1506TV و1506HV",
+   "type": "soft",
+   "count": 6,
+   "file": "groups/1506tv-hv.json"
+  },
+  {
+   "id": "lku",
+   "title": "سيناتور صن بلص 2507 و2517",
+   "type": "soft",
+   "count": 6,
+   "file": "groups/lku.json"
+  },
+  {
+   "id": "senator",
+   "title": "سيناتور",
+   "type": "soft",
+   "count": 9,
+   "file": "groups/senator.json"
+  },
+  {
+   "id": "chfiles-ali",
+   "title": "ملفات قنوات — علي Ali",
+   "type": "channels",
+   "count": 11,
+   "file": "groups/chfiles-ali.json"
+  },
+  {
+   "id": "chfiles-sunplus",
+   "title": "ملفات قنوات — صن بلص",
+   "type": "channels",
+   "count": 40,
+   "file": "groups/chfiles-sunplus.json"
+  },
+  {
+   "id": "chfiles-gx",
+   "title": "ملفات قنوات — جي إكس GX",
+   "type": "channels",
+   "count": 28,
+   "file": "groups/chfiles-gx.json"
+  },
+  {
+   "id": "chfiles-montage",
+   "title": "ملفات قنوات — مونتاج Montage",
+   "type": "channels",
+   "count": 51,
+   "file": "groups/chfiles-montage.json"
+  },
+  {
+   "id": "chfiles-other",
+   "title": "ملفات قنوات — أجهزة تانية",
+   "type": "channels",
+   "count": 12,
+   "file": "groups/chfiles-other.json"
+  },
+  {
+   "id": "tv-lg",
+   "title": "شاشات LG",
+   "type": "channels",
+   "count": 16,
+   "file": "groups/tv-lg.json"
+  },
+  {
+   "id": "tv-samsung",
+   "title": "شاشات سامسونج",
+   "type": "channels",
+   "count": 23,
+   "file": "groups/tv-samsung.json"
+  },
+  {
+   "id": "chmax",
+   "title": "CHMax",
+   "type": "channels",
+   "count": 6,
+   "file": "groups/chmax.json"
+  },
+  {
+   "id": "starters-sunplus",
+   "title": "ستارتر صن بلص",
+   "type": "channels",
+   "count": 91,
+   "file": "groups/starters-sunplus.json"
+  },
+  {
+   "id": "twin",
+   "title": "توين Twin",
+   "type": "channels",
+   "count": 12,
+   "file": "groups/twin.json"
+  }
+ ]
+}

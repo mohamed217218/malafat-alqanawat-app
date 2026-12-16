@@ -1,0 +1,92 @@
+{
+ "id": "chmax",
+ "title": "CHMax",
+ "type": "channels",
+ "description": "ملفات قنوات بصيغة CHMax فيها كل الأقمار والقنوات، جاهزة للتحميل على الأجهزة الداعمة. المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
+ "items": [
+  {
+   "title": "CHMax ألفا — عربي مسيحي",
+   "model": "CHMax",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_ar_christian.chl",
+   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_ar_christian.chl",
+   "host": "github-raw",
+   "date": null,
+   "status": "ok",
+   "description": "ملف قنوات CHMax — chmax_alfa_ar_christian.chl: 5832 قناة تلفزيون و324 راديو على 28 قمر. الحجم 2411 كيلوبايت — يُفتح بالبرنامج أو يُحمَّل على الجهاز الداعم.",
+   "size": 2468478,
+   "ext": "chl",
+   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/chmax_alfa_ar_christian.chl",
+   "sha256": "490ad71d5fafc750c4f929fc4f8b9a4fa0e27fc4bfc6231302181619e9866c0e"
+  },
+  {
+   "title": "CHMax ألفا — عربي إسلامي",
+   "model": "CHMax",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_ar_islamic.chl",
+   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_ar_islamic.chl",
+   "host": "github-raw",
+   "date": null,
+   "status": "ok",
+   "description": "ملف قنوات CHMax — chmax_alfa_ar_islamic.chl: 5854 قناة تلفزيون و324 راديو على 28 قمر. الحجم 2418 كيلوبايت — يُفتح بالبرنامج أو يُحمَّل على الجهاز الداعم.",
+   "size": 2475918,
+   "ext": "chl",
+   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/chmax_alfa_ar_islamic.chl",
+   "sha256": "22de452b08a95ec5270bceaf67d018a2d58bdc5a4981bdd320bd57f0e15a71c7"
+  },
+  {
+   "title": "CHMax ألفا — إنجليزي مسيحي",
+   "model": "CHMax",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_en_christian.chl",
+   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_en_christian.chl",
+   "host": "github-raw",
+   "date": null,
+   "status": "ok",
+   "description": "ملف قنوات CHMax — chmax_alfa_en_christian.chl: 5693 قناة تلفزيون و324 راديو على 28 قمر. الحجم 2364 كيلوبايت — يُفتح بالبرنامج أو يُحمَّل على الجهاز الداعم.",
+   "size": 2420448,
+   "ext": "chl",
+   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/chmax_alfa_en_christian.chl",
+   "sha256": "510dad8c9f0cb833647ff03a6d50f8977797a8cedce05a6bacc5373907dd99b0"
+  },
+  {
+   "title": "CHMax ألفا — إنجليزي إسلامي",
+   "model": "CHMax",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_en_islamic.chl",
+   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_en_islamic.chl",
+   "host": "github-raw",
+   "date": null,
+   "status": "ok",
+   "description": "ملف قنوات CHMax — chmax_alfa_en_islamic.chl: 5712 قناة تلفزيون و324 راديو على 28 قمر. الحجم 2370 كيلوبايت — يُفتح بالبرنامج أو يُحمَّل على الجهاز الداعم.",
+   "size": 2426800,
+   "ext": "chl",
+   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/chmax_alfa_en_islamic.chl",
+   "sha256": "46826a361bc6812e46c6f7f544d3b983ddb1c5e10ba8f7d1d9f0f5236d776013"
+  },
+  {
+   "title": "توين 4000 متحرك — عربي — 2026/12/05",
+   "model": "CHMax",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/twin4000_motor_ar_chmax_20261205.chl",
+   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/twin4000_motor_ar_chmax_20261205.chl",
+   "host": "github-raw",
+   "date": null,
+   "status": "ok",
+   "description": "ملف قنوات CHMax — twin4000_motor_ar_chmax_20261205.chl: 6590 قناة تلفزيون و1653 راديو على 51 قمر. الحجم 3446 كيلوبايت — يُفتح بالبرنامج أو يُحمَّل على الجهاز الداعم.",
+   "size": 3528349,
+   "ext": "chl",
+   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/twin4000_motor_ar_chmax_20261205.chl",
+   "sha256": "25a255413c98d69460a397cfc49e7cb75a7611f9e15bf777d381c1a75169e4d4"
+  },
+  {
+   "title": "توين 4000 متحرك — إنجليزي — 2026/12/05",
+   "model": "CHMax",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/twin4000_motor_en_chmax_20261205.chl",
+   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/twin4000_motor_en_chmax_20261205.chl",
+   "host": "github-raw",
+   "date": null,
+   "status": "ok",
+   "description": "ملف قنوات CHMax — twin4000_motor_en_chmax_20261205.chl: 5946 قناة تلفزيون و1457 راديو على 52 قمر. الحجم 3041 كيلوبايت — يُفتح بالبرنامج أو يُحمَّل على الجهاز الداعم.",
+   "size": 3114149,
+   "ext": "chl",
+   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/twin4000_motor_en_chmax_20261205.chl",
+   "sha256": "e58cc01fd3fdd9d3edba64d85ad9eafe6bbb732d706d2bd08707123e14531ae3"
+  }
+ ]
+}
