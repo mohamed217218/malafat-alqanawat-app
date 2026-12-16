@@ -1,9 +1,9 @@
 {
-  "versionCode": 212,
-  "versionName": "2.12",
-  "url": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/v2.12/channels-2.12.apk",
-  "apk": "channels-2.12.apk",
-  "sha256": "aa5ed32c71f4a7c706e0355e115014d07372b98eb5657427a7425cff50ab6908",
-  "size": 16802529,
-  "notes": "لوجوهات القنوات الأوتوماتيك (١٠٤٣٩ قناة)"
+  "versionCode": 213,
+  "versionName": "2.13",
+  "url": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/v2.13/channels-2.13.apk",
+  "apk": "channels-2.13.apk",
+  "sha256": "97b1623373eef99b5bba4b0548826d60fd7f9a9f3b4e570aa02c52ecd639811f",
+  "size": 16732897,
+  "notes": "إضافة القنوات الناقصة تلقائيًا لملفات صن بلص DB15 على 7 غرب و7 شرق و13 شرق"
 }
