@@ -1,13 +1,13 @@
 {
   "name": "ملفات القنوات",
   "description": "تحميل APK مجاني. استخدام البرنامج يتطلب اشتراك تفعيل.",
-  "versionName": "2.12",
-  "versionCode": 212,
-  "apk": "channels-2.12.apk",
-  "url": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/v2.12/channels-2.12.apk",
-  "size": 16802529,
-  "sha256": "aa5ed32c71f4a7c706e0355e115014d07372b98eb5657427a7425cff50ab6908",
-  "updatedAt": "2026-12-15",
-  "notes": "لوجوهات القنوات الأوتوماتيك (١٠٤٣٩ قناة)",
-  "supportStatus": "التفعيل باشتراك؛ الترددات التلقائية مدعومة فقط لصيغة db15."
+  "versionName": "2.13",
+  "versionCode": 213,
+  "apk": "channels-2.13.apk",
+  "url": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/v2.13/channels-2.13.apk",
+  "size": 16732897,
+  "sha256": "97b1623373eef99b5bba4b0548826d60fd7f9a9f3b4e570aa02c52ecd639811f",
+  "updatedAt": "2026-12-16",
+  "notes": "إضافة القنوات الناقصة تلقائيًا من بيانات full-PID لملفات صن بلص DB15 على 7 غرب و7 شرق و13 شرق، مع تحديث الترددات. الأسماء العربية فقط افتراضيًا، مع خيار كل القنوات.",
+  "supportStatus": "التفعيل باشتراك؛ تحديث الترددات وإضافة القنوات تلقائيًا مدعومان في صيغة db15 فقط."
 }
