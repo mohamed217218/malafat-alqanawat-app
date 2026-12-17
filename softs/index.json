@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2026-12-16T02:31:00+00:00",
- "total": 352,
+ "generated": "2026-12-17T04:48:28+00:00",
+ "total": 355,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -21,7 +21,7 @@
    "id": "smartcard-4m-wifi-external",
    "title": "شبكات هوائية — 4 ميجا",
    "type": "soft",
-   "count": 5,
+   "count": 8,
    "file": "groups/smartcard-4m-wifi-external.json"
   },
   {
