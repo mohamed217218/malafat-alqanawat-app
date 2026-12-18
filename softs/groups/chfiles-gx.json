@@ -362,6 +362,37 @@
    "src": "github.com/Abdelrahman1144/receiver-channel-files/files/208.bin",
    "sha256": "275ab583525ade9d356a11030aec228b2b6add12266ee5ee90bc6ed5ac9193a6",
    "file": "files/2026-12-15/gx-208.sdx"
+  },
+  {
+   "title": "ريسيفر سكوب انفينيتي G-Infinity — متحرك (كل الأقمار) — عربي — 2026/11/01",
+   "model": "سكوب انفينيتي G-Infinity / GX6607 H2",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/gx-chmax-scope-infinity-90071.sdx",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/gx-chmax-scope-infinity-90071.sdx",
+   "host": "ours",
+   "date": "2026/11/01",
+   "status": "ok",
+   "description": "ملف قنوات لريسيفر سكوب انفينيتي G-Infinity (معالج GX6607 H2، رام 2 جيجا، فلاش 128 ميجا، بيدعم خاصية Chmax) — متحرك (كل الأقمار) — لغة عربي، بتاريخ 2026/11/01. فيه 14000 قناة تلفزيونية على 67 قمر و3498 تردد. الحجم 3011 كيلوبايت. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
+   "size": 3083184,
+   "ext": "sdx",
+   "sha256": "5d5ad11bdf6e2b7934e32168c1faca40407448a5710523a4e207193451084a9a",
+   "file": "files/2026-12-18/gx-chmax-scope-infinity-90071.sdx",
+   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90071.bin"
+  },
+  {
+   "title": "ريسيفر سكوب انفينيتي G-Infinity — متحرك (كل الأقمار) — إنجليزي — 2026/11/01",
+   "model": "سكوب انفينيتي G-Infinity / GX6607 H2",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/gx-chmax-scope-infinity-90072.sdx",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/gx-chmax-scope-infinity-90072.sdx",
+   "host": "ours",
+   "date": "2026/11/01",
+   "status": "ok",
+   "description": "ملف قنوات لريسيفر سكوب انفينيتي G-Infinity (معالج GX6607 H2، رام 2 جيجا، فلاش 128 ميجا، بيدعم خاصية Chmax) — متحرك (كل الأقمار) — لغة إنجليزي، بتاريخ 2026/11/01. فيه 13993 قناة تلفزيونية على 67 قمر و3498 تردد. الحجم 2996 كيلوبايت. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
+   "size": 3068340,
+   "ext": "sdx",
+   "sha256": "f3f2b300619d27c242a04b87d0d747bc44d0c461f0ee27416cd1920ac9999d6a",
+   "file": "files/2026-12-18/gx-chmax-scope-infinity-90072.sdx",
+   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90072.bin"
   }
- ]
+ ],
+ "count": 30
 }
