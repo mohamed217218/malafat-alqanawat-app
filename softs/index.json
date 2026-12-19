@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2026-12-18T02:29:19+00:00",
- "total": 365,
+ "generated": "2026-12-19T02:29:24+00:00",
+ "total": 374,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -63,7 +63,7 @@
    "id": "chfiles-ali",
    "title": "ملفات قنوات — علي Ali",
    "type": "channels",
-   "count": 11,
+   "count": 12,
    "file": "groups/chfiles-ali.json"
   },
   {
@@ -91,7 +91,7 @@
    "id": "chfiles-other",
    "title": "ملفات قنوات — أجهزة تانية",
    "type": "channels",
-   "count": 20,
+   "count": 28,
    "file": "groups/chfiles-other.json"
   },
   {
