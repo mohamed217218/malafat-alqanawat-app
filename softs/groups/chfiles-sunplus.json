@@ -28,30 +28,6 @@
    "description": "ملف قنوات لـريسيفر استرا 9900U HD MINI (معالج Sunplus 1506HV، بورد + 261). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 104 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
-   "title": "ريسيفر استرا 9900U HD MINI — نايل سات — عربي مسيحي",
-   "model": "معالج Sunplus 1506HV",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/253.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 110308,
-   "chip": "معالج Sunplus 1506HV",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر استرا 9900U HD MINI (معالج Sunplus 1506HV، بورد + 261). الأسماء عربي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 108 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر استرا 9900U HD MINI — نايل سات — إنجليزي مسيحي",
-   "model": "معالج Sunplus 1506HV",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/254.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 107124,
-   "chip": "معالج Sunplus 1506HV",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر استرا 9900U HD MINI (معالج Sunplus 1506HV، بورد + 261). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 105 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "ريسيفر استرا 9900U HD MINI — motor — عربي إسلامي",
    "model": "معالج Sunplus 1506HV",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/255.bin",
@@ -74,30 +50,6 @@
    "chip": "معالج Sunplus 1506HV",
    "src": "github.com/Abdelrahman1144/receiver-channel-files",
    "description": "ملف قنوات لـريسيفر استرا 9900U HD MINI (معالج Sunplus 1506HV، بورد + 261). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر motor، تاريخ الملف 2026/12/01. الحجم 379 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر استرا 9900U HD MINI — motor — عربي مسيحي",
-   "model": "معالج Sunplus 1506HV",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/257.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 391648,
-   "chip": "معالج Sunplus 1506HV",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر استرا 9900U HD MINI (معالج Sunplus 1506HV، بورد + 261). الأسماء عربي، القنوات الدينية مسيحي، القمر motor، تاريخ الملف 2026/12/01. الحجم 382 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر استرا 9900U HD MINI — motor — إنجليزي مسيحي",
-   "model": "معالج Sunplus 1506HV",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/258.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 388556,
-   "chip": "معالج Sunplus 1506HV",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر استرا 9900U HD MINI (معالج Sunplus 1506HV، بورد + 261). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر motor، تاريخ الملف 2026/12/01. الحجم 379 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
    "title": "ريسيفر إكس تيك x-tech box 770 — نايل سات — عربي إسلامي",
@@ -124,30 +76,6 @@
    "description": "ملف قنوات لـريسيفر إكس تيك x-tech box 770 (معالج Sunplus 1506A). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 143 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
-   "title": "ريسيفر إكس تيك x-tech box 770 — نايل سات — عربي مسيحي",
-   "model": "معالج Sunplus 1506A",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/285.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 145420,
-   "chip": "معالج Sunplus 1506A",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر إكس تيك x-tech box 770 (معالج Sunplus 1506A). الأسماء عربي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 142 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر إكس تيك x-tech box 770 — نايل سات — إنجليزي مسيحي",
-   "model": "معالج Sunplus 1506A",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/286.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 147708,
-   "chip": "معالج Sunplus 1506A",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر إكس تيك x-tech box 770 (معالج Sunplus 1506A). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 144 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "ريسيفر ترومان AN-38 — نايل سات — عربي إسلامي",
    "model": "معالج Sunplus 1506HV",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/291.bin",
@@ -170,30 +98,6 @@
    "chip": "معالج Sunplus 1506HV",
    "src": "github.com/Abdelrahman1144/receiver-channel-files",
    "description": "ملف قنوات لـريسيفر ترومان AN-38 (معالج Sunplus 1506HV، بورد HSP06H1S0-D // 20201216V3). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 99 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر ترومان AN-38 — نايل سات — عربي مسيحي",
-   "model": "معالج Sunplus 1506HV",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/293.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 105168,
-   "chip": "معالج Sunplus 1506HV",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر ترومان AN-38 (معالج Sunplus 1506HV، بورد HSP06H1S0-D // 20201216V3). الأسماء عربي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 103 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر ترومان AN-38 — نايل سات — إنجليزي مسيحي",
-   "model": "معالج Sunplus 1506HV",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/294.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 102116,
-   "chip": "معالج Sunplus 1506HV",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر ترومان AN-38 (معالج Sunplus 1506HV، بورد HSP06H1S0-D // 20201216V3). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 100 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
    "title": "ريسيفر ترومان AN-38 — motor — عربي إسلامي",
@@ -220,30 +124,6 @@
    "description": "ملف قنوات لـريسيفر ترومان AN-38 (معالج Sunplus 1506HV، بورد HSP06H1S0-D // 20201216V3). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر motor، تاريخ الملف 2026/12/01. الحجم 360 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
-   "title": "ريسيفر ترومان AN-38 — motor — عربي مسيحي",
-   "model": "معالج Sunplus 1506HV",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/297.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 372852,
-   "chip": "معالج Sunplus 1506HV",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر ترومان AN-38 (معالج Sunplus 1506HV، بورد HSP06H1S0-D // 20201216V3). الأسماء عربي، القنوات الدينية مسيحي، القمر motor، تاريخ الملف 2026/12/01. الحجم 364 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر ترومان AN-38 — motor — إنجليزي مسيحي",
-   "model": "معالج Sunplus 1506HV",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/298.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 369888,
-   "chip": "معالج Sunplus 1506HV",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر ترومان AN-38 (معالج Sunplus 1506HV، بورد HSP06H1S0-D // 20201216V3). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر motor، تاريخ الملف 2026/12/01. الحجم 361 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "ريسيفر دانسات GENERAL DAN GD44R — نايل سات — عربي إسلامي",
    "model": "معالج Sunplus 1506F",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/303.bin",
@@ -256,18 +136,6 @@
    "description": "ملف قنوات لـريسيفر دانسات GENERAL DAN GD44R (معالج Sunplus 1506F، بورد 1506F-MINI-V2.1-2018-09-18). الأسماء عربي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 87 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
-   "title": "ريسيفر دانسات GENERAL DAN GD44R — نايل سات — عربي مسيحي",
-   "model": "معالج Sunplus 1506F",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/304.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 92308,
-   "chip": "معالج Sunplus 1506F",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر دانسات GENERAL DAN GD44R (معالج Sunplus 1506F، بورد 1506F-MINI-V2.1-2018-09-18). الأسماء عربي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 90 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "ريسيفر استرا 9900U HD MINI — نايل سات — عربي إسلامي",
    "model": "معالج Sunplus 1506HV",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/307.bin",
@@ -278,18 +146,6 @@
    "chip": "معالج Sunplus 1506HV",
    "src": "github.com/Abdelrahman1144/receiver-channel-files",
    "description": "ملف قنوات لـريسيفر استرا 9900U HD MINI (معالج Sunplus 1506HV، بورد + 261). الأسماء عربي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 93 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر استرا 9900U HD MINI — نايل سات — عربي مسيحي",
-   "model": "معالج Sunplus 1506HV",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/308.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 98136,
-   "chip": "معالج Sunplus 1506HV",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر استرا 9900U HD MINI (معالج Sunplus 1506HV، بورد + 261). الأسماء عربي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 96 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
    "title": "مالتى ستريم 1 — motor — عربي غير محدد",

@@ -5,20 +5,6 @@
  "description": "ملفات قنوات بصيغة CHMax فيها كل الأقمار والقنوات، جاهزة للتحميل على الأجهزة الداعمة. المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
  "items": [
   {
-   "title": "CHMax ألفا — عربي مسيحي",
-   "model": "CHMax",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_ar_christian.chl",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_ar_christian.chl",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات CHMax — chmax_alfa_ar_christian.chl: 5832 قناة تلفزيون و324 راديو على 28 قمر. الحجم 2411 كيلوبايت — يُفتح بالبرنامج أو يُحمَّل على الجهاز الداعم.",
-   "size": 2468478,
-   "ext": "chl",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/chmax_alfa_ar_christian.chl",
-   "sha256": "490ad71d5fafc750c4f929fc4f8b9a4fa0e27fc4bfc6231302181619e9866c0e"
-  },
-  {
    "title": "CHMax ألفا — عربي إسلامي",
    "model": "CHMax",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_ar_islamic.chl",
@@ -31,20 +17,6 @@
    "ext": "chl",
    "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/chmax_alfa_ar_islamic.chl",
    "sha256": "22de452b08a95ec5270bceaf67d018a2d58bdc5a4981bdd320bd57f0e15a71c7"
-  },
-  {
-   "title": "CHMax ألفا — إنجليزي مسيحي",
-   "model": "CHMax",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_en_christian.chl",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/chmax_alfa_en_christian.chl",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات CHMax — chmax_alfa_en_christian.chl: 5693 قناة تلفزيون و324 راديو على 28 قمر. الحجم 2364 كيلوبايت — يُفتح بالبرنامج أو يُحمَّل على الجهاز الداعم.",
-   "size": 2420448,
-   "ext": "chl",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/chmax_alfa_en_christian.chl",
-   "sha256": "510dad8c9f0cb833647ff03a6d50f8977797a8cedce05a6bacc5373907dd99b0"
   },
   {
    "title": "CHMax ألفا — إنجليزي إسلامي",

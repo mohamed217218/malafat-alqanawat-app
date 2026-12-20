@@ -5,48 +5,6 @@
  "description": "ملفات قنوات ستارتر بصيغة db15 لمعالجات صن بلص (1506 وما شابه). المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
  "items": [
   {
-   "title": "مسيحي متحرك",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/christian_moving.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/christian_moving.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — christian_moving.bin. الحجم 283 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 289628,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/christian_moving.bin",
-   "sha256": "b15ae410ff94394e4101d95832e3eddab032737a74cddb0301ca4d07fe4d24e4"
-  },
-  {
-   "title": "مسيحي نايل سات",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/christian_nile.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/christian_nile.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — christian_nile.bin. الحجم 98 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 99848,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/christian_nile.bin",
-   "sha256": "d3cc98cb1d9cc26732a849a0bf15b3d0496e27fe12954d87bf1be8cdfa39d4be"
-  },
-  {
-   "title": "داكي — عربي مسيحي",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/daki_ar_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/daki_ar_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — daki_ar_christian.bin. الحجم 154 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 157408,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/daki_ar_christian.bin",
-   "sha256": "845e9d7aba709629e4cf633b61f5c98c2541cb9f14f59711e8498b46e0aaf122"
-  },
-  {
    "title": "داكي — عربي إسلامي",
    "model": "Sunplus db15",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/daki_ar_islamic.bin",
@@ -59,20 +17,6 @@
    "ext": "bin",
    "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/daki_ar_islamic.bin",
    "sha256": "f80ca1723c221a258639b6fa6936c4976a28aefda4064d13f054080ca1425060"
-  },
-  {
-   "title": "داكي — إنجليزي مسيحي",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/daki_en_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/daki_en_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — daki_en_christian.bin. الحجم 159 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 162948,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/daki_en_christian.bin",
-   "sha256": "0f586f8a35a814cf625e704cff2613285a207d98a8923a9ca5febcbecad22429"
   },
   {
    "title": "داكي — إنجليزي إسلامي",
@@ -89,20 +33,6 @@
    "sha256": "5de27d261d5afd01fe8527ac4c5be90ce67cfa49c9cfccb6987668d917917aa0"
   },
   {
-   "title": "HSP V1 — عربي مسيحي",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v1_ar_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v1_ar_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — hsp_v1_ar_christian.bin. الحجم 144 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 147144,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/hsp_v1_ar_christian.bin",
-   "sha256": "f0cd389849285e627940c68aa6fb64800569acd476bddb50cd227c222425e2b8"
-  },
-  {
    "title": "HSP V1 — عربي إسلامي",
    "model": "Sunplus db15",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v1_ar_islamic.bin",
@@ -115,20 +45,6 @@
    "ext": "bin",
    "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/hsp_v1_ar_islamic.bin",
    "sha256": "dc3aec24a6867082ca3296da891479a1ff49441ef51727fed27ee0ce47c0d933"
-  },
-  {
-   "title": "HSP V1 — إنجليزي مسيحي",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v1_en_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v1_en_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — hsp_v1_en_christian.bin. الحجم 149 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 152448,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/hsp_v1_en_christian.bin",
-   "sha256": "d88857d88c15d68edce66c49c304e29c36df5033227c3f0a6ad3aa7cb45b298e"
   },
   {
    "title": "HSP V1 — إنجليزي إسلامي",
@@ -145,20 +61,6 @@
    "sha256": "c1fea103ed18a9e23eafeebb7ced76f1a678b34c59abb19abc561a2aa42584db"
   },
   {
-   "title": "HSP V2 — عربي مسيحي",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v2_ar_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v2_ar_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — hsp_v2_ar_christian.bin. الحجم 148 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 151664,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/hsp_v2_ar_christian.bin",
-   "sha256": "29cbb678679e3d3c21a799f30b10214f94a36aeff26b5a31f0569b3b13d4a443"
-  },
-  {
    "title": "HSP V2 — عربي إسلامي",
    "model": "Sunplus db15",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v2_ar_islamic.bin",
@@ -173,20 +75,6 @@
    "sha256": "0b3e80b8acddf4969d7d49f1f58ad78f1fd232f0d7c11006aa99f60f962b601b"
   },
   {
-   "title": "HSP V2 — إنجليزي مسيحي",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v2_en_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v2_en_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — hsp_v2_en_christian.bin. الحجم 154 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 157212,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/hsp_v2_en_christian.bin",
-   "sha256": "276b8bb2bc29de92c46999f79c81c18d7372675718c18cb726fd8ee41eeae3f8"
-  },
-  {
    "title": "HSP V2 — إنجليزي إسلامي",
    "model": "Sunplus db15",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v2_en_islamic.bin",
@@ -199,20 +87,6 @@
    "ext": "bin",
    "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/hsp_v2_en_islamic.bin",
    "sha256": "75a3cbcb7c889f0e42f79daa3a596c02cc6a7e4a89e7f1a1eece24ef16818b82"
-  },
-  {
-   "title": "LM GO — مسيحي",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/lm_go_new_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/lm_go_new_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — lm_go_new_christian.bin. الحجم 91 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 93548,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/lm_go_new_christian.bin",
-   "sha256": "77cac8ba80c4b575d8883d1c28262934dc6b65c116a4e655c21ddc65feb27c9d"
   },
   {
    "title": "LM GO — إسلامي",
@@ -1139,20 +1013,6 @@
    "sha256": "56519171e59ca259e097b7d6d954ee349ba3dd40ce0dc32e3395de542bdebacd"
   },
   {
-   "title": "سيناتور 9900 ماكس — عربي مسيحي — 2026/12/01",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/senator_9900max_ar_christian_20261201.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/senator_9900max_ar_christian_20261201.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — senator_9900max_ar_christian_20261201.bin. الحجم 153 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 156844,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/senator_9900max_ar_christian_20261201.bin",
-   "sha256": "13e1e8b996de18e26da22863b6634911bc383b7500b7b1fff00e29499caadfde"
-  },
-  {
    "title": "سيناتور 9900 ماكس — عربي إسلامي — 2026/12/01",
    "model": "Sunplus db15",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/senator_9900max_ar_islamic_20261201.bin",
@@ -1165,20 +1025,6 @@
    "ext": "bin",
    "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/senator_9900max_ar_islamic_20261201.bin",
    "sha256": "aba9a44f994aeae6e6ebfde3e15e3b261b817c6007ad28fc02ce525ad985b137"
-  },
-  {
-   "title": "سيناتور 9900 ماكس — إنجليزي مسيحي — 2026/12/01",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/senator_9900max_en_christian_20261201.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/senator_9900max_en_christian_20261201.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — senator_9900max_en_christian_20261201.bin. الحجم 151 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 155000,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/senator_9900max_en_christian_20261201.bin",
-   "sha256": "a75fe16b93732ecd5cf583bf434cef46e50fd35d383e8a8948baa7f6c3ddcf63"
   },
   {
    "title": "سيناتور 9900 ماكس — إنجليزي إسلامي — 2026/12/01",
@@ -1251,20 +1097,6 @@
    "sha256": "22459a0521af53d511c35734156259d8ba38ce8408e592233b7b2fdf2d6373fd"
   },
   {
-   "title": "X5 PUB EVB V1 — مسيحي",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/user_x5_pub_evb_v1_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/user_x5_pub_evb_v1_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — user_x5_pub_evb_v1_christian.bin. الحجم 91 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 93536,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/user_x5_pub_evb_v1_christian.bin",
-   "sha256": "fe92e3856cc8161cd58ff366f3e68ed9e7ce10e3ded47a20f55e09b5be9bcced"
-  },
-  {
    "title": "X5 PUB EVB V1 — إسلامي",
    "model": "Sunplus db15",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/user_x5_pub_evb_v1_islamic.bin",
@@ -1277,20 +1109,6 @@
    "ext": "bin",
    "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/user_x5_pub_evb_v1_islamic.bin",
    "sha256": "b34631c6f3e29df8e2e6de3106870bcd643297b2fd508c88861c47770d195982"
-  },
-  {
-   "title": "شومان داكي — عربي مسيحي",
-   "model": "Sunplus db15 — شومان داكي",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_daky_ar_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_daky_ar_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) لجهاز شومان داكي — عربي مسيحي. الحجم 154 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات. المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
-   "size": 157408,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_daky_ar_christian.bin",
-   "sha256": "f10162824ebb08e782d37bf876f1e67d3822d0be1c610ad249e86fe669933842"
   },
   {
    "title": "شومان داكي — عربي إسلامي",
@@ -1307,20 +1125,6 @@
    "sha256": "e57ed77a269d87def2decda30b6fdbf3d538ed5d6b1272b9cf75a0e94c36b7ae"
   },
   {
-   "title": "شومان داكي — إنجليزي مسيحي",
-   "model": "Sunplus db15 — شومان داكي",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_daky_en_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_daky_en_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) لجهاز شومان داكي — إنجليزي مسيحي. الحجم 159 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات. المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
-   "size": 162948,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_daky_en_christian.bin",
-   "sha256": "c1ced4d38175f537ad14276a163b2955b439f3ee22a5df477af5e9590adc2269"
-  },
-  {
    "title": "شومان داكي — إنجليزي إسلامي",
    "model": "Sunplus db15 — شومان داكي",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_daky_en_islamic.bin",
@@ -1333,20 +1137,6 @@
    "ext": "bin",
    "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_daky_en_islamic.bin",
    "sha256": "70164a2977ba844ae6be4f7cf9da969ae620a5ecfa0d4f3180d6fda9b0b47f16"
-  },
-  {
-   "title": "فانيلا HSP V1 — عربي مسيحي",
-   "model": "Sunplus db15 — فانيلا HSP V1",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v1_ar_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v1_ar_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) لجهاز فانيلا HSP V1 — عربي مسيحي. الحجم 144 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات. المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
-   "size": 147144,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_hsp_v1_ar_christian.bin",
-   "sha256": "939feb440727ada6e1e95da9971eabbfa540e9b7fecb70edb3f07c446863da1c"
   },
   {
    "title": "فانيلا HSP V1 — عربي إسلامي",
@@ -1363,20 +1153,6 @@
    "sha256": "b7b632619872da87d549a16460b3a56cb78fdf1dc53d42a9e269d7b7de460434"
   },
   {
-   "title": "فانيلا HSP V1 — إنجليزي مسيحي",
-   "model": "Sunplus db15 — فانيلا HSP V1",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v1_en_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v1_en_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) لجهاز فانيلا HSP V1 — إنجليزي مسيحي. الحجم 149 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات. المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
-   "size": 152448,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_hsp_v1_en_christian.bin",
-   "sha256": "062ec4d5dd55fcd80968d9c0dcc10cdecbda6d4edcc197d46859774eae812f23"
-  },
-  {
    "title": "فانيلا HSP V1 — إنجليزي إسلامي",
    "model": "Sunplus db15 — فانيلا HSP V1",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v1_en_islamic.bin",
@@ -1391,20 +1167,6 @@
    "sha256": "5541994611d9a3cfca20a3961b7abee235a1d64dff8047f74eb27fc7bf3c84a2"
   },
   {
-   "title": "فانيلا HSP V2 — عربي مسيحي",
-   "model": "Sunplus db15 — فانيلا HSP V2",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v2_ar_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v2_ar_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) لجهاز فانيلا HSP V2 — عربي مسيحي. الحجم 148 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات. المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
-   "size": 151664,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_hsp_v2_ar_christian.bin",
-   "sha256": "87e54de647e6b90153013b7feb7dd3f6bf0eb0ceadc42b6930dedb994a507d1c"
-  },
-  {
    "title": "فانيلا HSP V2 — عربي إسلامي",
    "model": "Sunplus db15 — فانيلا HSP V2",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v2_ar_islamic.bin",
@@ -1417,20 +1179,6 @@
    "ext": "bin",
    "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_hsp_v2_ar_islamic.bin",
    "sha256": "bfa596052025952863cf57266adc93ad5927a9661e719109635b81371522e1b6"
-  },
-  {
-   "title": "فانيلا HSP V2 — إنجليزي مسيحي",
-   "model": "Sunplus db15 — فانيلا HSP V2",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v2_en_christian.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v2_en_christian.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) لجهاز فانيلا HSP V2 — إنجليزي مسيحي. الحجم 154 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات. المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
-   "size": 157212,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_hsp_v2_en_christian.bin",
-   "sha256": "5bd4647f72bd6b92a019e24a76d06e2456a3544710899c1619ffae9ce45c3fd6"
   },
   {
    "title": "فانيلا HSP V2 — إنجليزي إسلامي",

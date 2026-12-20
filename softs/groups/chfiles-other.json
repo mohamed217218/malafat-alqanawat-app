@@ -178,36 +178,6 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/342.bin"
   },
   {
-   "title": "ريسيفر فانيلا HSP V1 — متحرك (كل الأقمار) — عربي مسيحي — 2026/12/03",
-   "model": "فانيلا HSP V1 / motor",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-343.bin",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-343.bin",
-   "host": "ours",
-   "date": "2026/12/03",
-   "status": "ok",
-   "description": "ملف قنوات لريسيفر فانيلا HSP V1 (معالج فانيلا HSP) — متحرك (كل الأقمار) — لغة عربي، ديانة مسيحي، بتاريخ 2026/12/03. الحجم 143 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 145936,
-   "ext": "bin",
-   "sha256": "d921bd4bf62598d13479bed585a57fd13d47f07c1191c1a55b2f71fff890f725",
-   "file": "files/2026-12-18/vanilla-hsp-343.bin",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/343.bin"
-  },
-  {
-   "title": "ريسيفر فانيلا HSP V1 — متحرك (كل الأقمار) — إنجليزي مسيحي — 2026/12/03",
-   "model": "فانيلا HSP V1 / motor",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-344.bin",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-344.bin",
-   "host": "ours",
-   "date": "2026/12/03",
-   "status": "ok",
-   "description": "ملف قنوات لريسيفر فانيلا HSP V1 (معالج فانيلا HSP) — متحرك (كل الأقمار) — لغة إنجليزي، ديانة مسيحي، بتاريخ 2026/12/03. الحجم 141 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 144212,
-   "ext": "bin",
-   "sha256": "bc92a868d3bb106266e0da6d7a6407352c0e5f50a83aeb045388aee9d5eabaf8",
-   "file": "files/2026-12-18/vanilla-hsp-344.bin",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/344.bin"
-  },
-  {
    "title": "ريسيفر فانيلا HSP V2 — متحرك (كل الأقمار) — عربي إسلامي — 2026/12/03",
    "model": "فانيلا HSP V2 / motor",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-345.bin",
@@ -236,36 +206,6 @@
    "sha256": "d74f5ff442a4736b5268cad7dedf7b06335fb5ffbc31354ed1fe71cd94fa54da",
    "file": "files/2026-12-18/vanilla-hsp-346.bin",
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/346.bin"
-  },
-  {
-   "title": "ريسيفر فانيلا HSP V2 — متحرك (كل الأقمار) — عربي مسيحي — 2026/12/03",
-   "model": "فانيلا HSP V2 / motor",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-347.bin",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-347.bin",
-   "host": "ours",
-   "date": "2026/12/03",
-   "status": "ok",
-   "description": "ملف قنوات لريسيفر فانيلا HSP V2 (معالج فانيلا HSP) — متحرك (كل الأقمار) — لغة عربي، ديانة مسيحي، بتاريخ 2026/12/03. الحجم 146 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 149976,
-   "ext": "bin",
-   "sha256": "cbb0d06e89f7966fc6b27381b979a0937c3b5b7c2dcfda69fef2000918ef73da",
-   "file": "files/2026-12-18/vanilla-hsp-347.bin",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/347.bin"
-  },
-  {
-   "title": "ريسيفر فانيلا HSP V2 — متحرك (كل الأقمار) — إنجليزي مسيحي — 2026/12/03",
-   "model": "فانيلا HSP V2 / motor",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-348.bin",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-348.bin",
-   "host": "ours",
-   "date": "2026/12/03",
-   "status": "ok",
-   "description": "ملف قنوات لريسيفر فانيلا HSP V2 (معالج فانيلا HSP) — متحرك (كل الأقمار) — لغة إنجليزي، ديانة مسيحي، بتاريخ 2026/12/03. الحجم 145 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 148200,
-   "ext": "bin",
-   "sha256": "1243c77ff11e72854cc6cc12113db70f047d51f42cf7d4cc847e75553077f16f",
-   "file": "files/2026-12-18/vanilla-hsp-348.bin",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/348.bin"
   },
   {
    "title": "ايكون ايرون برو (Icone Iron Pro) — متحرك (كل الأقمار) — إنجليزي — 2026/11/14",
@@ -388,5 +328,5 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90085.bin"
   }
  ],
- "count": 28
+ "count": 24
 }

@@ -196,18 +196,6 @@
    "description": "ملف قنوات لـمونتاج - ASTRA ACE (معالج Montage). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر other، تاريخ الملف 2026/11/21. الحجم 768 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
-   "title": "مونتاج - ASTRA ACE — other — إنجليزي مسيحي",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/310.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 786448,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - ASTRA ACE (معالج Montage). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر other، تاريخ الملف 2026/11/21. الحجم 768 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "مونتاج - ASTRA ACE — other — عربي إسلامي",
    "model": "معالج Montage",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/311.bin",
@@ -220,18 +208,6 @@
    "description": "ملف قنوات لـمونتاج - ASTRA ACE (معالج Montage). الأسماء عربي، القنوات الدينية إسلامي، القمر other، تاريخ الملف 2026/11/21. الحجم 768 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
-   "title": "مونتاج - ASTRA ACE — other — عربي مسيحي",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/312.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 786448,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - ASTRA ACE (معالج Montage). الأسماء عربي، القنوات الدينية مسيحي، القمر other، تاريخ الملف 2026/11/21. الحجم 768 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "ريسيفر ترومان TM HD-2 MONTAG — other — إنجليزي إسلامي",
    "model": "معالج Montage HMS051S3-A",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/316.bin",
@@ -242,30 +218,6 @@
    "chip": "معالج Montage HMS051S3-A",
    "src": "github.com/Abdelrahman1144/receiver-channel-files",
    "description": "ملف قنوات لـريسيفر ترومان TM HD-2 MONTAG (معالج Montage HMS051S3-A، بورد HMS051S3-A    2015.08.03). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر other، تاريخ الملف 2026/11/21. الحجم 242 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر ترومان TM HD-2 MONTAG — other — إنجليزي مسيحي",
-   "model": "معالج Montage HMS051S3-A",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/317.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 248284,
-   "chip": "معالج Montage HMS051S3-A",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر ترومان TM HD-2 MONTAG (معالج Montage HMS051S3-A، بورد HMS051S3-A    2015.08.03). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر other، تاريخ الملف 2026/11/21. الحجم 242 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر ترومان TM HD-2 MONTAG — نايل سات — عربي مسيحي",
-   "model": "معالج Montage HMS051S3-A",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/318.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 248284,
-   "chip": "معالج Montage HMS051S3-A",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر ترومان TM HD-2 MONTAG (معالج Montage HMS051S3-A، بورد HMS051S3-A    2015.08.03). الأسماء عربي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/11/21. الحجم 242 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
    "title": "ريسيفر ترومان TM HD-2 MONTAG — other — إنجليزي إسلامي",
@@ -362,78 +314,6 @@
    "chip": "معالج Montage",
    "src": "github.com/Abdelrahman1144/receiver-channel-files",
    "description": "ملف قنوات لـمونتاج - SHB 133 (معالج Montage). الأسماء عربي، القنوات الدينية إسلامي، القمر other، تاريخ الملف 2026/11/21. الحجم 177 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - ALL MONTAGE (عام) — other — إنجليزي مسيحي",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/328.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 222736,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - ALL MONTAGE (عام) (معالج Montage). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر other، تاريخ الملف 2026/11/21. الحجم 218 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - ALL MONTAGE (عام) — other — عربي مسيحي",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/329.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 214864,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - ALL MONTAGE (عام) (معالج Montage). الأسماء عربي، القنوات الدينية مسيحي، القمر other، تاريخ الملف 2026/11/21. الحجم 210 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - SHB 1032 — other — إنجليزي مسيحي",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/330.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 282544,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - SHB 1032 (معالج Montage). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر other، تاريخ الملف 2026/11/21. الحجم 276 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - SHB 1032 — other — عربي مسيحي",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/331.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 282172,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - SHB 1032 (معالج Montage). الأسماء عربي، القنوات الدينية مسيحي، القمر other، تاريخ الملف 2026/11/21. الحجم 276 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - SHB 133 — other — إنجليزي مسيحي",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/332.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 189392,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - SHB 133 (معالج Montage). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر other، تاريخ الملف 2026/11/21. الحجم 185 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - SHB 133 — other — عربي مسيحي",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/333.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 183932,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - SHB 133 (معالج Montage). الأسماء عربي، القنوات الدينية مسيحي، القمر other، تاريخ الملف 2026/11/21. الحجم 180 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
    "title": "مونتاج - K0S — other — عربي غير محدد",
@@ -550,36 +430,6 @@
    "file": "files/2026-12-15/montage-232.bin"
   },
   {
-   "title": "ريسيفر رووك 888 — نايل سات — عربي مسيحي",
-   "model": "معالج Montage HSB133",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-15/montage-233.bin",
-   "host": "ours",
-   "date": "2026/11/30",
-   "status": "ok",
-   "description": "ملف قنوات لـريسيفر رووك 888 (معالج Montage HSB133، بورد بوردة HSB133-8001-05(A)). الأسماء عربي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/11/30. الحجم 180 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر.",
-   "size": 183932,
-   "ext": "bin",
-   "chip": "معالج Montage HSB133",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files/files/233.bin",
-   "sha256": "29c440dacd3fb40a7df631da6823fb4cc253030aea80332345e5cd164e4689cf",
-   "file": "files/2026-12-15/montage-233.bin"
-  },
-  {
-   "title": "ريسيفر رووك 888 — نايل سات — إنجليزي مسيحي",
-   "model": "معالج Montage HSB133",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-15/montage-234.bin",
-   "host": "ours",
-   "date": "2026/11/30",
-   "status": "ok",
-   "description": "ملف قنوات لـريسيفر رووك 888 (معالج Montage HSB133، بورد بوردة HSB133-8001-05(A)). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/11/30. الحجم 185 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر.",
-   "size": 189392,
-   "ext": "bin",
-   "chip": "معالج Montage HSB133",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files/files/234.bin",
-   "sha256": "aa1ecd230c7daffffd3c4163eadbabfc6ab533adafb4fa6607322ca8def1aa2a",
-   "file": "files/2026-12-15/montage-234.bin"
-  },
-  {
    "title": "ريسيفر رووك 888 — نايل سات — عربي إسلامي",
    "model": "معالج Montage HSB133",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-15/montage-235.bin",
@@ -595,21 +445,6 @@
    "file": "files/2026-12-15/montage-235.bin"
   },
   {
-   "title": "ريسيفر رووك 888 — نايل سات — عربي مسيحي",
-   "model": "معالج Montage HSB133",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-15/montage-236.bin",
-   "host": "ours",
-   "date": "2026/11/30",
-   "status": "ok",
-   "description": "ملف قنوات لـريسيفر رووك 888 (معالج Montage HSB133، بورد بوردة HSB133-8001-05(A)). الأسماء عربي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/11/30. الحجم 216 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر.",
-   "size": 221472,
-   "ext": "bin",
-   "chip": "معالج Montage HSB133",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files/files/236.bin",
-   "sha256": "a7d4c3268e5d04ac3b31d0cc98854bb1756d4f55fb3c71ab4cdc9ae57b094062",
-   "file": "files/2026-12-15/montage-236.bin"
-  },
-  {
    "title": "ريسيفر رووك 888 — نايل سات — إنجليزي إسلامي",
    "model": "معالج Montage HSB133",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-15/montage-237.bin",
@@ -623,21 +458,6 @@
    "src": "github.com/Abdelrahman1144/receiver-channel-files/files/237.bin",
    "sha256": "25e8ccbd78a0f3b450310379dab5e5387b185df4392a4fd97931ca2915cfb925",
    "file": "files/2026-12-15/montage-237.bin"
-  },
-  {
-   "title": "ريسيفر رووك 888 — نايل سات — إنجليزي مسيحي",
-   "model": "معالج Montage HSB133",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-15/montage-238.bin",
-   "host": "ours",
-   "date": "2026/11/30",
-   "status": "ok",
-   "description": "ملف قنوات لـريسيفر رووك 888 (معالج Montage HSB133، بورد بوردة HSB133-8001-05(A)). الأسماء إنجليزي، القنوات الدينية مسيحي، القمر نايل سات، تاريخ الملف 2026/11/30. الحجم 217 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر.",
-   "size": 222512,
-   "ext": "bin",
-   "chip": "معالج Montage HSB133",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files/files/238.bin",
-   "sha256": "e78e4627c83bf4f75ef68f5d7d604ce3fda281b41ce4f3b4165ac99ccfe6c876",
-   "file": "files/2026-12-15/montage-238.bin"
   }
  ]
 }
