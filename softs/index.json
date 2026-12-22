@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2026-12-20T02:15:03+00:00",
- "total": 317,
+ "generated": "2026-12-22T02:21:40+00:00",
+ "total": 487,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -70,14 +70,14 @@
    "id": "chfiles-sunplus",
    "title": "ملفات قنوات — صن بلص",
    "type": "channels",
-   "count": 28,
+   "count": 191,
    "file": "groups/chfiles-sunplus.json"
   },
   {
    "id": "chfiles-gx",
    "title": "ملفات قنوات — جي إكس GX",
    "type": "channels",
-   "count": 16,
+   "count": 23,
    "file": "groups/chfiles-gx.json"
   },
   {
