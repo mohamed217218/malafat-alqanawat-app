@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2026-12-22T02:21:40+00:00",
- "total": 487,
+ "generated": "2026-12-22T02:27:59+00:00",
+ "total": 502,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -35,14 +35,14 @@
    "id": "nova-premier",
    "title": "نوفا بريمير",
    "type": "soft",
-   "count": 1,
+   "count": 2,
    "file": "groups/nova-premier.json"
   },
   {
    "id": "1506tv-hv",
    "title": "سوفتات 1506TV و1506HV",
    "type": "soft",
-   "count": 6,
+   "count": 12,
    "file": "groups/1506tv-hv.json"
   },
   {
@@ -128,6 +128,13 @@
    "type": "channels",
    "count": 12,
    "file": "groups/twin.json"
+  },
+  {
+   "id": "softs-misc",
+   "title": "سوفتات أجهزة متنوعة",
+   "type": "soft",
+   "count": 8,
+   "file": "groups/softs-misc.json"
   }
  ]
 }
