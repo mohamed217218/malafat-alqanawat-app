@@ -1,7 +1,7 @@
 {
  "version": 2,
  "generated": "2026-12-23T05:22:05+00:00",
- "total": 223,
+ "total": 218,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -28,7 +28,7 @@
    "id": "channel-files-today",
    "title": "ملفات قنوات مختارة — نايل سات",
    "type": "channel",
-   "count": 18,
+   "count": 16,
    "file": "groups/channel-files-today.json"
   },
   {
@@ -42,7 +42,7 @@
    "id": "1506tv-hv",
    "title": "سوفتات 1506TV و1506HV",
    "type": "soft",
-   "count": 12,
+   "count": 10,
    "file": "groups/1506tv-hv.json"
   },
   {
@@ -63,7 +63,7 @@
    "id": "chfiles-ali",
    "title": "ملفات قنوات — علي Ali",
    "type": "channels",
-   "count": 3,
+   "count": 2,
    "file": "groups/chfiles-ali.json"
   },
   {

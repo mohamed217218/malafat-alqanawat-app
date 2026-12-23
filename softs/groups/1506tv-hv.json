@@ -1,1 +1,118 @@
-{"id":"1506tv-hv","title":"سوفتات 1506TV و1506HV","type":"soft","items":[{"title":"1506TV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000)","model":"1506TV / 1506 / 4M","link":"https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/1mahmoudali1506tv-512m-4m-d352ff000000.bin","host":"direct","date":null,"status":"ok","description":"ملف سوفت لجهاز 1506TV / 1506 / 4M. 1506TV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."},{"title":"1506TV — أونلاين وأوفلاين خارجي (1352FF000000)","model":"1506TV / 1506","link":"https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/3mahmoudali1506tv-1352ff000000.bin","host":"direct","date":null,"status":"ok","description":"ملف سوفت لجهاز 1506TV / 1506. 1506TV — أونلاين وأوفلاين خارجي (1352FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."},{"title":"1506HV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000)","model":"1506HV / 1506 / 4M","link":"https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/4mahmoudali1506hv-512m-4m-d352ff000000.bin","host":"direct","date":null,"status":"ok","description":"ملف سوفت لجهاز 1506HV / 1506 / 4M. 1506HV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."},{"title":"1506HV — أونلاين وأوفلاين خارجي (512M/4M — 1352FF000000)","model":"1506HV / 1506 / 4M","link":"https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/6mahmoudali1506hv-512m-4m-1352ff000000.bin","host":"direct","date":null,"status":"ok","description":"ملف سوفت لجهاز 1506HV / 1506 / 4M. 1506HV — أونلاين وأوفلاين خارجي (512M/4M — 1352FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."},{"title":"1506TV — أونلاين وأوفلاين خارجي (F452FF000000)","model":"1506TV / 1506","link":"https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/2mahmiudali1506tv-f452ff000000.bin","host":"direct","date":null,"status":"ok","description":"ملف سوفت لجهاز 1506TV / 1506. 1506TV — أونلاين وأوفلاين خارجي (F452FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."},{"title":"1506HV — أونلاين وأوفلاين خارجي (512M/4M — F452FF000000)","model":"1506HV / 1506 / 4M","link":"https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/5mahmoudali1506hv-512m-4m-f452ff000000.bin","host":"direct","date":null,"status":"ok","description":"ملف سوفت لجهاز 1506HV / 1506 / 4M. 1506HV — أونلاين وأوفلاين خارجي (512M/4M — F452FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."},{"title":"سوفت 1506T — صن بلص","model":"1506T","link":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506T.bin","dl":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506T.bin","host":"ours","date":"2026-12-15","status":"ok","description":"ملف فيرم وير (سوفت) لجهاز 1506T بحجم 3.57 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: 1506T_512M_4M_DISCOVERY_DR_555HD_X7__M.MATAREED.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.","size":3743744,"ext":"bin","sha256":"9c7abd6f8c5040849b129117da3b7dd654f6be19c25626d71e364907a565ec20","src":"https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"},{"title":"سوفت 1506F — صن بلص","model":"1506F","link":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506F.bin","dl":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506F.bin","host":"ours","date":"2026-12-15","status":"ok","description":"ملف فيرم وير (سوفت) لجهاز 1506F بحجم 3.57 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: 1506F_512M_4M_DISCOVERY_DR_555HD_X6_M.MATAREED.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.","size":3743744,"ext":"bin","sha256":"d1070828b49164402b7d33b352d8ec097631f61c518d2a1eb7db0367d27035e2","src":"https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"},{"title":"سوفت 1506TV — صن بلص","model":"1506TV","link":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506TV.bin","dl":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506TV.bin","host":"ours","date":"2026-12-15","status":"ok","description":"ملف فيرم وير (سوفت) لجهاز 1506TV بحجم 3.57 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: 1506TV_512M_4M_DISCOVERY_6666_SVA8_M.MATAREED.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.","size":3743744,"ext":"bin","sha256":"ef0e2861a0e1ffd7174e454aa6493886dd3649104f1cbcd4d2b50b9b848a3981","src":"https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"},{"title":"سوفت 1506HV — صن بلص","model":"1506HV","link":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506HV.bin","dl":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506HV.bin","host":"ours","date":"2026-12-15","status":"ok","description":"ملف فيرم وير (سوفت) لجهاز 1506HV بحجم 3.64 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: Nova_IPTV_For_1506HV_4m.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.","size":3821568,"ext":"bin","sha256":"3774f7b9c2e97429eb2edda537bc896edf03c75a15a85be24439e9fbcc52b753","src":"https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"},{"title":"سوفت 1506G — صن بلص (رام 1G / فلاش 8M)","model":"1506G","link":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506G.bin","dl":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506G.bin","host":"ours","date":"2026-12-15","status":"ok","description":"ملف فيرم وير (سوفت) لجهاز 1506G (رام 1G / فلاش 8M) بحجم 7.05 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: STARNET_Q999_1506G_1G_8M_STG1_42204_2021-08-30-161520-BY+MR+SALEM.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.","size":7397376,"ext":"bin","sha256":"de1f05a2daa22df7b7a7517b685c166818a444313987bcf91b405a9f9aa02733","src":"https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"},{"title":"سوفت 1507G — صن بلص (رام 1G / فلاش 8M)","model":"1507G","link":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1507G.bin","dl":"https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1507G.bin","host":"ours","date":"2026-12-15","status":"ok","description":"ملف فيرم وير (سوفت) لجهاز 1507G (رام 1G / فلاش 8M) بحجم 7.05 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: STARNET_Q999_1507G_1G_8M_STG1_42204_2021-08-30-161520-BY+MR+SALEM.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.","size":7397376,"ext":"bin","sha256":"55469fbeac381127fcc5fdad79c06b42ad3c9017cf81dfb158ca00d945714c99","src":"https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"}],"count":12}
+{
+ "id": "1506tv-hv",
+ "title": "سوفتات 1506TV و1506HV",
+ "type": "soft",
+ "items": [
+  {
+   "title": "1506TV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000)",
+   "model": "1506TV / 1506 / 4M",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/1mahmoudali1506tv-512m-4m-d352ff000000.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 1506TV / 1506 / 4M. 1506TV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "1506TV — أونلاين وأوفلاين خارجي (1352FF000000)",
+   "model": "1506TV / 1506",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/3mahmoudali1506tv-1352ff000000.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 1506TV / 1506. 1506TV — أونلاين وأوفلاين خارجي (1352FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "1506HV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000)",
+   "model": "1506HV / 1506 / 4M",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/4mahmoudali1506hv-512m-4m-d352ff000000.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 1506HV / 1506 / 4M. 1506HV — أونلاين وأوفلاين خارجي (512M/4M — D352FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "1506HV — أونلاين وأوفلاين خارجي (512M/4M — 1352FF000000)",
+   "model": "1506HV / 1506 / 4M",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/6mahmoudali1506hv-512m-4m-1352ff000000.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 1506HV / 1506 / 4M. 1506HV — أونلاين وأوفلاين خارجي (512M/4M — 1352FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "1506TV — أونلاين وأوفلاين خارجي (F452FF000000)",
+   "model": "1506TV / 1506",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/2mahmiudali1506tv-f452ff000000.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 1506TV / 1506. 1506TV — أونلاين وأوفلاين خارجي (F452FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "1506HV — أونلاين وأوفلاين خارجي (512M/4M — F452FF000000)",
+   "model": "1506HV / 1506 / 4M",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/softs/5mahmoudali1506hv-512m-4m-f452ff000000.bin",
+   "host": "direct",
+   "date": null,
+   "status": "ok",
+   "description": "ملف سوفت لجهاز 1506HV / 1506 / 4M. 1506HV — أونلاين وأوفلاين خارجي (512M/4M — F452FF000000). يتحمّل من مستودعنا ويُركَّب على الجهاز عبر الفلاشة أو اللودر."
+  },
+  {
+   "title": "سوفت 1506T — صن بلص",
+   "model": "1506T",
+   "link": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506T.bin",
+   "dl": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506T.bin",
+   "host": "ours",
+   "date": "2026-12-15",
+   "status": "ok",
+   "description": "ملف فيرم وير (سوفت) لجهاز 1506T بحجم 3.57 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: 1506T_512M_4M_DISCOVERY_DR_555HD_X7__M.MATAREED.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.",
+   "size": 3743744,
+   "ext": "bin",
+   "sha256": "9c7abd6f8c5040849b129117da3b7dd654f6be19c25626d71e364907a565ec20",
+   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"
+  },
+  {
+   "title": "سوفت 1506F — صن بلص",
+   "model": "1506F",
+   "link": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506F.bin",
+   "dl": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506F.bin",
+   "host": "ours",
+   "date": "2026-12-15",
+   "status": "ok",
+   "description": "ملف فيرم وير (سوفت) لجهاز 1506F بحجم 3.57 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: 1506F_512M_4M_DISCOVERY_DR_555HD_X6_M.MATAREED.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.",
+   "size": 3743744,
+   "ext": "bin",
+   "sha256": "d1070828b49164402b7d33b352d8ec097631f61c518d2a1eb7db0367d27035e2",
+   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"
+  },
+  {
+   "title": "سوفت 1506TV — صن بلص",
+   "model": "1506TV",
+   "link": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506TV.bin",
+   "dl": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506TV.bin",
+   "host": "ours",
+   "date": "2026-12-15",
+   "status": "ok",
+   "description": "ملف فيرم وير (سوفت) لجهاز 1506TV بحجم 3.57 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: 1506TV_512M_4M_DISCOVERY_6666_SVA8_M.MATAREED.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.",
+   "size": 3743744,
+   "ext": "bin",
+   "sha256": "ef0e2861a0e1ffd7174e454aa6493886dd3649104f1cbcd4d2b50b9b848a3981",
+   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"
+  },
+  {
+   "title": "سوفت 1506HV — صن بلص",
+   "model": "1506HV",
+   "link": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506HV.bin",
+   "dl": "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506HV.bin",
+   "host": "ours",
+   "date": "2026-12-15",
+   "status": "ok",
+   "description": "ملف فيرم وير (سوفت) لجهاز 1506HV بحجم 3.64 ميجا. الملف سليم وبصمته b56f0024 (هيدر فيرم وير صن بلص). المصدر الأصلي: Nova_IPTV_For_1506HV_4m.bin — مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل، ومرفوع كأصل في Release عندنا عشان الرابط يفضل شغال.",
+   "size": 3821568,
+   "ext": "bin",
+   "sha256": "3774f7b9c2e97429eb2edda537bc896edf03c75a15a85be24439e9fbcc52b753",
+   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json"
+  }
+ ],
+ "count": 10
+}

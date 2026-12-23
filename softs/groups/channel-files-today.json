@@ -144,20 +144,6 @@
    "chip": ""
   },
   {
-   "title": "ملف قنوات صن بلص 1NET_1TN_LED_128 و LED_256 والأشباه",
-   "model": "صن بلص 1NET_1TN_LED_128 و LED_256 والأشباه",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-20-1net-1tn.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-20-1net-1tn.bin",
-   "file": "files/2026-12-13/sunplus-hd-20-1net-1tn.bin",
-   "size": 129084,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز صن بلص 1NET_1TN_LED_128 و LED_256 والأشباه. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 126 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
    "title": "ملف قنوات معظم أجهزة معالج مونتاج",
    "model": "معظم أجهزة معالج مونتاج",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/montage-hd-23-file.bin",
@@ -183,20 +169,6 @@
    "size": 786448,
    "ext": "bin",
    "description": "ملف قنوات نايل سات جاهز لجهاز مونتاج ASTRA 9000 ACE HD (HMS031S0-B). الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 768 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
-   "title": "ملف قنوات صن بلص جولد SPHE 1506G المنيو الذهبي",
-   "model": "صن بلص جولد SPHE 1506G المنيو الذهبي",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-27-sphe-1506g.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-27-sphe-1506g.bin",
-   "file": "files/2026-12-13/sunplus-hd-27-sphe-1506g.bin",
-   "size": 108836,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز صن بلص جولد SPHE 1506G المنيو الذهبي. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 106 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
    "chip": ""
   },
   {
@@ -256,5 +228,5 @@
    "chip": ""
   }
  ],
- "count": 18
+ "count": 16
 }

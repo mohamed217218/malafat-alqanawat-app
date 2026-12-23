@@ -307,5 +307,10 @@
  "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/twin_4.db": "christian channel present (2): CTV,CTV EGYPT",
  "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/twin_5.db": "christian channel present (22): CTV,Daystar",
  "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/twin_6.db": "christian channel present (2): CTV,Daystar",
- "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/twin_7.db": "christian channel present (25): CTV,CTV EGYPT"
+ "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/twin_7.db": "christian channel present (25): CTV,CTV EGYPT",
+ "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-20-1net-1tn.bin": "christian channel inside file (firmware / unsupported db15 layout) - not cleanable safely, removed 2026-12-23",
+ "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-27-sphe-1506g.bin": "christian channel inside file (firmware / unsupported db15 layout) - not cleanable safely, removed 2026-12-23",
+ "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1506G.bin": "christian channel inside file (firmware / unsupported db15 layout) - not cleanable safely, removed 2026-12-23",
+ "https://github.com/mohamed217218/malafat-alqanawat-app/releases/download/sunplus-softwares-v1/1507G.bin": "christian channel inside file (firmware / unsupported db15 layout) - not cleanable safely, removed 2026-12-23",
+ "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/199.bin": "christian channel inside file (firmware / unsupported db15 layout) - not cleanable safely, removed 2026-12-23"
 }
