@@ -6,14 +6,18 @@
   {
    "title": "قواعد قنوات BOUTQ (Twin DB) — نايل سات — إنجليزي غير محدد",
    "model": "قاعدة قنوات Twin DB",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/315.bin",
-   "host": "github-raw",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-23/twin-db-315-clean.bin",
+   "host": "ours",
    "date": "2026/11/21",
    "status": "ok",
    "size": 180224,
    "chip": "قاعدة قنوات Twin DB",
    "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـقواعد قنوات BOUTQ (Twin DB) (قاعدة قنوات Twin DB). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/11/21. الحجم 176 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
+   "description": "ملف قنوات لـقواعد قنوات BOUTQ (Twin DB) (قاعدة قنوات Twin DB). الأسماء إنجليزي، القمر نايل سات، تاريخ الملف 2026/11/21. فيه 823 قناة/خدمة على 137 تردد. الحجم 176 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر. من غير أي قناة مسيحية، ومحفوظ عندنا كملف مباشر.",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-23/twin-db-315-clean.bin",
+   "file": "files/2026-12-23/twin-db-315-clean.bin",
+   "ext": "bin",
+   "sha256": "ebda1e8be910220677035196a5efa310fac0bbc343c3cf24e2de6fa79bf3f1d3"
   },
   {
    "title": "ترومان 1000 SBD03 (فلاشة كاملة) — other — عربي غير محدد",
@@ -95,10 +99,10 @@
    "host": "ours",
    "date": "2026/03/13",
    "status": "ok",
-   "description": "قاعدة بيانات قنوات SQLite لجهاز ايكون فيدا 4K (أندرويد، معالج Amlogic S905X3). فيه 7246 قناة/خدمة على 1182 تردد و21 قمر. الحجم 1736 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 1777664,
+   "description": "قاعدة بيانات قنوات SQLite لجهاز ايكون فيدا 4K (أندرويد، معالج Amlogic S905X3). فيه 7211 قناة/خدمة على 1182 تردد و21 قمر. الحجم 1736 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. من غير أي قناة مسيحية. المصدر: مستودع Abdelrahman1144/receiver-channel-files، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
+   "size": 1478656,
    "ext": "db",
-   "sha256": "b6c5557fcd766157da80b06e5dc940c912bb08432192b4e67f8aaa5c2976d5d2",
+   "sha256": "bacf061c4618b7cb2858f8ff2e08198607b2c540d9d0cb49617e3cf992558879",
    "file": "files/2026-12-19/icone-90077.db",
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90077.bin"
   },
