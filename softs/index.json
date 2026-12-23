@@ -1,7 +1,7 @@
 {
  "version": 2,
  "generated": "2026-12-23T05:22:05+00:00",
- "total": 218,
+ "total": 217,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -70,7 +70,7 @@
    "id": "chfiles-sunplus",
    "title": "ملفات قنوات — صن بلص",
    "type": "channels",
-   "count": 46,
+   "count": 45,
    "file": "groups/chfiles-sunplus.json"
   },
   {

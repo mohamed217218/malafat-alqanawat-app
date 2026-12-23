@@ -556,20 +556,6 @@
    "src": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_52_5e.bin"
   },
   {
-   "title": "ROTANA X2-ملف قنوات الاحمر — صن بلص db15",
-   "model": "Sunplus db15 / other",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ROTANA%20X2-%D9%85%D9%84%D9%81%20%D9%82%D9%86%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.rar",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ROTANA%20X2-%D9%85%D9%84%D9%81%20%D9%82%D9%86%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.rar",
-   "host": "github-raw",
-   "date": "2026-02-16",
-   "status": "ok",
-   "description": "أرشيف RAR جواه ملف قنوات ROTANA X2-ملف قنوات الاحمر — صن بلص (db15). فيه 182 اسم قناة. الحجم 3804 كيلوبايت. تاريخ الرفع 2026-02-16. المصدر: مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 3895087,
-   "ext": "rar",
-   "sha256": "1e1b407f06c1fb1ac1230dbc4dce71acd98cadd3820242373f47d6c7816ef76a",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ROTANA%20X2-%D9%85%D9%84%D9%81%20%D9%82%D9%86%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.rar"
-  },
-  {
    "title": "نايل إسلامى فانلا — صن بلص db15",
    "model": "Sunplus db15 / other",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%81%D8%A7%D9%86%D9%84%D8%A7.bin",
@@ -640,5 +626,5 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7.bin"
   }
  ],
- "count": 46
+ "count": 45
 }
