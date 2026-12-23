@@ -4,34 +4,6 @@
  "type": "channel",
  "items": [
   {
-   "title": "ملف قنوات صن بلص داكي",
-   "model": "صن بلص داكي",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-01-file.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-01-file.bin",
-   "file": "files/2026-12-13/sunplus-hd-01-file.bin",
-   "size": 114532,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز صن بلص داكي. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 112 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
-   "title": "ملف قنوات فانيلا 90% 1506C 1512 HSP V1",
-   "model": "فانيلا 90% 1506C 1512 HSP V1",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-02-90-1506c.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-02-90-1506c.bin",
-   "file": "files/2026-12-13/sunplus-hd-02-90-1506c.bin",
-   "size": 109124,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز فانيلا 90% 1506C 1512 HSP V1. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 107 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
    "title": "ملف قنوات H1mini والسوفتات (الحديثة) سالك وكيوماكس من 211 فما فوق",
    "model": "H1mini والسوفتات (الحديثة) سالك وكيوماكس من 211 فما فوق",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/gx-hd-03-h1mini-211.sdx",
@@ -46,20 +18,6 @@
    "chip": ""
   },
   {
-   "title": "ملف قنوات فانيلا HSP V2",
-   "model": "فانيلا HSP V2",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-04-hsp-v2.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-04-hsp-v2.bin",
-   "file": "files/2026-12-13/sunplus-hd-04-hsp-v2.bin",
-   "size": 163152,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز فانيلا HSP V2. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 159 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
    "title": "ملف قنوات سيناتور 4040 المنيو الذهبي",
    "model": "سيناتور 4040 المنيو الذهبي",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/gx-hd-05-4040.sdx",
@@ -71,48 +29,6 @@
    "size": 41931,
    "ext": "sdx",
    "description": "ملف قنوات نايل سات جاهز لجهاز سيناتور 4040 المنيو الذهبي. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 41 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
-   "title": "ملف قنوات صن بلص داكي كومبو 8 ميجا",
-   "model": "صن بلص داكي كومبو 8 ميجا",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-06-file.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-06-file.bin",
-   "file": "files/2026-12-13/sunplus-hd-06-file.bin",
-   "size": 204368,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز صن بلص داكي كومبو 8 ميجا. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 200 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
-   "title": "ملف قنوات صن بلص داكي كومبو 4 ميجا",
-   "model": "صن بلص داكي كومبو 4 ميجا",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-07-file.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-07-file.bin",
-   "file": "files/2026-12-13/sunplus-hd-07-file.bin",
-   "size": 199524,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز صن بلص داكي كومبو 4 ميجا. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 195 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
-   "title": "ملف قنوات صن بلص قلب اللغة",
-   "model": "صن بلص قلب اللغة",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-08-file.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-08-file.bin",
-   "file": "files/2026-12-13/sunplus-hd-08-file.bin",
-   "size": 109124,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز صن بلص قلب اللغة. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 107 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
    "chip": ""
   },
   {
@@ -270,20 +186,6 @@
    "chip": ""
   },
   {
-   "title": "ملف قنوات صن بلص مالتي ستريم Multistream DK_V3 معالج 2517D",
-   "model": "صن بلص مالتي ستريم Multistream DK_V3 معالج 2517D",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-26-multistream-dk.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-26-multistream-dk.bin",
-   "file": "files/2026-12-13/sunplus-hd-26-multistream-dk.bin",
-   "size": 128848,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز صن بلص مالتي ستريم Multistream DK_V3 معالج 2517D. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 126 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
    "title": "ملف قنوات صن بلص جولد SPHE 1506G المنيو الذهبي",
    "model": "صن بلص جولد SPHE 1506G المنيو الذهبي",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/sunplus-hd-27-sphe-1506g.bin",
@@ -340,20 +242,6 @@
    "chip": ""
   },
   {
-   "title": "ملف قنوات ترومان 150 القديم",
-   "model": "ترومان 150 القديم",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/other-sd-32-150.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/other-sd-32-150.bin",
-   "file": "files/2026-12-13/other-sd-32-150.bin",
-   "size": 262144,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز ترومان 150 القديم. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 256 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": ""
-  },
-  {
    "title": "ملف قنوات istar x20000",
    "model": "istar x20000",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/gx-hd-33-istar-x20000.sdx",
@@ -368,5 +256,5 @@
    "chip": ""
   }
  ],
- "count": 26
+ "count": 18
 }

@@ -148,18 +148,6 @@
    "description": "ملف قنوات لـمونتاج - HSB020 (معالج Montage). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/12/02. الحجم 768 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
-   "title": "مونتاج - K5S — other — عربي غير محدد",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90017.bin",
-   "host": "github-raw",
-   "date": "2026/12/02",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - K5S (معالج Montage). الأسماء عربي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/12/02. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "مونتاج - Montage 90% (عام) — other — عربي غير محدد",
    "model": "معالج Montage",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90019.bin",
@@ -314,90 +302,6 @@
    "chip": "معالج Montage",
    "src": "github.com/Abdelrahman1144/receiver-channel-files",
    "description": "ملف قنوات لـمونتاج - SHB 133 (معالج Montage). الأسماء عربي، القنوات الدينية إسلامي، القمر other، تاريخ الملف 2026/11/21. الحجم 177 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - K0S — other — عربي غير محدد",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/334.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - K0S (معالج Montage). الأسماء عربي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/11/21. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - K0S — other — إنجليزي غير محدد",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/335.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - K0S (معالج Montage). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/11/21. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - K0 — other — عربي غير محدد",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/336.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - K0 (معالج Montage). الأسماء عربي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/11/21. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - K0 — other — إنجليزي غير محدد",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/337.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - K0 (معالج Montage). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/11/21. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - K0 — other — إنجليزي غير محدد",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/338.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - K0 (معالج Montage). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/11/21. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - K5S — other — إنجليزي غير محدد",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/339.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - K5S (معالج Montage). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/11/21. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "مونتاج - VS3001 — other — إنجليزي غير محدد",
-   "model": "معالج Montage",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/340.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج Montage",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـمونتاج - VS3001 (معالج Montage). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر other، تاريخ الملف 2026/11/21. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
    "title": "ريسيفر رووك 888 — نايل سات — عربي إسلامي",

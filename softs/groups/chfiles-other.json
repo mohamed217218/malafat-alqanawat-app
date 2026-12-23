@@ -4,126 +4,6 @@
  "type": "channels",
  "items": [
   {
-   "title": "فانيلا HSP V1 — motor — عربي غير محدد",
-   "model": "معالج فانيلا HSP",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90041.bin",
-   "host": "github-raw",
-   "date": "2026/12/02",
-   "status": "ok",
-   "size": 456536,
-   "chip": "معالج فانيلا HSP",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـفانيلا HSP V1 (معالج فانيلا HSP). الأسماء عربي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/12/02. الحجم 446 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "فانيلا HSP V1 — motor — إنجليزي غير محدد",
-   "model": "معالج فانيلا HSP",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90042.bin",
-   "host": "github-raw",
-   "date": "2026/12/02",
-   "status": "ok",
-   "size": 477284,
-   "chip": "معالج فانيلا HSP",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـفانيلا HSP V1 (معالج فانيلا HSP). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/12/02. الحجم 466 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "فانيلا HSP V1 — نايل سات — عربي غير محدد",
-   "model": "معالج فانيلا HSP",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90043.bin",
-   "host": "github-raw",
-   "date": "2026/12/02",
-   "status": "ok",
-   "size": 80204,
-   "chip": "معالج فانيلا HSP",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـفانيلا HSP V1 (معالج فانيلا HSP). الأسماء عربي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/12/02. الحجم 78 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "فانيلا HSP V1 — نايل سات — إنجليزي غير محدد",
-   "model": "معالج فانيلا HSP",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90044.bin",
-   "host": "github-raw",
-   "date": "2026/12/02",
-   "status": "ok",
-   "size": 83900,
-   "chip": "معالج فانيلا HSP",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـفانيلا HSP V1 (معالج فانيلا HSP). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/12/02. الحجم 82 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "فانيلا HSP V2 — motor — عربي غير محدد",
-   "model": "معالج فانيلا HSP",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90045.bin",
-   "host": "github-raw",
-   "date": "2026/12/02",
-   "status": "ok",
-   "size": 475952,
-   "chip": "معالج فانيلا HSP",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـفانيلا HSP V2 (معالج فانيلا HSP). الأسماء عربي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/12/02. الحجم 465 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "فانيلا HSP V2 — motor — إنجليزي غير محدد",
-   "model": "معالج فانيلا HSP",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90046.bin",
-   "host": "github-raw",
-   "date": "2026/12/02",
-   "status": "ok",
-   "size": 497592,
-   "chip": "معالج فانيلا HSP",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـفانيلا HSP V2 (معالج فانيلا HSP). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/12/02. الحجم 486 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "فانيلا HSP V2 — نايل سات — عربي غير محدد",
-   "model": "معالج فانيلا HSP",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90047.bin",
-   "host": "github-raw",
-   "date": "2026/12/02",
-   "status": "ok",
-   "size": 83636,
-   "chip": "معالج فانيلا HSP",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـفانيلا HSP V2 (معالج فانيلا HSP). الأسماء عربي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/12/02. الحجم 82 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "فانيلا HSP V2 — نايل سات — إنجليزي غير محدد",
-   "model": "معالج فانيلا HSP",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90048.bin",
-   "host": "github-raw",
-   "date": "2026/12/02",
-   "status": "ok",
-   "size": 87500,
-   "chip": "معالج فانيلا HSP",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـفانيلا HSP V2 (معالج فانيلا HSP). الأسماء إنجليزي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/12/02. الحجم 85 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "قواعد قنوات BOUTQ (Twin DB) — motor — عربي غير محدد",
-   "model": "قاعدة قنوات Twin DB",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/313.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 684032,
-   "chip": "قاعدة قنوات Twin DB",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـقواعد قنوات BOUTQ (Twin DB) (قاعدة قنوات Twin DB). الأسماء عربي، القنوات الدينية غير محدد، القمر motor، تاريخ الملف 2026/11/21. الحجم 668 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "قواعد قنوات BOUTQ (Twin DB) — نايل سات — عربي غير محدد",
-   "model": "قاعدة قنوات Twin DB",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/314.bin",
-   "host": "github-raw",
-   "date": "2026/11/21",
-   "status": "ok",
-   "size": 212992,
-   "chip": "قاعدة قنوات Twin DB",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـقواعد قنوات BOUTQ (Twin DB) (قاعدة قنوات Twin DB). الأسماء عربي، القنوات الدينية غير محدد، القمر نايل سات، تاريخ الملف 2026/11/21. الحجم 208 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "قواعد قنوات BOUTQ (Twin DB) — نايل سات — إنجليزي غير محدد",
    "model": "قاعدة قنوات Twin DB",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/315.bin",
@@ -208,66 +88,6 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/346.bin"
   },
   {
-   "title": "ايكون ايرون برو (Icone Iron Pro) — متحرك (كل الأقمار) — إنجليزي — 2026/11/14",
-   "model": "Icone Iron Pro / HiSilicon 3798MV200",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90073.db",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90073.db",
-   "host": "ours",
-   "date": "2026/11/14",
-   "status": "ok",
-   "description": "قاعدة بيانات قنوات SQLite لجهاز ايكون ايرون برو (أندرويد، معالج HiSilicon 3798MV200). فيه 6715 قناة/خدمة على 2862 تردد و109 قمر. الحجم 901 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 922624,
-   "ext": "db",
-   "sha256": "74a5a8158a56bd72379d9a030ad4d6ed29a4e065d372395e911914c8dcbf789d",
-   "file": "files/2026-12-19/icone-90073.db",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90073.bin"
-  },
-  {
-   "title": "ايكون ايرون برو (Icone Iron Pro) — متحرك (كل الأقمار) — عربي — 2024/09/01",
-   "model": "Icone Iron Pro / HiSilicon 3798MV200",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90074.db",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90074.db",
-   "host": "ours",
-   "date": "2024/09/01",
-   "status": "ok",
-   "description": "قاعدة بيانات قنوات SQLite لجهاز ايكون ايرون برو (أندرويد، معالج HiSilicon 3798MV200). فيه 1671 قناة/خدمة على 2611 تردد و109 قمر. الحجم 299 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 306176,
-   "ext": "db",
-   "sha256": "1de1827ba7fafe90a009b93d9c35f5d094512d757769818ce3ccf891818c8a91",
-   "file": "files/2026-12-19/icone-90074.db",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90074.bin"
-  },
-  {
-   "title": "ايكون اوركا 4K — متحرك (كل الأقمار) — عربي — 2026/08/29",
-   "model": "Icone Orca 4K / Android",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90075.db",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90075.db",
-   "host": "ours",
-   "date": "2026/08/29",
-   "status": "ok",
-   "description": "قاعدة بيانات قنوات SQLite لجهاز ايكون اوركا 4K (أندرويد). فيه 5098 قناة/خدمة على 2772 تردد و109 قمر. الحجم 713 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 730112,
-   "ext": "db",
-   "sha256": "2237c2d9b09a6188801a8fb0a175e3c2d41ead06e0a342a8b759bff02d3069b7",
-   "file": "files/2026-12-19/icone-90075.db",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90075.bin"
-  },
-  {
-   "title": "ايكون اوركا 4K — متحرك (كل الأقمار) — عربي — 2026/04/13",
-   "model": "Icone Orca 4K / Android",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90076.db",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90076.db",
-   "host": "ours",
-   "date": "2026/04/13",
-   "status": "ok",
-   "description": "قاعدة بيانات قنوات SQLite لجهاز ايكون اوركا 4K (أندرويد). فيه 5011 قناة/خدمة على 2772 تردد و109 قمر. الحجم 705 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 721920,
-   "ext": "db",
-   "sha256": "4c4f6950377109518a7a704024934ff7d700ea127146a5a89bdfee0f1117bb63",
-   "file": "files/2026-12-19/icone-90076.db",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90076.bin"
-  },
-  {
    "title": "ايكون فيدا 4K — غير محدد — عربي — 2026/03/13",
    "model": "Icone Vida 4K / Amlogic S905X3",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90077.db",
@@ -281,21 +101,6 @@
    "sha256": "b6c5557fcd766157da80b06e5dc940c912bb08432192b4e67f8aaa5c2976d5d2",
    "file": "files/2026-12-19/icone-90077.db",
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90077.bin"
-  },
-  {
-   "title": "ايكون فوج ماكس mini HD — نايل سات — عربي إسلامي — 2025/11/06",
-   "model": "Icone Fog Max mini HD",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90078.bin",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90078.bin",
-   "host": "ours",
-   "date": "2025/11/06",
-   "status": "ok",
-   "description": "ملف قنوات بصيغة db15 لجهاز ايكون فوج ماكس mini HD. الحجم 128 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 130996,
-   "ext": "bin",
-   "sha256": "71cc4d1a49184c58a1b06737d2c3a8abe3bd0d4c6af7b35baefb4ad786861729",
-   "file": "files/2026-12-19/icone-90078.bin",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90078.bin"
   },
   {
    "title": "ايكون تريو (Icone Treo) — نايل سات — عربي إسلامي — 2025/04/01",
@@ -328,5 +133,5 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90085.bin"
   }
  ],
- "count": 24
+ "count": 9
 }

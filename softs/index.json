@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2026-12-23T02:37:11+00:00",
- "total": 504,
+ "generated": "2026-12-23T05:22:05+00:00",
+ "total": 223,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -28,7 +28,7 @@
    "id": "channel-files-today",
    "title": "ملفات قنوات مختارة — نايل سات",
    "type": "channel",
-   "count": 26,
+   "count": 18,
    "file": "groups/channel-files-today.json"
   },
   {
@@ -63,42 +63,42 @@
    "id": "chfiles-ali",
    "title": "ملفات قنوات — علي Ali",
    "type": "channels",
-   "count": 7,
+   "count": 3,
    "file": "groups/chfiles-ali.json"
   },
   {
    "id": "chfiles-sunplus",
    "title": "ملفات قنوات — صن بلص",
    "type": "channels",
-   "count": 193,
+   "count": 46,
    "file": "groups/chfiles-sunplus.json"
   },
   {
    "id": "chfiles-gx",
    "title": "ملفات قنوات — جي إكس GX",
    "type": "channels",
-   "count": 23,
+   "count": 13,
    "file": "groups/chfiles-gx.json"
   },
   {
    "id": "chfiles-montage",
    "title": "ملفات قنوات — مونتاج Montage",
    "type": "channels",
-   "count": 37,
+   "count": 29,
    "file": "groups/chfiles-montage.json"
   },
   {
    "id": "chfiles-other",
    "title": "ملفات قنوات — أجهزة تانية",
    "type": "channels",
-   "count": 24,
+   "count": 9,
    "file": "groups/chfiles-other.json"
   },
   {
    "id": "tv-lg",
    "title": "شاشات LG",
    "type": "channels",
-   "count": 16,
+   "count": 4,
    "file": "groups/tv-lg.json"
   },
   {
@@ -109,25 +109,11 @@
    "file": "groups/tv-samsung.json"
   },
   {
-   "id": "chmax",
-   "title": "CHMax",
-   "type": "channels",
-   "count": 4,
-   "file": "groups/chmax.json"
-  },
-  {
    "id": "starters-sunplus",
    "title": "ستارتر صن بلص",
    "type": "channels",
-   "count": 85,
+   "count": 24,
    "file": "groups/starters-sunplus.json"
-  },
-  {
-   "id": "twin",
-   "title": "توين Twin",
-   "type": "channels",
-   "count": 12,
-   "file": "groups/twin.json"
   },
   {
    "id": "softs-misc",

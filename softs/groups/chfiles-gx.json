@@ -4,30 +4,6 @@
  "type": "channels",
  "items": [
   {
-   "title": "ريسيفر فور مان 111 — نايل سات — عربي إسلامي",
-   "model": "معالج GX 6605S",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/259.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 68700,
-   "chip": "معالج GX 6605S",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر فور مان 111 (معالج GX 6605S، بورد TG42W V0.1). الأسماء عربي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 67 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر فور مان 111 — نايل سات — إنجليزي إسلامي",
-   "model": "معالج GX 6605S",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/260.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 68568,
-   "chip": "معالج GX 6605S",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر فور مان 111 (معالج GX 6605S، بورد TG42W V0.1). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 67 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "ريسيفر سيناتور S4040 V2 — نايل سات — عربي إسلامي",
    "model": "معالج GX 6605H",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/271.bin",
@@ -76,54 +52,6 @@
    "description": "ملف قنوات لـريسيفر سيناتور S4040 V2 (معالج GX 6605H، بورد SN101XC). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر motor، تاريخ الملف 2026/12/01. الحجم 125 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
-   "title": "ريسيفر سباى 11900G2 HD MINI — نايل سات — عربي إسلامي",
-   "model": "معالج GX 6605S",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/279.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج GX 6605S",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر سباى 11900G2 HD MINI (معالج GX 6605S). الأسماء عربي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر سباى 11900G2 HD MINI — نايل سات — إنجليزي إسلامي",
-   "model": "معالج GX 6605S",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/280.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج GX 6605S",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر سباى 11900G2 HD MINI (معالج GX 6605S). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر كيوماكس H2 XRD PLUS — نايل سات — عربي إسلامي",
-   "model": "معالج GX 6605S",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/299.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج GX 6605S",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر كيوماكس H2 XRD PLUS (معالج GX 6605S، بورد TG42W V0.1). الأسماء عربي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر كيوماكس H2 XRD PLUS — نايل سات — إنجليزي إسلامي",
-   "model": "معالج GX 6605S",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/300.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 4194304,
-   "chip": "معالج GX 6605S",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر كيوماكس H2 XRD PLUS (معالج GX 6605S، بورد TG42W V0.1). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 4096 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "ريسيفر سيناتور S4040 V2 — نايل سات — عربي إسلامي",
    "model": "معالج GX 6605H",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-14/gx-hd-senator-s4040-v2-205.sdx",
@@ -167,51 +95,6 @@
    "src": "github.com/Abdelrahman1144/receiver-channel-files/files/209.bin",
    "sha256": "59344ab65c16759f7be6c732cafe311d82d910cf947dd5fb8edcc36d6547a594",
    "file": "files/2026-12-14/gx-hd-senator-s4040-v2-209.sdx"
-  },
-  {
-   "title": "ريسيفر سيناتور S4040 V2 — متحرك (كل الأقمار) — إنجليزي إسلامي",
-   "model": "معالج GX 6605H",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-14/gx-hd-senator-s4040-v2-210.sdx",
-   "host": "ours",
-   "date": "2026/11/02",
-   "status": "ok",
-   "description": "ملف قنوات لـريسيفر سيناتور S4040 V2 (معالج GX 6605H، بورد SN101XC). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر متحرك (كل الأقمار)، تاريخ الملف 2026/11/02. الحجم 125 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر.",
-   "size": 127881,
-   "ext": "sdx",
-   "chip": "معالج GX 6605H",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files/files/210.bin",
-   "sha256": "0229f6c917aecfcb1b67fb21183c4d293e8106f4fe27c9fc63a7bb5192e48c8f",
-   "file": "files/2026-12-14/gx-hd-senator-s4040-v2-210.sdx"
-  },
-  {
-   "title": "ريسيفر سكوب انفينيتي G-Infinity — متحرك (كل الأقمار) — عربي — 2026/11/01",
-   "model": "سكوب انفينيتي G-Infinity / GX6607 H2",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/gx-chmax-scope-infinity-90071.sdx",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/gx-chmax-scope-infinity-90071.sdx",
-   "host": "ours",
-   "date": "2026/11/01",
-   "status": "ok",
-   "description": "ملف قنوات لريسيفر سكوب انفينيتي G-Infinity (معالج GX6607 H2، رام 2 جيجا، فلاش 128 ميجا، بيدعم خاصية Chmax) — متحرك (كل الأقمار) — لغة عربي، بتاريخ 2026/11/01. فيه 14000 قناة تلفزيونية على 67 قمر و3498 تردد. الحجم 3011 كيلوبايت. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 3083184,
-   "ext": "sdx",
-   "sha256": "5d5ad11bdf6e2b7934e32168c1faca40407448a5710523a4e207193451084a9a",
-   "file": "files/2026-12-18/gx-chmax-scope-infinity-90071.sdx",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90071.bin"
-  },
-  {
-   "title": "ريسيفر سكوب انفينيتي G-Infinity — متحرك (كل الأقمار) — إنجليزي — 2026/11/01",
-   "model": "سكوب انفينيتي G-Infinity / GX6607 H2",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/gx-chmax-scope-infinity-90072.sdx",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/gx-chmax-scope-infinity-90072.sdx",
-   "host": "ours",
-   "date": "2026/11/01",
-   "status": "ok",
-   "description": "ملف قنوات لريسيفر سكوب انفينيتي G-Infinity (معالج GX6607 H2، رام 2 جيجا، فلاش 128 ميجا، بيدعم خاصية Chmax) — متحرك (كل الأقمار) — لغة إنجليزي، بتاريخ 2026/11/01. فيه 13993 قناة تلفزيونية على 67 قمر و3498 تردد. الحجم 2996 كيلوبايت. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 3068340,
-   "ext": "sdx",
-   "sha256": "f3f2b300619d27c242a04b87d0d747bc44d0c461f0ee27416cd1920ac9999d6a",
-   "file": "files/2026-12-18/gx-chmax-scope-infinity-90072.sdx",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90072.bin"
   },
   {
    "title": "سات برو — هوتبيرد (13° شرقًا) — SDX",
@@ -296,21 +179,7 @@
    "ext": "sdx",
    "sha256": "83d714fe9a912fd55b8f904697188bd86421cf9a15f4484f9cb69d0c5d576b3c",
    "src": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_52_5e.sdx"
-  },
-  {
-   "title": "سات برو — نايل سات (7° غربًا) — SDX",
-   "model": "نايل سات / SDX",
-   "link": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_7w.sdx",
-   "dl": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_7w.sdx",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات جاهز لقمر نايل سات (7° غربًا) بصيغة SDX — 1018 قناة. الحجم 249 كيلوبايت. المصدر: مستودع bouslashabab-ui/sat-pro بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 254704,
-   "ext": "sdx",
-   "sha256": "8f62e4f49156f3d4bc70612eb1c0203da492b20f671664edf42c69ad92d1b945",
-   "src": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_7w.sdx"
   }
  ],
- "count": 23
+ "count": 13
 }

@@ -28,42 +28,6 @@
    "description": "ملف قنوات لـريسيفر فيجا V-222 الأحمر (معالج Ali 3329، بورد M3329_HM11A_V1.0_110309). الأسماء عربي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/11/15. الحجم 128 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
   },
   {
-   "title": "ريسيفر فيجا V-222 الأحمر — نايل سات — إنجليزي إسلامي",
-   "model": "معالج Ali 3329",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/193.bin",
-   "host": "github-raw",
-   "date": "2026/11/15",
-   "status": "ok",
-   "size": 131072,
-   "chip": "معالج Ali 3329",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر فيجا V-222 الأحمر (معالج Ali 3329، بورد M3329_HM11A_V1.0_110309). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/11/15. الحجم 128 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر فيجا V-222 الأحمر — نايل سات — عربي إسلامي",
-   "model": "معالج Ali 3329",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/195.bin",
-   "host": "github-raw",
-   "date": "2026/11/15",
-   "status": "ok",
-   "size": 131072,
-   "chip": "معالج Ali 3329",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر فيجا V-222 الأحمر (معالج Ali 3329، بورد M3329_HM11A_V1.0_110309). الأسماء عربي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/11/15. الحجم 128 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "ريسيفر فيجا V-222 الأحمر — نايل سات — إنجليزي إسلامي",
-   "model": "معالج Ali 3329",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/197.bin",
-   "host": "github-raw",
-   "date": "2026/11/15",
-   "status": "ok",
-   "size": 131072,
-   "chip": "معالج Ali 3329",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر فيجا V-222 الأحمر (معالج Ali 3329، بورد M3329_HM11A_V1.0_110309). الأسماء إنجليزي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/11/15. الحجم 128 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
    "title": "ريسيفر فيجا V-222 الأحمر — نايل سات — عربي إسلامي",
    "model": "معالج Ali 3329",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/199.bin",
@@ -74,22 +38,7 @@
    "chip": "معالج Ali 3329",
    "src": "github.com/Abdelrahman1144/receiver-channel-files",
    "description": "ملف قنوات لـريسيفر فيجا V-222 الأحمر (معالج Ali 3329، بورد M3329_HM11A_V1.0_110309). الأسماء عربي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/11/15. الحجم 128 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر."
-  },
-  {
-   "title": "فوريفر Chmax — Ali 2661/2662 — متحرك (كل الأقمار) — إنجليزي — 2026/12/03",
-   "model": "Ali 2661 / chmax",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/ali-chmax-90070.chl",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/ali-chmax-90070.chl",
-   "host": "ours",
-   "date": "2026/12/03",
-   "status": "ok",
-   "description": "JSON بصيغة Chmax: أول كائن Type=index فيه 5172 قناة تلفزيونية و334 راديو على 49 قمر و842 تردد، و8 مجموعات مفضلة. الحجم 2036 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 2084619,
-   "ext": "chl",
-   "sha256": "e1b45587b669c17ded59d40fde54c889b5a90362903fa70f48b5216ce5b96411",
-   "file": "files/2026-12-19/ali-chmax-90070.chl",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90070.bin"
   }
  ],
- "count": 7
+ "count": 3
 }
