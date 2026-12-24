@@ -1,20 +1,20 @@
 {
  "version": 2,
  "generated": "2026-12-23T05:22:05+00:00",
- "total": 217,
+ "total": 215,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
    "title": "شبكات هوائية — 8 ميجا",
    "type": "soft",
-   "count": 6,
+   "count": 5,
    "file": "groups/smartcard-8m-wifi-internal.json"
   },
   {
    "id": "smartcard-wifi-internal",
    "title": "شبكات هوائية — داخلي",
    "type": "soft",
-   "count": 3,
+   "count": 2,
    "file": "groups/smartcard-wifi-internal.json"
   },
   {

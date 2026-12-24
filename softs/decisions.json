@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "kind": "duplicate-removed",
+  "group": "smartcard-8m-wifi-internal",
+  "title": "سوفت 1506HV — ملف التحويل",
+  "sha256": "bf87910d93eb655f46dc1ca35db4d7e2b11917395fead9be5429959b6f230b79",
+  "file": "files/network/net-07-HYPER_X6_PRO_Internal_1506TV_512_4M.bin",
+  "reason": "same sha256/size/file as the kept item \"سوفت 1506TV — ملف التحويل\"; the file name and content are 1506TV 512/4M, so the 1506HV label was wrong and the extra-group copy was a pure duplicate"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "duplicate-removed",
+  "group": "smartcard-wifi-internal",
+  "title": "ملف إضافي — HYPER X6 PRO (1506TV 512/4M)",
+  "sha256": "bf87910d93eb655f46dc1ca35db4d7e2b11917395fead9be5429959b6f230b79",
+  "file": "files/network/net-07-HYPER_X6_PRO_Internal_1506TV_512_4M.bin",
+  "reason": "same sha256/size/file as the kept item \"سوفت 1506TV — ملف التحويل\"; the file name and content are 1506TV 512/4M, so the 1506HV label was wrong and the extra-group copy was a pure duplicate"
+ }
+]

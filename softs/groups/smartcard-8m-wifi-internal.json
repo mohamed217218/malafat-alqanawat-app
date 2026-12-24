@@ -34,21 +34,6 @@
    "src": "https://www.mediafire.com/file/yt65km23rqch6l7/2%255.bin/file"
   },
   {
-   "title": "سوفت 1506HV — ملف التحويل",
-   "model": "1506HV / 1506",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/network/net-07-HYPER_X6_PRO_Internal_1506TV_512_4M.bin",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/network/net-07-HYPER_X6_PRO_Internal_1506TV_512_4M.bin",
-   "host": "ours",
-   "date": null,
-   "status": "ok",
-   "description": "سوفت شبكة هوائية داخلية 8 ميجا لجهاز 1506HV / 1506. الحجم 3732 كيلوبايت. يُركَّب على الرسيفر عبر الفلاشة أو اللودر — ملف مباشر محفوظ عندنا، بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 3821568,
-   "ext": "bin",
-   "sha256": "bf87910d93eb655f46dc1ca35db4d7e2b11917395fead9be5429959b6f230b79",
-   "file": "files/network/net-07-HYPER_X6_PRO_Internal_1506TV_512_4M.bin",
-   "src": "https://www.mediafire.com/file/k89pw9tx8min7q2/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file"
-  },
-  {
    "title": "سوفت 1506TV — تمهيدي أول",
    "model": "1506TV / 1506",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/network/net-12-1.bin",
@@ -94,5 +79,5 @@
    "src": "https://www.mediafire.com/file/f72au297aulhpmt/HYPER_X6_PRO_Internal_1506TV_512_4M.bin/file"
   }
  ],
- "count": 6
+ "count": 5
 }
