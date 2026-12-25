@@ -84,20 +84,6 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DOC-20260930-WA0001.bin.zip"
   },
   {
-   "title": "db (1518805) — صن بلص db15",
-   "model": "Sunplus db15 / daqi",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/db%20%281518805%29.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/db%20%281518805%29.bin",
-   "host": "github-raw",
-   "date": "2026-10-11",
-   "status": "ok",
-   "description": "ملف قنوات صن بلص (db15) — db (1518805). فيه 1133 اسم قناة. الحجم 111 كيلوبايت. تاريخ الرفع في المصدر 2026-10-11. المصدر: مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 113380,
-   "ext": "bin",
-   "sha256": "da895b93d8f68a6c78ff25bdb06392f0a330cb013bdfc573983d416087b418bd",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/db%20%281518805%29.bin"
-  },
-  {
    "title": "إســـلامى نايل سات DKعربـــــــــــــى (1526008) — صن بلص db15",
    "model": "Sunplus db15 / daqi",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AA%20DK%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%281526008%29.bin",
@@ -292,62 +278,6 @@
    "ext": "bin",
    "sha256": "811da15a6de1e8b65bc245d3c1f18dea833e238c17884fd791c8618748a84549",
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/HSP_V2.bin"
-  },
-  {
-   "title": "db (1519674) — صن بلص db15",
-   "model": "Sunplus db15 / other",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281519674%29.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281519674%29.bin",
-   "host": "github-raw",
-   "date": "2026-10-17",
-   "status": "ok",
-   "description": "ملف قنوات صن بلص (db15) — db (1519674). فيه 1502 اسم قناة. الحجم 146 كيلوبايت. تاريخ الرفع في المصدر 2026-10-17. المصدر: مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 149404,
-   "ext": "bin",
-   "sha256": "8b9f65df01f5472af22a92027af3c05950a37abdf0c30c7d549ebaba050d7dc6",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281519674%29.bin"
-  },
-  {
-   "title": "db (1522455) — صن بلص db15",
-   "model": "Sunplus db15 / other",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281522455%29.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281522455%29.bin",
-   "host": "github-raw",
-   "date": "2026-11-04",
-   "status": "ok",
-   "description": "ملف قنوات صن بلص (db15) — db (1522455). فيه 1441 اسم قناة. الحجم 142 كيلوبايت. تاريخ الرفع في المصدر 2026-11-04. المصدر: مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 145448,
-   "ext": "bin",
-   "sha256": "97d84eb6071b00836a91e17d2045d94fd6e8ab1d6ea5469da2fa7c9285d04481",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281522455%29.bin"
-  },
-  {
-   "title": "db (1524661) — صن بلص db15",
-   "model": "Sunplus db15 / other",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281524661%29.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281524661%29.bin",
-   "host": "github-raw",
-   "date": "2026-11-20",
-   "status": "ok",
-   "description": "ملف قنوات صن بلص (db15) — db (1524661). فيه 1444 اسم قناة. الحجم 142 كيلوبايت. تاريخ الرفع في المصدر 2026-11-20. المصدر: مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 145448,
-   "ext": "bin",
-   "sha256": "ef6c8776c3ab4ef5058ade14285609275baf17a7f11a8239b7210dc8abcad3cd",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281524661%29.bin"
-  },
-  {
-   "title": "db (1524734) — صن بلص db15",
-   "model": "Sunplus db15 / other",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281524734%29.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281524734%29.bin",
-   "host": "github-raw",
-   "date": "2026-11-20",
-   "status": "ok",
-   "description": "ملف قنوات صن بلص (db15) — db (1524734). فيه 42 اسم قناة. الحجم 3 كيلوبايت. تاريخ الرفع في المصدر 2026-11-20. المصدر: مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 2788,
-   "ext": "bin",
-   "sha256": "35dd9d3d93d70aaeb52218986d2be579193ddedea38a43b22d284626c3a40675",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281524734%29.bin"
   },
   {
    "title": "db (1526221) — صن بلص db15",
@@ -630,5 +560,5 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7.bin"
   }
  ],
- "count": 45
+ "count": 40
 }
