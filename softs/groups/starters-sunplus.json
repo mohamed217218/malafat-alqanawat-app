@@ -755,7 +755,71 @@
    "description": "ملف قنوات صن بلص db15 (تركيب B36/92) — 944 قناة تلفزيون + 246 راديو، الأقمار: نايل سات, Turksat 42E, Thor5,6/Intel10-02. اتشالت منه 15 قناة مسيحية والترتيب والباقي زي الأصل، واتنضفت كمان أسماء الخدمة القديمة اللي كانت فاضلة في بايتات الملف — ومفحوص إن مفيش أي أثر لقناة مسيحية. الحجم 159 كيلوبايت. المصدر: channel-editor (starters) — نسخة منضّفة مستضافة عندنا.",
    "sha256": "48fb573054625e886164411b3eb3cd733f23aec3def0f17976aa0d88c77ce224",
    "file": "files/2026-12-27/sunplus-starters-shoman-daky-en-islamic-clean.bin"
+  },
+  {
+   "title": "صن بلص — نايل سات — 1190 قناة (منضّف)",
+   "model": "صن بلص db15",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v1_en_islamic.bin",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-27/sunplus-starters-hsp-v1-en-islamic-clean.bin",
+   "host": "ours",
+   "date": "2026-12-27",
+   "status": "ok",
+   "size": 152488,
+   "ext": "bin",
+   "chip": "صن بلص db15",
+   "src": "channel-editor (starters)",
+   "description": "ملف قنوات صن بلص db15 (تركيب HybridA36) — 944 قناة تلفزيون + 246 راديو، الأقمار: نايل سات, Turksat 42E, Thor5,6/Intel10-02. اتشالت منه 12 قناة مسيحية والترتيب والباقي زي الأصل، واتنضفت أسماء الخدمة القديمة الفاضلة في البايتات — ومفحوص إن مفيش أي أثر لقناة مسيحية. الحجم 149 كيلوبايت. المصدر: channel-editor (starters) — نسخة منضّفة مستضافة عندنا.",
+   "sha256": "e63f5ba7b3aee9a853bef824f8d9b53e7e9ce7689d0cb256918c69d4c1616079",
+   "file": "files/2026-12-27/sunplus-starters-hsp-v1-en-islamic-clean.bin"
+  },
+  {
+   "title": "صن بلص — Nilesat 7.0W — 3849 قناة (منضّف)",
+   "model": "صن بلص db15",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/mf_034.bin",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-27/sunplus-starters-mf-034-clean.bin",
+   "host": "ours",
+   "date": "2026-12-27",
+   "status": "ok",
+   "size": 363960,
+   "ext": "bin",
+   "chip": "صن بلص db15",
+   "src": "channel-editor (starters)",
+   "description": "ملف قنوات صن بلص db15 (تركيب HybridA36) — 3585 قناة تلفزيون + 264 راديو، الأقمار: Nilesat 7.0W, Arabsat 30.5E, Thor 0.8W. اتشالت منه 39 قناة مسيحية والترتيب والباقي زي الأصل، واتنضفت أسماء الخدمة القديمة الفاضلة في البايتات — ومفحوص إن مفيش أي أثر لقناة مسيحية. الحجم 355 كيلوبايت. المصدر: channel-editor (starters) — نسخة منضّفة مستضافة عندنا.",
+   "sha256": "8b3c4d534d4d9b2cf0981b1d3066b12b8841a65ff14656e96c8a164d06408340",
+   "file": "files/2026-12-27/sunplus-starters-mf-034-clean.bin"
+  },
+  {
+   "title": "صن بلص — نايل سات7 — 3880 قناة (منضّف)",
+   "model": "صن بلص db15",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/mf_038.bin",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-27/sunplus-starters-mf-038-clean.bin",
+   "host": "ours",
+   "date": "2026-12-27",
+   "status": "ok",
+   "size": 366692,
+   "ext": "bin",
+   "chip": "صن بلص db15",
+   "src": "channel-editor (starters)",
+   "description": "ملف قنوات صن بلص db15 (تركيب HybridA36) — 3608 قناة تلفزيون + 272 راديو، الأقمار: نايل سات7, عرب سات30, ثور0.8. اتشالت منه 37 قناة مسيحية والترتيب والباقي زي الأصل، واتنضفت أسماء الخدمة القديمة الفاضلة في البايتات — ومفحوص إن مفيش أي أثر لقناة مسيحية. الحجم 358 كيلوبايت. المصدر: channel-editor (starters) — نسخة منضّفة مستضافة عندنا.",
+   "sha256": "190028633a7ab4d5ad17a8f50ec883f29655d7fc153d8c4a04a8f9e1311d32c8",
+   "file": "files/2026-12-27/sunplus-starters-mf-038-clean.bin"
+  },
+  {
+   "title": "صن بلص — نايل سات — 1190 قناة (منضّف)",
+   "model": "صن بلص db15",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v1_en_islamic.bin",
+   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-27/sunplus-starters-shoman-hsp-v1-en-islamic-clean.bin",
+   "host": "ours",
+   "date": "2026-12-27",
+   "status": "ok",
+   "size": 152488,
+   "ext": "bin",
+   "chip": "صن بلص db15",
+   "src": "channel-editor (starters)",
+   "description": "ملف قنوات صن بلص db15 (تركيب HybridA36) — 944 قناة تلفزيون + 246 راديو، الأقمار: نايل سات, Turksat 42E, Thor5,6/Intel10-02. اتشالت منه 12 قناة مسيحية والترتيب والباقي زي الأصل، واتنضفت أسماء الخدمة القديمة الفاضلة في البايتات — ومفحوص إن مفيش أي أثر لقناة مسيحية. الحجم 149 كيلوبايت. المصدر: channel-editor (starters) — نسخة منضّفة مستضافة عندنا.",
+   "sha256": "e46d3bdb9968137e7af59666b68fcef90617374e9d5448a3c16024fecfd07311",
+   "file": "files/2026-12-27/sunplus-starters-shoman-hsp-v1-en-islamic-clean.bin"
   }
  ],
- "count": 50
+ "count": 54
 }
