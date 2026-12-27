@@ -21,15 +21,19 @@ AR = ['مسيح', 'يسوع', 'كنيسة', 'كنائس', 'انجيل', 'مار�
       'الراعي الصالح', 'بشارة', 'كرازة', 'سي تي في', 'سي تي ڤي', 'سات 7', 'سات7', 'سات-7',
       'نور القداس', 'الابرشية', 'الاكليريكية', 'الخدمة الكنسية', 'صليب']
 AR_WORD = ['القمص', 'ابونا', 'ميرا']
-EN = (r'\b(?:jesus|bible|bible\w*|gospel\w*|coptic\w*|church\w*|aghapy|agape|sat[\s-]?7\w*|tbn|ewtn|'
-      r'daystar\w*|3abn|hillsong\w*|holy land|al[\s-]?karma\w*|grace tv|grace city|ctv|ctvb|god|'
+# Word-bounded English names. Bare words are safe here because \b stops "ICTV"/"CCTV" (ctv),
+# "Vizion" (zion) and the EXCLUDE list drops every "Holy Quran" variant. "christmas" is NOT
+# a keyword: it hits ordinary cinema channels (Sky Cinema Christmas HD, NovachristmasHD).
+EN = (r'\b(?:jesus|bible\w*|gospel\w*|coptic\w*|church\w*|aghapy|agape|sat[\s-]?7\w*|tbn|ewtn|'
+      r'daystar\w*|3abn|hillsong\w*|holy land|al[\s-]?karma\w*|malakoot|grace tv|grace city|ctv|ctvb|god|'
       r'gods? (?:tv|channel|with us)|salvation|saviour|savior|faith|faithful|miracle|emmanuel|'
       r'immanuel|loveworld|love world|revelation tv|inspiration tv|praise\w*|worship\w*|blessed|'
       r'zion|shalom|rhema|evangel\w*|apostle|prophet\w*|bishop|pastor|ministr\w*|tabernacle|'
       r'crusade|disciples?|angel tv|alfa omega|holy (?!quran)\w*|saint|ark of god|kingdom tv|'
-      r'spirit tv|trinity)\b')
-FREE = ['christ', 'christian', 'christmas', 'jesus', 'nativity', 'gospel', 'coptic', 'evangel',
-        'cristo', 'iglesia', 'kirche']
+      r'spirit tv|kingdom|trinity)\b')
+# Substring terms only: 'christ'/'christian' live in EN with \b so "Christmas" (a cinema
+# channel) does not match them.
+FREE = ['jesus', 'nativity', 'gospel', 'coptic', 'evangel', 'cristo', 'iglesia', 'kirche']
 EXCLUDE = ['quran', 'قران', 'قرآن', 'islam', 'اسلام', 'islamic', 'اسلامي']
 
 
