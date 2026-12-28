@@ -101,34 +101,6 @@
    "file": "files/2026-12-14/gx-hd-senator-s4040-v2-209.sdx"
   },
   {
-   "title": "سات برو — هوتبيرد (13° شرقًا) — SDX",
-   "model": "هوتبيرد / SDX",
-   "link": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_13e.sdx",
-   "dl": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_13e.sdx",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات جاهز لقمر هوتبيرد (13° شرقًا) بصيغة SDX — 914 قناة. الحجم 156 كيلوبايت. المصدر: مستودع bouslashabab-ui/sat-pro بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 159863,
-   "ext": "sdx",
-   "sha256": "1475fe394d4668d1358648c482dd92a942c4bda34fb5a48a797ae745282754e5",
-   "src": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_13e.sdx"
-  },
-  {
-   "title": "سات برو — أسترا (19.2° شرقًا) — SDX",
-   "model": "أسترا / SDX",
-   "link": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_19_2e.sdx",
-   "dl": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_19_2e.sdx",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات جاهز لقمر أسترا (19.2° شرقًا) بصيغة SDX — 718 قناة. الحجم 139 كيلوبايت. المصدر: مستودع bouslashabab-ui/sat-pro بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 142531,
-   "ext": "sdx",
-   "sha256": "61134ac1f1167da64867c53f3281e530b2eba1b0e517a8e5ae318e7b92e167f2",
-   "src": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_19_2e.sdx"
-  },
-  {
    "title": "سات برو — سهيل سات (25.5° شرقًا) — SDX",
    "model": "سهيل سات / SDX",
    "link": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_25_5e.sdx",
@@ -141,34 +113,6 @@
    "ext": "sdx",
    "sha256": "5705dcc929c38449c4f977bb7ebafaa54189b304fd1f4b8ff26fbf7f71ee5e69",
    "src": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_25_5e.sdx"
-  },
-  {
-   "title": "سات برو — بدر / عرب سات (26° شرقًا) — SDX",
-   "model": "بدر / عرب سات / SDX",
-   "link": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_26e.sdx",
-   "dl": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_26e.sdx",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات جاهز لقمر بدر / عرب سات (26° شرقًا) بصيغة SDX — 467 قناة. الحجم 205 كيلوبايت. المصدر: مستودع bouslashabab-ui/sat-pro بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 210394,
-   "ext": "sdx",
-   "sha256": "0aaf1625dc4dd3f4071dca4228b6650e38edf19823b7e3f91a6a4ab59bcb6308",
-   "src": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_26e.sdx"
-  },
-  {
-   "title": "سات برو — ترك سات (42° شرقًا) — SDX",
-   "model": "ترك سات / SDX",
-   "link": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_42e.sdx",
-   "dl": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_42e.sdx",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات جاهز لقمر ترك سات (42° شرقًا) بصيغة SDX — 325 قناة. الحجم 145 كيلوبايت. المصدر: مستودع bouslashabab-ui/sat-pro بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 148326,
-   "ext": "sdx",
-   "sha256": "ca9a46406bae4d957ab4da2bd3d3d8e1c03609157624b2fe8cc56d374d8ad68b",
-   "src": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_42e.sdx"
   },
   {
    "title": "سات برو — ياه سات (52.5° شرقًا) — SDX",
@@ -185,5 +129,5 @@
    "src": "https://raw.githubusercontent.com/bouslashabab-ui/sat-pro/main/dl/sat_pro_52_5e.sdx"
   }
  ],
- "count": 13
+ "count": 9
 }

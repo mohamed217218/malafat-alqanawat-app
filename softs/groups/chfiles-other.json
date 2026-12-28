@@ -108,21 +108,6 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90077.bin"
   },
   {
-   "title": "ايكون تريو (Icone Treo) — نايل سات — عربي إسلامي — 2025/04/01",
-   "model": "Icone Treo / SDX JSON",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90080.sdx",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90080.sdx",
-   "host": "ours",
-   "date": "2025/04/01",
-   "status": "ok",
-   "description": "ملف قنوات بصيغة SDX (JSON) لجهاز ايكون تريو، فيه بيانات الأقمار والترددات والقنوات. الحجم 3340 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 3420671,
-   "ext": "sdx",
-   "sha256": "c099ee0e7b944cd3447995861a00e3cd37f127ae2686df531986df89d02509d3",
-   "file": "files/2026-12-19/icone-90080.sdx",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90080.bin"
-  },
-  {
    "title": "ملفات قنوات عامة لكل أجهزة الايكون — متحرك (كل الأقمار) — عربي — 2025/02/21",
    "model": "Icone / عام",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90085.db",
@@ -138,5 +123,5 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90085.bin"
   }
  ],
- "count": 9
+ "count": 8
 }

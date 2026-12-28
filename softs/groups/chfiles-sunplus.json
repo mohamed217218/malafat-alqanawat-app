@@ -30,19 +30,6 @@
    "sha256": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9"
   },
   {
-   "title": "ريسيفر دانسات GENERAL DAN GD44R — نايل سات — عربي إسلامي",
-   "model": "معالج Sunplus 1506F",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/303.bin",
-   "host": "github-raw",
-   "date": "2026/12/01",
-   "status": "ok",
-   "size": 89404,
-   "chip": "معالج Sunplus 1506F",
-   "src": "github.com/Abdelrahman1144/receiver-channel-files",
-   "description": "ملف قنوات لـريسيفر دانسات GENERAL DAN GD44R (معالج Sunplus 1506F، بورد 1506F-MINI-V2.1-2018-09-18). الأسماء عربي، القنوات الدينية إسلامي، القمر نايل سات، تاريخ الملف 2026/12/01. الحجم 87 كيلوبايت — يُنقل للفلاشة ويُحمَّل على الرسيفر.",
-   "sha256": "a6e1f798768b6499e34626e7379db4d2edeac29fce2159cc0b780a5dac8f6803"
-  },
-  {
    "title": "ريسيفر استرا 9900U HD MINI — نايل سات — عربي إسلامي (منضّف)",
    "model": "معالج Sunplus 1506HV",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/307.bin",
@@ -326,34 +313,6 @@
    "ext": "zip",
    "sha256": "05cfde13aa167195effb9a40504c942f56a448f6d05aa603264877191050dc68",
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/userdb.zip"
-  },
-  {
-   "title": "اسلامى نايل — صن بلص db15",
-   "model": "Sunplus db15 / other",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84.bin",
-   "host": "github-raw",
-   "date": "2026-03-10",
-   "status": "ok",
-   "description": "ملف قنوات صن بلص (db15) — اسلامى نايل. فيه 949 اسم قناة. الحجم 90 كيلوبايت. تاريخ الرفع في المصدر 2026-03-10. المصدر: مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 92672,
-   "ext": "bin",
-   "sha256": "8dfd9cea22cd2266e0d8557b8d9245cb6b86ac8176ea1c379eec1b8894b02d9f",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84.bin"
-  },
-  {
-   "title": "باور ستار المنيو الازرق اسلامي — صن بلص db15",
-   "model": "Sunplus db15 / other",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A8%D8%A7%D9%88%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D8%A7%D8%B2%D8%B1%D9%82%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A8%D8%A7%D9%88%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D8%A7%D8%B2%D8%B1%D9%82%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A.bin",
-   "host": "github-raw",
-   "date": "2026-12-01",
-   "status": "ok",
-   "description": "ملف قنوات صن بلص (db15) — باور ستار المنيو الازرق اسلامي. فيه 945 اسم قناة. الحجم 87 كيلوبايت. تاريخ الرفع في المصدر 2026-12-01. المصدر: مستودع Abdelrahman1144/sunplus-channel-files بدون تعديل. بيتحمّل مباشرة من رابط المصدر.",
-   "size": 89404,
-   "ext": "bin",
-   "sha256": "a6e1f798768b6499e34626e7379db4d2edeac29fce2159cc0b780a5dac8f6803",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A8%D8%A7%D9%88%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D8%A7%D8%B2%D8%B1%D9%82%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A.bin"
   },
   {
    "title": "عربــــــــى نايل سات (LED1_64 )إسلامــى — صن بلص db15",
@@ -1725,5 +1684,5 @@
    "file": "files/2026-12-27/sunplus-rcf-298-clean.bin"
   }
  ],
- "count": 112
+ "count": 109
 }

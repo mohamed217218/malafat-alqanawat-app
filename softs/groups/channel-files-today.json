@@ -109,21 +109,6 @@
    "sha256": "c12a5665263f22115a0ab9c3fd484830fc242d032da98f1d352c34b1766293fc"
   },
   {
-   "title": "ملف قنوات NEWMAX NM-774 MINI HD الأسود",
-   "model": "NEWMAX NM-774 MINI HD الأسود",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/other-hd-17-newmax-nm-774.dbm",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/other-hd-17-newmax-nm-774.dbm",
-   "file": "files/2026-12-13/other-hd-17-newmax-nm-774.dbm",
-   "size": 785260,
-   "ext": "dbm",
-   "description": "ملف قنوات نايل سات جاهز لجهاز NEWMAX NM-774 MINI HD الأسود. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 767 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": "",
-   "sha256": "7ce99b0d7c16d4e99374a58c204cde37f05465de51bb1d40fa5b25370583c9a1"
-  },
-  {
    "title": "ملف قنوات ترومان 333 و 666 و 777 و 888 و 999 معالج C SD",
    "model": "ترومان 333 و 666 و 777 و 888 و 999 معالج C SD",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/ali-sd-18-333-666.udf",
@@ -244,5 +229,5 @@
    "sha256": "55252a8a23662a1656a641a563d0545360d1063bfe0bfb8897e3cfc43c811fa1"
   }
  ],
- "count": 16
+ "count": 15
 }
