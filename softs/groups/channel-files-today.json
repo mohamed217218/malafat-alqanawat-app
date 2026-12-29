@@ -34,21 +34,6 @@
    "sha256": "b472fbf9fe5f825af23d9f62bf63bd27188628a2705b58ac82367944a7d158d8"
   },
   {
-   "title": "ملف قنوات كيوماكس H2 XRD",
-   "model": "كيوماكس H2 XRD",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/gx-hd-09-h2-xrd.bin",
-   "host": "ours",
-   "date": "2026-12-13",
-   "status": "ok",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/gx-hd-09-h2-xrd.bin",
-   "file": "files/2026-12-13/gx-hd-09-h2-xrd.bin",
-   "size": 72448,
-   "ext": "bin",
-   "description": "ملف قنوات نايل سات جاهز لجهاز كيوماكس H2 XRD. الأسماء عربية والترتيب جاهز للتركيب، تاريخ الملف 2026-12-13، الحجم 71 كيلوبايت. يتحمّل من داخل البرنامج مباشرة بدون أي رابط خارجي.",
-   "chip": "",
-   "sha256": "0dae48b9f3b12bad84f84878b2c89bcb7005c6a9c3096ff8cb013cfafa0c1254"
-  },
-  {
    "title": "ملف قنوات استرا القديم",
    "model": "استرا القديم",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-13/other-sd-11-file.bin",
@@ -229,5 +214,5 @@
    "sha256": "55252a8a23662a1656a641a563d0545360d1063bfe0bfb8897e3cfc43c811fa1"
   }
  ],
- "count": 15
+ "count": 14
 }

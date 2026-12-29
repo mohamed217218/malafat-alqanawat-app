@@ -30,7 +30,7 @@ EN = (r'\b(?:jesus|bible\w*|gospel\w*|coptic\w*|church\w*|aghapy|agape|sat[\s-]?
       r'immanuel|loveworld|love world|revelation tv|inspiration tv|praise\w*|worship\w*|blessed|'
       r'zion|shalom|rhema|evangel\w*|apostle|prophet\w*|bishop|pastor|ministr\w*|tabernacle|'
       r'crusade|disciples?|angel tv|alfa omega|holy (?!quran)\w*|saint|ark of god|kingdom tv|'
-      r'spirit tv|kingdom|trinity)\b')
+      r'spirit tv|kingdom|trinity|holygod)\b')
 # Substring terms only: 'christ'/'christian' live in EN with \b so "Christmas" (a cinema
 # channel) does not match them.
 FREE = ['jesus', 'nativity', 'gospel', 'coptic', 'evangel', 'cristo', 'iglesia', 'kirche']

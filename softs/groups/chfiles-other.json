@@ -63,36 +63,6 @@
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/342.bin"
   },
   {
-   "title": "ريسيفر فانيلا HSP V2 — متحرك (كل الأقمار) — عربي إسلامي — 2026/12/03",
-   "model": "فانيلا HSP V2 / motor",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-345.bin",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-345.bin",
-   "host": "ours",
-   "date": "2026/12/03",
-   "status": "ok",
-   "description": "ملف قنوات لريسيفر فانيلا HSP V2 (معالج فانيلا HSP) — متحرك (كل الأقمار) — لغة عربي، ديانة إسلامي، بتاريخ 2026/12/03. الحجم 149 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 153080,
-   "ext": "bin",
-   "sha256": "9060ea8b97d14622bdbc803ce525dcff0a242054748dba0ab39389185e4dddc8",
-   "file": "files/2026-12-18/vanilla-hsp-345.bin",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/345.bin"
-  },
-  {
-   "title": "ريسيفر فانيلا HSP V2 — متحرك (كل الأقمار) — إنجليزي إسلامي — 2026/12/03",
-   "model": "فانيلا HSP V2 / motor",
-   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-346.bin",
-   "dl": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-18/vanilla-hsp-346.bin",
-   "host": "ours",
-   "date": "2026/12/03",
-   "status": "ok",
-   "description": "ملف قنوات لريسيفر فانيلا HSP V2 (معالج فانيلا HSP) — متحرك (كل الأقمار) — لغة إنجليزي، ديانة إسلامي، بتاريخ 2026/12/03. الحجم 152 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. المصدر: مستودع Abdelrahman1144/receiver-channel-files بدون تعديل، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
-   "size": 155252,
-   "ext": "bin",
-   "sha256": "d74f5ff442a4736b5268cad7dedf7b06335fb5ffbc31354ed1fe71cd94fa54da",
-   "file": "files/2026-12-18/vanilla-hsp-346.bin",
-   "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/346.bin"
-  },
-  {
    "title": "ايكون فيدا 4K — غير محدد — عربي — 2026/03/13",
    "model": "Icone Vida 4K / Amlogic S905X3",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-19/icone-90077.db",
@@ -115,13 +85,13 @@
    "host": "ours",
    "date": "2025/02/21",
    "status": "ok",
-   "description": "قاعدة بيانات قنوات SQLite عامة تنفع لكل أجهزة الايكون. فيه 9249 قناة/خدمة (9245 تلفزيون + 4 راديو) على 2894 تردد و109 قمر. الحجم 1173 كيلوبايت. بيتثبّت على الجهاز عن طريق الفلاشة أو اللودر. من غير أي قناة مسيحية. المصدر: مستودع Abdelrahman1144/receiver-channel-files، ومحفوظ عندنا كملف مباشر بيتحمّل من داخل البرنامج بدون صفحة وسيطة.",
+   "description": "قاعدة بيانات قنوات SQLite عامة تنفع لكل أجهزة الايكون. اتشالت منه قناتين مسيحيتين (HOLYGOD TV و AL MALAKOOT) والملف اتنضف واتفحص إن مفيش أي أثر. الحجم 1173 كيلوبايت.",
    "size": 1201152,
    "ext": "db",
-   "sha256": "01d1a81a48ff486045d61bc286ecddfa37bbe685ed145edee3e1e618d9e3c3ea",
+   "sha256": "9a41b029c763b50adf138a28b387dc81b4b32514d436f7a4bb91df089016a853",
    "file": "files/2026-12-19/icone-90085.db",
    "src": "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/files/90085.bin"
   }
  ],
- "count": 8
+ "count": 6
 }

@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2026-12-28T02:07:59+00:00",
- "total": 303,
+ "generated": "2026-12-29T02:31:24+00:00",
+ "total": 297,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -28,7 +28,7 @@
    "id": "channel-files-today",
    "title": "ملفات قنوات مختارة — نايل سات",
    "type": "channel",
-   "count": 15,
+   "count": 14,
    "file": "groups/channel-files-today.json"
   },
   {
@@ -91,7 +91,7 @@
    "id": "chfiles-other",
    "title": "ملفات قنوات — أجهزة تانية",
    "type": "channels",
-   "count": 8,
+   "count": 6,
    "file": "groups/chfiles-other.json"
   },
   {
@@ -112,7 +112,7 @@
    "id": "starters-sunplus",
    "title": "ستارتر صن بلص",
    "type": "channels",
-   "count": 54,
+   "count": 51,
    "file": "groups/starters-sunplus.json"
   },
   {

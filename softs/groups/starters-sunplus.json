@@ -35,20 +35,6 @@
    "file": "files/2026-12-28/clean-hsp-v1-ar-islamic-bin.bin"
   },
   {
-   "title": "HSP V2 — عربي إسلامي",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v2_ar_islamic.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/hsp_v2_ar_islamic.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — hsp_v2_ar_islamic.bin. الحجم 136 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 139704,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/hsp_v2_ar_islamic.bin",
-   "sha256": "0b3e80b8acddf4969d7d49f1f58ad78f1fd232f0d7c11006aa99f60f962b601b"
-  },
-  {
    "title": "LM GO — إسلامي (منضّف)",
    "model": "Sunplus db15",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/lm_go_new_islamic.bin",
@@ -277,20 +263,6 @@
    "file": "files/2026-12-28/clean-user-dk-v2-102956-bin.bin"
   },
   {
-   "title": "PUB V2",
-   "model": "Sunplus db15",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/user_pub_v2.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/user_pub_v2.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) — user_pub_v2.bin. الحجم 87 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات.",
-   "size": 89300,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/user_pub_v2.bin",
-   "sha256": "494801e032ec674fa5ed86a68b7d7e8051cdea8cab6210829b2345f4174f7237"
-  },
-  {
    "title": "X5 PUB EVB V1 — إسلامي (منضّف)",
    "model": "Sunplus db15",
    "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/user_x5_pub_evb_v1_islamic.bin",
@@ -334,20 +306,6 @@
    "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_hsp_v1_ar_islamic.bin",
    "sha256": "70b2d7c616e61bde0835babc0bc76a5cf75672f573f1f7488b1306b720211eb7",
    "file": "files/2026-12-28/clean-shoman-hsp-v1-ar-islamic-bin.bin"
-  },
-  {
-   "title": "فانيلا HSP V2 — عربي إسلامي",
-   "model": "Sunplus db15 — فانيلا HSP V2",
-   "link": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v2_ar_islamic.bin",
-   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/channel-editor/main/channel-files/starters/shoman_hsp_v2_ar_islamic.bin",
-   "host": "github-raw",
-   "date": null,
-   "status": "ok",
-   "description": "ملف قنوات ستارتر صن بلص (db15) لجهاز فانيلا HSP V2 — عربي إسلامي. الحجم 136 كيلوبايت. يُحمَّل على الرسيفر من الفلاشة عبر استعادة قاعدة البيانات. المصدر: مستودع Abdelrahman1144/channel-editor بدون تعديل.",
-   "size": 139704,
-   "ext": "bin",
-   "src": "github.com/Abdelrahman1144/channel-editor/channel-files/starters/shoman_hsp_v2_ar_islamic.bin",
-   "sha256": "bfa596052025952863cf57266adc93ad5927a9661e719109635b81371522e1b6"
   },
   {
    "title": "صن بلص — Nilesat 7.0W — 1087 قناة (منضّف)",
@@ -830,5 +788,5 @@
    "file": "files/2026-12-27/sunplus-starters-shoman-hsp-v1-en-islamic-clean.bin"
   }
  ],
- "count": 54
+ "count": 51
 }
