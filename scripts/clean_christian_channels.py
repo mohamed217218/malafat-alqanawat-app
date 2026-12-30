@@ -24,7 +24,7 @@ AR_WORD = ['القمص', 'ابونا', 'ميرا']
 # Word-bounded English names. Bare words are safe here because \b stops "ICTV"/"CCTV" (ctv),
 # "Vizion" (zion) and the EXCLUDE list drops every "Holy Quran" variant. "christmas" is NOT
 # a keyword: it hits ordinary cinema channels (Sky Cinema Christmas HD, NovachristmasHD).
-EN = (r'\b(?:jesus|bible\w*|gospel\w*|coptic\w*|church\w*|aghapy|agape|sat[\s-]?7\w*|tbn|ewtn|'
+EN = (r'\b(?:jesus|bible\w*|gospel\w*|coptic\w*|church\w*|aghapy|agape|(?<![a-z-])sat[\s-]?7\w*|tbn|ewtn|'
       r'daystar\w*|3abn|hillsong\w*|holy land|al[\s-]?karma\w*|malakoot|grace tv|grace city|ctv|ctvb|god|'
       r'gods? (?:tv|channel|with us)|salvation|saviour|savior|faith|faithful|miracle|emmanuel|'
       r'immanuel|loveworld|love world|revelation tv|inspiration tv|praise\w*|worship\w*|blessed|'
