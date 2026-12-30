@@ -558,7 +558,7 @@
    "sha256": "f10895991a62b45a38079264afe7041a22aaca1a4f20723b93de6a2643339bee",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-30/2026-12-30-2026-12-29-nsvc-f10895991a.db",
    "verified": "sqlite-clean",
-   "method": "cleaned copy, None Christian channels removed, re-verified"
+   "method": "cleaned copy, 9 Christian channels removed, re-verified"
   },
   {
    "title": "ايكون ايرون برو وايرون بلص وايرون ويجو — English (2026-12-29) — بعد التنظيف",
@@ -569,7 +569,7 @@
    "sha256": "9981b9ece6809c9bfe6ac12dc8e9e72250d24aeb9f78b2a82cc52ae23ac5c1c0",
    "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-30/2026-12-30-english-2026-12-29-nsvc-9981b9ece6.db",
    "verified": "sqlite-clean",
-   "method": "cleaned copy, None Christian channels removed, re-verified"
+   "method": "cleaned copy, 17 Christian channels removed, re-verified"
   }
  ]
 }
