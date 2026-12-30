@@ -14,8 +14,8 @@ const s=c.map(x=>({kind:x.kind||'other'}));
 const out=[];
 for(let i=0;i<c.length;i++){
   const x=c[i], o=s[i];
-  if(o.kind==='sqlite'||o.kind==='db15') { out.push({url:x.url,skip:'sqlite/db15 handled separately'}); continue; }
   const b=fs.readFileSync(x.path);
+  if(b.slice(0,15).toString('latin1')==='SQLite format 3'||o.kind==='sqlite'||o.kind==='db15') { out.push({url:x.url,skip:'sqlite/db15 handled separately'}); continue; }
   let txt=b.toString('latin1');
   // if sdx with zlib payload, inflate
   if(b.slice(0,4).toString('latin1')==='CDX\x00'||b.slice(0,4).toString('latin1')==='SDX\x00'){
