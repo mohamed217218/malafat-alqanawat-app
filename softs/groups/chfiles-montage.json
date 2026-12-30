@@ -387,7 +387,39 @@
    "src": "github.com/Abdelrahman1144/receiver-channel-files/files/237.bin",
    "sha256": "25e8ccbd78a0f3b450310379dab5e5387b185df4392a4fd97931ca2915cfb925",
    "file": "files/2026-12-15/montage-237.bin"
+  },
+  {
+   "title": "مونتاج استرا 10000 بلص — عربي (2026-12-29)",
+   "model": "montage",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/montage/%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AC%20%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%2010000%20%D8%A8%D9%84%D8%B5%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-29%29.bin",
+   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/montage/%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AC%20%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%2010000%20%D8%A8%D9%84%D8%B5%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-29%29.bin",
+   "host": "github-raw",
+   "date": "2026-12-29",
+   "status": "ok",
+   "description": "ملف قنوات bin — عائلة montage — الحجم 313 كيلوبايت. اتأكد بفحص نصي كامل على الملف نفسه (مش بارسر db15): صفر أسماء قنوات مسيحية. الدفعة مسجلة في softs/batches/2026-12-30.json.",
+   "size": 320116,
+   "ext": "bin",
+   "sha256": "f000c04a74825fac7d6df41c2488b1087c51330862594fe73218705658ac9cdf",
+   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files",
+   "verified": "text-scan",
+   "batch": "2026-12-30"
+  },
+  {
+   "title": "مونتاج استرا 10000 بلص — English (2026-12-29)",
+   "model": "montage",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/montage/%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AC%20%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%2010000%20%D8%A8%D9%84%D8%B5%20-%20English%20%282026-12-29%29.bin",
+   "dl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/montage/%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AC%20%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%2010000%20%D8%A8%D9%84%D8%B5%20-%20English%20%282026-12-29%29.bin",
+   "host": "github-raw",
+   "date": "2026-12-29",
+   "status": "ok",
+   "description": "ملف قنوات bin — عائلة montage — الحجم 313 كيلوبايت. اتأكد بفحص نصي كامل على الملف نفسه (مش بارسر db15): صفر أسماء قنوات مسيحية. الدفعة مسجلة في softs/batches/2026-12-30.json.",
+   "size": 320116,
+   "ext": "bin",
+   "sha256": "7cedfbd485d18a5b7d832a394debf5b34b271a018a9c4f0027161f240a99d902",
+   "src": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files",
+   "verified": "text-scan",
+   "batch": "2026-12-30"
   }
  ],
- "count": 29
+ "count": 31
 }
