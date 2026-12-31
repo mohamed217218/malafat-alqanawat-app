@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-31",
+ "items_updated": 61,
+ "unique_files": 20,
+ "reason": "daily catalog audit: these db15 items still carried Christian channel names in the copy the app downloads (Daystar, praisefm, Al Karma, اغابي...) — re-cleaned with the patched filter (placeholder-prefix strip), stale name bytes zeroed, re-verified",
+ "files": [
+  "files/2026-12-31/2026-12-31-db15-562432b320.bin",
+  "files/2026-12-31/2026-12-31-1200-1b5399307e.bin",
+  "files/2026-12-31/2026-12-31-34-4808-5a4676d6f6.bin",
+  "files/2026-12-31/2026-12-31-857-90fe23f6ab.bin",
+  "files/2026-12-31/2026-12-31-nile-sat-899-f4aae67173.bin",
+  "files/2026-12-31/2026-12-31-nile-sat-1211-7b9630137b.bin",
+  "files/2026-12-31/2026-12-31-1442-e9fd80cbb0.bin",
+  "files/2026-12-31/2026-12-31-1388-7504e7400d.bin",
+  "files/2026-12-31/2026-12-31-7-1135-7cd8764263.bin",
+  "files/2026-12-31/2026-12-31-nilesat-7-0w-1093-faea6cbc3b.bin",
+  "files/2026-12-31/2026-12-31-lntelsat-34-5031-e185ed665d.bin",
+  "files/2026-12-31/2026-12-31-1780-8dbb184a9f.bin",
+  "files/2026-12-31/2026-12-31-34-4803-9091fb77a7.bin",
+  "files/2026-12-31/2026-12-31-lntelsat-34-5025-abe4a2832a.bin",
+  "files/2026-12-31/2026-12-31-nilesat-7-0w-1087-a50768288d.bin",
+  "files/2026-12-31/2026-12-31-34-4845-c557949ffd.bin",
+  "files/2026-12-31/2026-12-31-1190-6cbf5c66b2.bin",
+  "files/2026-12-31/2026-12-31-nilesat-7-0w-3852-ab52479553.bin",
+  "files/2026-12-31/2026-12-31-7-3883-d48d44ef00.bin",
+  "files/2026-12-31/2026-12-31-lntelsat-34-5024-8f358835b6.bin"
+ ]
+}
