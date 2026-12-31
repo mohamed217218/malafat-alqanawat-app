@@ -1,6 +1,6 @@
 const fs=require('fs'),vm=require('vm'),zlib=require('zlib');
 const cfg=JSON.parse(fs.readFileSync(process.argv[3]||'/tmp/newfilter.json','utf8'));
-function norm(t){return (t||'').replace(/[\u0640\u064b-\u0652\u0670\u06d6-\u06ed]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0649/g,'\u064a').replace(/\u0629/g,'\u0647').replace(/\s+/g,' ').trim().toLowerCase();}
+function norm(t){t=(t||'').replace(/^[\x00-\x1f]+/,'').replace(/^x{2,}/i,''); return t.replace(/[\u0640\u064b-\u0652\u0670\u06d6-\u06ed]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0649/g,'\u064a').replace(/\u0629/g,'\u0647').replace(/\s+/g,' ').trim().toLowerCase();}
 const PAT=new RegExp(cfg.ar.map(k=>norm(k)).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+'|'+cfg.en,'i');
 const FREE=cfg.free||[], WORDS=(cfg.words||[]).map(norm), EXC=cfg.exclude.map(norm);
 function isChr(n0){const n=norm(n0); if(!n) return false; if(EXC.some(x=>n.indexOf(x)>=0)) return false;

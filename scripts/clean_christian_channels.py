@@ -39,6 +39,11 @@ EXCLUDE = ['quran', 'قران', 'قرآن', 'islam', 'اسلام', 'islamic', '�
 
 def norm(t):
     t = re.sub(TATWEEL, '', t or '')
+    # Device DBs often prefix every stored service name with a placeholder ("xxx", control bytes).
+    # A leading placeholder defeats the word-bounded English rules ("xxxDaystar" has no \b), so
+    # strip it before matching.
+    t = re.sub(r'^[\x00-\x1f]+', '', t)
+    t = re.sub(r'^x{2,}', '', t, flags=re.I)
     t = (t.replace('\u0623', '\u0627').replace('\u0625', '\u0627').replace('\u0622', '\u0627')
           .replace('\u0671', '\u0627').replace('\u0649', '\u064a').replace('\u0629', '\u0647'))
     return re.sub(r'\s+', ' ', t).strip().lower()

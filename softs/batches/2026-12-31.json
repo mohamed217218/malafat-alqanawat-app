@@ -1,0 +1,783 @@
+{
+ "batch": "2026-12-31",
+ "created": "2026-12-31",
+ "source": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files",
+ "source_index_generated": "2026-12-30T20:45:49Z",
+ "candidates_scanned": 365,
+ "added": 75,
+ "rejected_dirty": 103,
+ "excluded_unreadable": 42,
+ "rejected_christian_edition": 39,
+ "excluded_unsupported_layout": 26,
+ "excluded_rar": 74,
+ "verification": "db15 cleaned files: parser names at the correct offset (HybridA +2) + raw byte scan. SQLite: row scan + VACUUM + raw byte scan. Everything else: full text scan of the bytes (not the db15 parser). Each item carries verified: db15-clean / sqlite-clean / text-scan.",
+ "rule": "zero tolerance: any Christian channel name -> reject or clean; any file whose content cannot be fully read -> not added",
+ "filter_note": "the filter now strips a leading placeholder prefix (xxx / control bytes) before matching; without it the word-bounded English rules missed names like xxxDaystar",
+ "note": "the text-scan items must be re-verified with the parser toolchain once a parser for these formats exists",
+ "items": [
+  {
+   "title": "إسلامى متحرك DKعربى (1526012) — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "daqi",
+   "size": 386220,
+   "sha256": "a52011d38250e6a905efd65d292f31354c0aa394acc20576668c5ec54ec7d1fa",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-dk-1526012-bin-a52011d382.bin",
+   "verified": "db15-clean",
+   "removed": 47
+  },
+  {
+   "title": "إسلامى متحرك DKإنجليزى (1526013) — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "daqi",
+   "size": 383404,
+   "sha256": "3b1f985f8c58cbef0794763e5088615de95d7741f79820e0eb2e6e63c3a37526",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-dk-1526013-bin-3b1f985f8c.bin",
+   "verified": "db15-clean",
+   "removed": 46
+  },
+  {
+   "title": "dbإنجليزي مسلم — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 161956,
+   "sha256": "a8361e30782b746633b3655246228a2e3ca4287c1c446521d61dfea5c171eeaf",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-db-bin-a8361e3078.bin",
+   "verified": "db15-clean",
+   "removed": 1
+  },
+  {
+   "title": "dbعربي مسلم (1526335) — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 159600,
+   "sha256": "fa6402de2dee03155e98eaf0645381240edf90f2f14b8b10c7c7254c42a2d08a",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-db-1526335-bin-fa6402de2d.bin",
+   "verified": "db15-clean",
+   "removed": 4
+  },
+  {
+   "title": "إنجليزى نايل سات(LED1_64 )إسلامى — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 101056,
+   "sha256": "8311d9bf37bbfb66245c57eb0fc249094f82b1fe07e385b1e0becc26bd78d50a",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-led1-64-bin-8311d9bf37.bin",
+   "verified": "db15-clean",
+   "removed": 2
+  },
+  {
+   "title": "HSP_V1 اسلامي — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "vanilla",
+   "size": 114616,
+   "sha256": "c717e1b04bb7df14b0288399dbcca4ae25ac79f11a055b5ad69b9ad39d1f074d",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-hsp-v1-bin-c717e1b04b.bin",
+   "verified": "db15-clean",
+   "removed": 8
+  },
+  {
+   "title": "HSP_V1_عربى اسلامى — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "vanilla",
+   "size": 115232,
+   "sha256": "9b0d689a53a22c72c6e10b1a724ec7703758acd18ee7a458fbcc2e7e40196775",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-hsp-v1-bin-9b0d689a53.bin",
+   "verified": "db15-clean",
+   "removed": 8
+  },
+  {
+   "title": "عربي إسلامي (90% V1)صن بلص — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 124864,
+   "sha256": "3311b46eadffe27ec610d2840fda262cba5a504a6139701554ff521500f0c6b7",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-90-v1-bin-3311b46ead.bin",
+   "verified": "db15-clean",
+   "removed": 10
+  },
+  {
+   "title": "أجنبي إسلامي (90% V1)صن بلص — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 122312,
+   "sha256": "70cba3ecc53d4f996edbef0e43bb5e79ce48dd42dd77735052fe549f1faac81c",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-90-v1-bin-70cba3ecc5.bin",
+   "verified": "db15-clean",
+   "removed": 5
+  },
+  {
+   "title": "(1NET_1TH_LED1_64)عربي إسلامي — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 124856,
+   "sha256": "f2e0af83c13ee725f58158980c4405b9bdc7d01708563e261029b8d48be04212",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-1net-1th-led1-64-bin-f2e0af83c1.bin",
+   "verified": "db15-clean",
+   "removed": 10
+  },
+  {
+   "title": "(1NET_1TH_LED1_64)أجنبي إسلامي — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 122304,
+   "sha256": "e4bb6aba4ed58ea50f9fc577e64d581f42db43bdd149b801e1536a764d4dd325",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-1net-1th-led1-64-bin-e4bb6aba4e.bin",
+   "verified": "db15-clean",
+   "removed": 5
+  },
+  {
+   "title": "إسلامى نايل سات 90%إنجليزى — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "vanilla",
+   "size": 100732,
+   "sha256": "de1bebfe9a58110d553e84297e01303d2f4c917a145117fd03787f18333eca91",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-90-bin-de1bebfe9a.bin",
+   "verified": "db15-clean",
+   "removed": 2
+  },
+  {
+   "title": "تايجر TIGER STAR X200 PRO أندرويد — عربي (2026-12-30) — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "db",
+   "family": "other",
+   "size": 315392,
+   "sha256": "86a892d6f85fa4354f3546c61e1fa4d3e4bc39b5a1b07525b569a61f1e9ed2ce",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-tiger-star-x200-pro-2026-12-86a892d6f8.db",
+   "verified": "sqlite-clean",
+   "removed": 11
+  },
+  {
+   "title": "تايجر TIGER STAR X200 PRO أندرويد — English (2026-12-30) — بعد التنظيف",
+   "group": "chfiles-other",
+   "ext": "db",
+   "family": "other",
+   "size": 303104,
+   "sha256": "53cad4d501ae0a8ab9d9e707310ba64c52863732e013cc83cadee128c4affe17",
+   "link": "https://raw.githubusercontent.com/mohamed217218/malafat-alqanawat-app/main/files/2026-12-31/2026-12-31-tiger-star-x200-pro-english-53cad4d501.db",
+   "verified": "sqlite-clean",
+   "removed": 17
+  },
+  {
+   "title": "IP audio streams — FOX — 2026-12-13",
+   "group": "chfiles-other",
+   "ext": "cfg",
+   "family": "other",
+   "size": 1165,
+   "sha256": "e3fb82f966a6e8c079536e1c7c2d4f3dabe6d3eaae91ba53cda55a6e0909ccf7",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/IP%20audio%20streams%20-%20FOX%20-%202026-12-13.cfg",
+   "verified": "text-scan"
+  },
+  {
+   "title": "رويال ROYAL 9000 PLUS الأسود الكبير معالج جي اكس — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "bin",
+   "family": "gx",
+   "size": 1048576,
+   "sha256": "94452838a272b0c73445522a7e9158babfc37e369d4331a8806e576b9c0c38e5",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20ROYAL%209000%20PLUS%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20%D8%AC%D9%8A%20%D8%A7%D9%83%D8%B3%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "رويال ROYAL 9000 PLUS الأسود الكبير معالج جي اكس — English (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "bin",
+   "family": "gx",
+   "size": 1048576,
+   "sha256": "1fc65b7697fa85771dc36b67a237f2cfd981796308d855d6445a03711f7dd444",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20ROYAL%209000%20PLUS%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20%D8%AC%D9%8A%20%D8%A7%D9%83%D8%B3%20-%20English%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "بريفكس PRIFIX 9400 و 9500 و 8400 USB أمامي ودريم 2100 SD — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 393298,
+   "sha256": "f0a67327fedd2c9acff26482ad11fa260a1f6599e8dcebe8ccf2a28dc6e4e1bb",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A8%D8%B1%D9%8A%D9%81%D9%83%D8%B3%20PRIFIX%209400%20%D9%88%209500%20%D9%88%208400%20USB%20%D8%A3%D9%85%D8%A7%D9%85%D9%8A%20%D9%88%D8%AF%D8%B1%D9%8A%D9%85%202100%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "ترومان TRUMAN 250 و 260X وبريفكس 6800 معالج C شاشة 4 أرقام — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "bin",
+   "family": "gx",
+   "size": 524288,
+   "sha256": "bcb856fac70566b30641e96a15d3443ab7cc2ad3e70efcbb3b9418301644418c",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D8%AA%D8%B1%D9%88%D9%85%D8%A7%D9%86%20TRUMAN%20250%20%D9%88%20260X%20%D9%88%D8%A8%D8%B1%D9%8A%D9%81%D9%83%D8%B3%206800%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20C%20%D8%B4%D8%A7%D8%B4%D8%A9%204%20%D8%A3%D8%B1%D9%82%D8%A7%D9%85%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "سالك حديث سوفت 215 — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "sdx",
+   "family": "gx",
+   "size": 25403,
+   "sha256": "32b0178a81bac73cea951fd9de682f1123dc61a17468559729e46366344c798f",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D8%B3%D8%A7%D9%84%D9%83%20%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%B3%D9%88%D9%81%D8%AA%20215%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.sdx",
+   "verified": "text-scan"
+  },
+  {
+   "title": "بريفكس PRIFIX 8000D و 7400D و 8000 الكبير الفضي معالج نوفاتك — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "dbn",
+   "family": "novatek",
+   "size": 458836,
+   "sha256": "fadd39342b925e9af8448d536446584fae351fe929cc2b5c5e8546242468063e",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/novatek/%D8%A8%D8%B1%D9%8A%D9%81%D9%83%D8%B3%20PRIFIX%208000D%20%D9%88%207400D%20%D9%88%208000%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20%D9%86%D9%88%D9%81%D8%A7%D8%AA%D9%83%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.dbn",
+   "verified": "text-scan"
+  },
+  {
+   "title": "فيجا بلص وكيوماكس فانتوم بلص SD — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "sdx",
+   "family": "gx",
+   "size": 23439,
+   "sha256": "decd35376c4124e9de132b6b5f8daef1e0599906e93e36c6bf9f9cdc604df8cc",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D9%81%D9%8A%D8%AC%D8%A7%20%D8%A8%D9%84%D8%B5%20%D9%88%D9%83%D9%8A%D9%88%D9%85%D8%A7%D9%83%D8%B3%20%D9%81%D8%A7%D9%86%D8%AA%D9%88%D9%85%20%D8%A8%D9%84%D8%B5%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.sdx",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كامكس CAMEX 7700 V3 و 999 و 999S وبريفكس 8400 القديم بدون USB SD — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 393298,
+   "sha256": "6e217d8436ed1f5d5f61d3e48906f2106b3298cccbcda672d1af33e5a84cfa42",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D9%83%D8%A7%D9%85%D9%83%D8%B3%20CAMEX%207700%20V3%20%D9%88%20999%20%D9%88%20999S%20%D9%88%D8%A8%D8%B1%D9%8A%D9%81%D9%83%D8%B3%208400%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20USB%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "بريفكس PRIFIX 7300 USB أمامي ودان سات 7300 معالج 3329D SD — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 655360,
+   "sha256": "43b9e21d282ab16495aab7ebec32b76c4ec3926d9f409dff4d912d08a7c507f8",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D8%A8%D8%B1%D9%8A%D9%81%D9%83%D8%B3%20PRIFIX%207300%20USB%20%D8%A3%D9%85%D8%A7%D9%85%D9%8A%20%D9%88%D8%AF%D8%A7%D9%86%20%D8%B3%D8%A7%D8%AA%207300%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%203329D%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "بريفكس PRIFIX 7300 USB أمامي ودان سات 7300 معالج 3329D SD — English (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 655360,
+   "sha256": "da7afee656264752f28d85d24c2b1b5ddd12c9dcbaed871157601601f879c7f5",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D8%A8%D8%B1%D9%8A%D9%81%D9%83%D8%B3%20PRIFIX%207300%20USB%20%D8%A3%D9%85%D8%A7%D9%85%D9%8A%20%D9%88%D8%AF%D8%A7%D9%86%20%D8%B3%D8%A7%D8%AA%207300%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%203329D%20SD%20-%20English%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كيوماكس الجولد بوت 1.21 SD — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "sdx",
+   "family": "gx",
+   "size": 25068,
+   "sha256": "87119c9e8156d23f3e558b819a85ace414fa606a545d9135de457b399ffa7e74",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D9%83%D9%8A%D9%88%D9%85%D8%A7%D9%83%D8%B3%20%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%AF%20%D8%A8%D9%88%D8%AA%201.21%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.sdx",
+   "verified": "text-scan"
+  },
+  {
+   "title": "هايبر HYPER T500 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "sdx",
+   "family": "other",
+   "size": 1055958,
+   "sha256": "50bdf07623f771e7a1e460e560214e68fa707ef2ba94173cdaea0387533c0104",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D9%87%D8%A7%D9%8A%D8%A8%D8%B1%20HYPER%20T500%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.sdx",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كيوماكس الأخضر USB V1 أمامي SD — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "sdx",
+   "family": "gx",
+   "size": 20030,
+   "sha256": "98025d1a1d7e04945e7ebd35f51cfc9a8554dc9ef3da4e00b1424ece2fe40926",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D9%83%D9%8A%D9%88%D9%85%D8%A7%D9%83%D8%B3%20%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1%20USB%20V1%20%D8%A3%D9%85%D8%A7%D9%85%D9%8A%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.sdx",
+   "verified": "text-scan"
+  },
+  {
+   "title": "هيروشيما V2 و V4 معالج GX6101D — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "bin",
+   "family": "gx",
+   "size": 1048576,
+   "sha256": "3062d7e89275bae84891cfbc675064b2e7e4a001ffe65fe1131d783aef0313db",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D9%87%D9%8A%D8%B1%D9%88%D8%B4%D9%8A%D9%85%D8%A7%20V2%20%D9%88%20V4%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20GX6101D%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "جاك JAC 5100 والأشباه — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 196608,
+   "sha256": "6ba960d96894fadc9f96223556e6d4d09624e735395ab267a2e55c36410edd54",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%AC%D8%A7%D9%83%20JAC%205100%20%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "ستارسات 1200D و 1400D سوبر SD — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "sdx",
+   "family": "gx",
+   "size": 25070,
+   "sha256": "7119e94c57ed42cf2535d3544e7c765eb7a4dd24c53f22364ba53850ae06ef9d",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D8%B3%D8%AA%D8%A7%D8%B1%D8%B3%D8%A7%D8%AA%201200D%20%D9%88%201400D%20%D8%B3%D9%88%D8%A8%D8%B1%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.sdx",
+   "verified": "text-scan"
+  },
+  {
+   "title": "سترونج STRONG 3650 والأشباه النسخة الجديدة — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 98336,
+   "sha256": "f4ec49069e194abc045ba7fa6c2b03dbbd19643af1edf1e41c79db579e4a39e8",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B3%D8%AA%D8%B1%D9%88%D9%86%D8%AC%20STRONG%203650%20%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كامكس CAMEX 9999 الكبير و 999 و 999i اللودر الأزرق — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 25246,
+   "sha256": "b4bda86af572da3d098bbc8498d92d79fcfc7098325e9a0e8a4d9ad8b0878558",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D9%83%D8%A7%D9%85%D9%83%D8%B3%20CAMEX%209999%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D9%88%20999%20%D9%88%20999i%20%D8%A7%D9%84%D9%84%D9%88%D8%AF%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كامكس CAMEX 9999 الكبير و 999 و 999i اللودر الأزرق — English (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 26335,
+   "sha256": "52f6c07ae0b2310f6ee14086a3b4ee250801d384555d278b9878ea03917b5b51",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D9%83%D8%A7%D9%85%D9%83%D8%B3%20CAMEX%209999%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D9%88%20999%20%D9%88%20999i%20%D8%A7%D9%84%D9%84%D9%88%D8%AF%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82%20-%20English%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "ترومان TRUMAN 195 USB و 150 USB معالج C SD — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 720896,
+   "sha256": "07b11c1d2b98f64e2077781f75b18d2da3ac923b9763de6a7b92bc1bddaf0037",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D8%AA%D8%B1%D9%88%D9%85%D8%A7%D9%86%20TRUMAN%20195%20USB%20%D9%88%20150%20USB%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20C%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "ترومان TRUMAN 195 USB و 150 USB معالج C SD — English (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 720896,
+   "sha256": "db5ad60e9be7340a926229c78aeac4f8a4d3959d600ff363cd73d6f093ed6c48",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D8%AA%D8%B1%D9%88%D9%85%D8%A7%D9%86%20TRUMAN%20195%20USB%20%D9%88%20150%20USB%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20C%20SD%20-%20English%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كيوماكس ميراج الأحمر USB SD — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 589824,
+   "sha256": "25fd6de45f037d1c4edc4353bcb18c42e16163baa32e863f1ffdfd0e7f317837",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D9%83%D9%8A%D9%88%D9%85%D8%A7%D9%83%D8%B3%20%D9%85%D9%8A%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1%20USB%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كيوماكس ميراج الأحمر USB SD — English (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 589824,
+   "sha256": "1d4515afcdeec031cfff78ef8ece2f9f86346e0c22d18ff10749055f1a55ef23",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D9%83%D9%8A%D9%88%D9%85%D8%A7%D9%83%D8%B3%20%D9%85%D9%8A%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1%20USB%20SD%20-%20English%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كيوماكس ميراج القديم بدون USB وفيجا سوبر 999 وفيجا 933 SD — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 1048576,
+   "sha256": "0c9180767703c2604034496dfb2a9e929085f3a6937a8ac616925a93b6c46fc4",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D9%83%D9%8A%D9%88%D9%85%D8%A7%D9%83%D8%B3%20%D9%85%D9%8A%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20USB%20%D9%88%D9%81%D9%8A%D8%AC%D8%A7%20%D8%B3%D9%88%D8%A8%D8%B1%20999%20%D9%88%D9%81%D9%8A%D8%AC%D8%A7%20933%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كيوماكس ميراج القديم بدون USB وفيجا سوبر 999 وفيجا 933 SD — English (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 1048576,
+   "sha256": "c0ee33297ed547a5c4d7d71b082132a55c70a9784427c51f6340a600152e717f",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D9%83%D9%8A%D9%88%D9%85%D8%A7%D9%83%D8%B3%20%D9%85%D9%8A%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20USB%20%D9%88%D9%81%D9%8A%D8%AC%D8%A7%20%D8%B3%D9%88%D8%A8%D8%B1%20999%20%D9%88%D9%81%D9%8A%D8%AC%D8%A7%20933%20SD%20-%20English%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "دان سات DANSAT G2 و G3 SD — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "ali",
+   "size": 2097152,
+   "sha256": "46a890531d294852d0f9bb8ed83582752f6c0fae8bdf1b10ae4f8706935e06c4",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D8%AF%D8%A7%D9%86%20%D8%B3%D8%A7%D8%AA%20DANSAT%20G2%20%D9%88%20G3%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "دان سات DANSAT G2 و G3 SD — English (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "ali",
+   "size": 2097152,
+   "sha256": "469f721ab58bdca2f7c1aedff0732b72e28bb1df933651d15628dad0132840e6",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D8%AF%D8%A7%D9%86%20%D8%B3%D8%A7%D8%AA%20DANSAT%20G2%20%D9%88%20G3%20SD%20-%20English%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "سامسون SAMSON SS1 FTA و ZOOM بورده صغيره — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "sdx",
+   "family": "other",
+   "size": 24055,
+   "sha256": "2b33fb3579ed7acbeb3c28820a6c4deea9861206c8d4fc873dc852b93c63aca9",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%20SAMSON%20SS1%20FTA%20%D9%88%20ZOOM%20%D8%A8%D9%88%D8%B1%D8%AF%D9%87%20%D8%B5%D8%BA%D9%8A%D8%B1%D9%87%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.sdx",
+   "verified": "text-scan"
+  },
+  {
+   "title": "ستارسات STARSAT SR-X96 و X98 USB والأشباه معالج كابا SD — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 851968,
+   "sha256": "dc6f092c0cdc082d17615a8970f8d1fca38ca66f85e9e9642fc11610df1604e5",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D8%B3%D8%AA%D8%A7%D8%B1%D8%B3%D8%A7%D8%AA%20STARSAT%20SR-X96%20%D9%88%20X98%20USB%20%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20%D9%83%D8%A7%D8%A8%D8%A7%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "ستارسات STARSAT SR-X96 و X98 USB والأشباه معالج كابا SD — English (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "udf",
+   "family": "ali",
+   "size": 851968,
+   "sha256": "322b0409fa651afc46416800505f06281d2b5c4611be84a64ba51006c1d8814c",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/ali/%D8%B3%D8%AA%D8%A7%D8%B1%D8%B3%D8%A7%D8%AA%20STARSAT%20SR-X96%20%D9%88%20X98%20USB%20%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20%D9%83%D8%A7%D8%A8%D8%A7%20SD%20-%20English%20%282026-12-30%29.udf",
+   "verified": "text-scan"
+  },
+  {
+   "title": "سترونج STRONG 3650 النسخة القديمة — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 28199,
+   "sha256": "82e04333a4a5e52cc922ce157c9e247e009a13cbe3f437b75d966d593ab473eb",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B3%D8%AA%D8%B1%D9%88%D9%86%D8%AC%20STRONG%203650%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "كيوماكس الأخضر V2 SD — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "sdx",
+   "family": "gx",
+   "size": 21287,
+   "sha256": "ba1ad7f9461011845fc4f558167ad8cb3ee34d6a402458f6e61351fa4bd4a31b",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D9%83%D9%8A%D9%88%D9%85%D8%A7%D9%83%D8%B3%20%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1%20V2%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.sdx",
+   "verified": "text-scan"
+  },
+  {
+   "title": "هيروشيما V4 القديم وبدون فرجن البرتقالي SD — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "sdx",
+   "family": "gx",
+   "size": 30225,
+   "sha256": "fd8f856d0e9f46f970fe3cb4b6ceb4d300f3c7857e410d194dd6e5b2a8205879",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D9%87%D9%8A%D8%B1%D9%88%D8%B4%D9%8A%D9%85%D8%A7%20V4%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%20%D9%88%D8%A8%D8%AF%D9%88%D9%86%20%D9%81%D8%B1%D8%AC%D9%86%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A%20SD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.sdx",
+   "verified": "text-scan"
+  },
+  {
+   "title": "ايماكس IMAX 444 وترومان 111 معالج C فلاشة 1 ميجا — عربي (2026-12-30)",
+   "group": "chfiles-gx",
+   "ext": "bin",
+   "family": "gx",
+   "size": 1048576,
+   "sha256": "2aa1bf28e711fd6c6ff2c381628024c131e493a8f9b102ebadf8b3841ba3d33a",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/gx/%D8%A7%D9%8A%D9%85%D8%A7%D9%83%D8%B3%20IMAX%20444%20%D9%88%D8%AA%D8%B1%D9%88%D9%85%D8%A7%D9%86%20111%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20C%20%D9%81%D9%84%D8%A7%D8%B4%D8%A9%201%20%D9%85%D9%8A%D8%AC%D8%A7%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 10000 HDMI — S2F4E128-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "abef5293fb2df6af7a71ae63ea0a07bd19ae6e2f90b22c98b133da1dbae61ead",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%2010000%20HDMI%20%E2%80%94%20S2F4E128-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 10000 — SDF2E128-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "2335050763628cc417dc3039ccb3a49c7fba1aafcac0d9232240880cb4bf8082",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%2010000%20%E2%80%94%20SDF2E128-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 10000 slim — 0DF7E127-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "85d541f51744b65f4bf5d0054151fbb3d5142d9afe576e9d08cd3ac3fa6a4a9a",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%2010000%20slim%20%E2%80%94%200DF7E127-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 7000 gold + — 08F0A12D-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "b39343b5fced215cfbf60b73a3f161e2ae1e079daadf9b3434bce1a1f398dc41",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%207000%20gold%20%2B%20%E2%80%94%2008F0A12D-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 7000 gold — 08F0E128-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "188f56a12a4ae35eee0eaaf4624465e8adcdac44f71609d3d7315e1090ac2e5c",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%207000%20gold%20%E2%80%94%2008F0E128-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 8900 Lux — S9E2E128-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "2697dc308f6802f506b4370ac563e9c657a37fe57d7b341867d88f601fbbb1c5",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%208900%20Lux%20%E2%80%94%20S9E2E128-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 8900 Option — S9F2E128-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "e8603c6bc547abc64105e2354a810378f3dbb4e44308a89dd12a01be78c93bde",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%208900%20Option%20%E2%80%94%20S9F2E128-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 9000 gold + + — 0800A12D-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "1517e75fb30f6eef31b68ea17d68b4a96374323924d808c56d3dae6c1bc21dad",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%209000%20gold%20%2B%20%2B%20%E2%80%94%200800A12D-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 9000 gold + — 0800E128-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "83565d4bc86fff695eccda36a32196fe468227b524b76524661a45ae0bdba462",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%209000%20gold%20%2B%20%E2%80%94%200800E128-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 9000 gold z USB — S202E120-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "b761b0d6ce9c3e82729fd592d57349e68b1c58739c9296a072f683364d16af4d",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%209000%20gold%20z%20USB%20%E2%80%94%20S202E120-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Astra 9000 Slim gold USB — S204E120-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "bdfb635b4f9096092a451c6cb47c88d918b49dc134b0dcbd420a5b90cff3d4c2",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Astra%209000%20Slim%20gold%20USB%20%E2%80%94%20S204E120-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث drake 1000 platinum pvr — S9F2A126-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "9bd0fbe7d2bb323147b57b0f8232ca89a954cb94620e9a029cffb83e8f4b0107",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20drake%201000%20platinum%20pvr%20%E2%80%94%20S9F2A126-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث EH8000 — 0800E12A-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "d7d3310ad822f57d1575d3efb4582543abf3ca6423d798fc27d23aa5f1d6228b",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20EH8000%20%E2%80%94%200800E12A-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث EH8000 — 0800E12D-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "4352a382cd2b4300712f8b1047725bc4fa42a130c6efd46a48b1242a0b305c98",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20EH8000%20%E2%80%94%200800E12D-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث EH8800z xvid PVR XVID — SDF2E12A-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "72005866e7faeec001e387976ee2c8f44824679ab3e8f663daea05aba0de3ea1",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20EH8800z%20xvid%20PVR%20XVID%20%E2%80%94%20SDF2E12A-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث EH9400z PVR HDMI — S9F4E12A-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "02d6585e0820ec054e2c1c7376f4a5d682cc591fa11243f027f18452eb3fb67a",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20EH9400z%20PVR%20HDMI%20%E2%80%94%20S9F4E12A-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث EH9900z PVR — S9F2E12A-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "9581ae72cf9e7f93e65c0f1360ae911affbb5a9c77d549f5ad1429309a036790",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20EH9900z%20PVR%20%E2%80%94%20S9F2E12A-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث EH9999z PVR xii — S9E2E12A-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "4e89c6347a25943aca59f7fc5ed144e0b40e4e3e087715c571186ba91a733efb",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20EH9999z%20PVR%20xii%20%E2%80%94%20S9E2E12A-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث hivon 9700fat usb — 0D06A120-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "89755dbdca73fe14ba4f60a5b356f9639ee761e9689a6fb2a7f1de036c85ee58",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20hivon%209700fat%20usb%20%E2%80%94%200D06A120-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث ICLASS 9595X PVR plus — 09F2A120-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "23fefccf23b0ce4b7605af80d16d79983aa85f23ddffeca058f73d40d47c1a83",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20ICLASS%209595X%20PVR%20plus%20%E2%80%94%2009F2A120-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث iclass 9898 xs pvr hdmi — S9F4A126-232 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "c033ef981cff82a7ba547bb9ad20f5537c60a5a2c7cc646907bf421edfbede0c",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20iclass%209898%20xs%20pvr%20hdmi%20%E2%80%94%20S9F4A126-232%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث iclass 9900 fat — 0800A126-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "5a96915d8c7acbcfcdc986ce495e2e133d721e66da5ec1e9aaec7d076ce4b338",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20iclass%209900%20fat%20%E2%80%94%200800A126-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث iclass9900x — S8F0A126-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27158,
+   "sha256": "13069a2690844f7e40bbeb6c9820f5144e5591592fbe9ee6f79562efce0e180f",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20iclass9900x%20%E2%80%94%20S8F0A126-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث iclass9900xplus — S8F0A12B-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "7e4dd2ec9436e3b6c056f1f965b42e413e3692bb3379e471c8da26e2ad099e54",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20iclass9900xplus%20%E2%80%94%20S8F0A12B-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث IT Design ID77 — S800E134-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27145,
+   "sha256": "8be07992ad4a057dd61a080d493f226fc45a38408567c4136ef89403339cb28f",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20IT%20Design%20ID77%20%E2%80%94%20S800E134-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  },
+  {
+   "title": "استرا الحديث Star 1000 — 0800E130-116 — عربي (2026-12-30)",
+   "group": "chfiles-other",
+   "ext": "bin",
+   "family": "other",
+   "size": 27120,
+   "sha256": "79995faaa4afb99939d24c5ecf27274df7ea794f244f4dffe87a74410b9de63a",
+   "link": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20Star%201000%20%E2%80%94%200800E130-116%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-30%29.bin",
+   "verified": "text-scan"
+  }
+ ]
+}
