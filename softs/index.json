@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated": "2027-01-01T02:06:42+00:00",
- "total": 535,
+ "generated": "2027-01-02T02:28:35+00:00",
+ "total": 598,
  "groups": [
   {
    "id": "smartcard-8m-wifi-internal",
@@ -91,7 +91,7 @@
    "id": "chfiles-other",
    "title": "ملفات قنوات — أجهزة تانية",
    "type": "channels",
-   "count": 134,
+   "count": 197,
    "file": "groups/chfiles-other.json"
   },
   {
